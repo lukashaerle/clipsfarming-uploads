@@ -7,6 +7,12 @@
    "begruendung": "Auf TikTok liegen die 4 Szene-Videos bei Ø 198 Aufrufen, zahl (5 Videos), frage (2, ohne beworbenes 004) und mythos (2) nur bei Ø 86–88; auf Instagram sind alle Typen ähnlich (Ø 130–224), YouTube fehlt heute – noch wenige Daten, daher vorsichtig.",
    "status": "umgesetzt",
    "video": "029-eine-stunde"
+  },
+  {
+   "datum": "2026-11-28",
+   "tipp": "Beim nächsten neuen Skript die Kommentarfrage (chip und Posttext) als Entweder-oder-Frage mit zwei kurzen Antworten stellen (z. B. „Eher Plan A oder Plan B?“) statt einer offenen Frage wie „Schreib's in die Kommentare“.",
+   "begruendung": "Über 14 Videos mit offenen Fragen (ohne das beworbene 004) kamen nur 1 Kommentar auf TikTok (bei 1.724 Aufrufen) und 3 auf Instagram (bei 2.369 Plays); noch wenige Daten, daher als Test.",
+   "status": "offen"
   }
  ]
 }
