@@ -1,0 +1,247 @@
+{
+ "id": "029-eine-stunde",
+ "title": "Eine Stunde pro Woche",
+ "style": "punch",
+ "note": "angenommen: 8 h pro Arbeitstag",
+ "scenes": [
+  {
+   "vo": "Jeden Samstag gibt sie eine Stunde Essen aus.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Jeden Samstag",
+     "gibt sie eine",
+     "*Stunde* Essen aus."
+    ]
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Das sind 52 Stunden im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "*52 Stunden*",
+     "im Jahr."
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Dabei hat sie einen vollen Job und kaum Zeit.",
+   "head": "",
+   "graphic": {
+    "kind": "none"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Ein Ehrenamt klingt nach einem großen Opfer.",
+   "head": "",
+   "graphic": {
+    "kind": "none"
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Eine Woche hat 168 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 168,
+    "hi": 1,
+    "cols": 24,
+    "label": "168 Stunden",
+    "hiLabel": "eine davon"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Eine davon ist nur 0,6 Prozent.",
+   "head": "",
+   "graphic": {
+    "kind": "ring",
+    "percent": 0.6,
+    "center": "0,6 %"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Hilfst du jede Woche eine Stunde:",
+   "head": "",
+   "graphic": {
+    "kind": "none"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Nach 1 Jahr: 52 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "1 Jahr",
+      "value": 52
+     },
+     {
+      "label": "5 Jahre",
+      "value": 260
+     },
+     {
+      "label": "10 Jahre",
+      "value": 520
+     }
+    ],
+    "show": 1,
+    "unit": "h",
+    "title": "Stunden helfen"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Nach 5 Jahren: 260 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "1 Jahr",
+      "value": 52
+     },
+     {
+      "label": "5 Jahre",
+      "value": 260
+     },
+     {
+      "label": "10 Jahre",
+      "value": 520
+     }
+    ],
+    "show": 2,
+    "unit": "h",
+    "title": "Stunden helfen"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Nach 10 Jahren: 520 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "1 Jahr",
+      "value": 52
+     },
+     {
+      "label": "5 Jahre",
+      "value": 260
+     },
+     {
+      "label": "10 Jahre",
+      "value": 520
+     }
+    ],
+    "show": 3,
+    "unit": "h",
+    "title": "Stunden helfen"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 65 volle Arbeitstage.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind 65",
+     "*volle*",
+     "*Arbeitstage.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Eine Stunde, die für andere zählt.",
+   "head": "",
+   "graphic": {
+    "kind": "none"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Such dir heute einen Ort, wo eine Stunde fehlt.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Such dir heute",
+     "einen Ort, wo",
+     "eine *Stunde fehlt.*"
+    ],
+    "chip": "Wo würdest du helfen?"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und merk dir:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und",
+     "*merk dir:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

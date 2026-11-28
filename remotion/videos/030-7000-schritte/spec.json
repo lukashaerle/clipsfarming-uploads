@@ -1,0 +1,201 @@
+{
+ "id": "030-7000-schritte",
+ "title": "7.000 statt 10.000",
+ "style": "punch",
+ "note": "angenommen: 70 cm, 100/min",
+ "scenes": [
+  {
+   "vo": "Ohne zehntausend Schritte bringt es nichts?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Ohne zehntausend",
+     "Schritte bringt",
+     "*es nichts?*"
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Von wegen. Sie war ein Produktname.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Von wegen.",
+     "Sie war ein",
+     "*Produktname.*"
+    ]
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "1965 hieß ein Schrittzähler so.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "Name",
+      "value": "10.000 Schritte",
+      "hi": true
+     },
+     {
+      "label": "Jahr",
+      "value": "1965"
+     }
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Eine Auswertung von 2025 prüfte 57 Studien.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 57,
+    "unit": "Studien"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Schon bei 7000 Schritten ist der Nutzen ähnlich.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "7.000",
+     "label": "Schritte"
+    },
+    "right": {
+     "value": "10.000",
+     "label": "Schritte"
+    },
+    "hi": "left"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Darüber kommt für die meisten Werte wenig dazu.",
+   "head": "",
+   "graphic": {
+    "kind": "none"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Klar: Das sind Beobachtungsstudien, keine Garantie.",
+   "head": "",
+   "graphic": {
+    "kind": "none"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Wenn ein Schritt 70 Zentimeter hat: 4,9 Kilometer.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 4.9,
+    "decimals": 1,
+    "unit": "Kilometer"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Bei 4000 Schritten fehlen dir 3000 zum Ziel.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "4.000",
+     "label": "heute"
+    },
+    "right": {
+     "value": "7.000",
+     "label": "Ziel"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Bei 100 Schritten pro Minute sind das 30 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Bei 100 Schritten",
+     "pro Minute sind",
+     "das *30 Minuten.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Schau auf deine Schrittzahl, leg 1000 drauf.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Schau auf deine",
+     "Schrittzahl,",
+     "leg *1000 drauf.*"
+    ],
+    "chip": "Wie viele Schritte gehst du?"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und merk dir:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und",
+     "*merk dir:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
