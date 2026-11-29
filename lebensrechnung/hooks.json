@@ -37,6 +37,8 @@
   "027-arbeitsweg": "frage",
   "028-730-stunden-vorlesen": "zahl",
   "029-eine-stunde": "szene",
-  "030-7000-schritte": "mythos"
+  "030-7000-schritte": "mythos",
+  "031-zweieinhalb-tage-warten": "frage",
+  "032-81-tage-zaehneputzen": "zahl"
  }
 }

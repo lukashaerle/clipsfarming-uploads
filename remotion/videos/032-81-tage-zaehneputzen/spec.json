@@ -1,0 +1,229 @@
+{
+ "id": "032-81-tage-zaehneputzen",
+ "title": "81 Tage Zähneputzen",
+ "style": "punch",
+ "note": "angenommen: 2 × 2 Min. täglich",
+ "scenes": [
+  {
+   "vo": "Du putzt in deinem Leben rund 81 Tage lang Zähne.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Du putzt in deinem",
+     "Leben rund *81 Tage*",
+     "lang Zähne."
+    ]
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Ohne einmal darüber nachzudenken.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Ohne einmal",
+     "darüber",
+     "*nachzudenken.*"
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Zweimal am Tag, je 2 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "Mal am Tag",
+      "value": "2"
+     },
+     {
+      "label": "Minuten je Mal",
+      "value": "2",
+      "hi": true
+     }
+    ]
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das sind im Jahr rund 24 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 24,
+    "unit": "Stunden im Jahr"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Ein ganzer Tag, jedes Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 24,
+    "hi": 24,
+    "cols": 6,
+    "label": "24 Stunden",
+    "hiLabel": "ein ganzer Tag"
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "right"
+   },
+   "key": "Tag"
+  },
+  {
+   "vo": "Mal 80 Jahre: 1947 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 1947,
+    "unit": "Stunden"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 81 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 81,
+    "hi": 81,
+    "cols": 9,
+    "label": "81 Tage",
+    "hiLabel": "Zähneputzen"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Zweimal am Tag, ohne nachzudenken.",
+   "head": "",
+   "graphic": {
+    "kind": "none"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Du kannst Gewohnheiten längst.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Du kannst",
+     "Gewohnheiten",
+     "*längst.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Häng 2 Minuten Neues ans Zähneputzen.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "Zähneputzen",
+      "value": "2 Min."
+     },
+     {
+      "label": "plus Neues",
+      "value": "2 Min.",
+      "hi": true
+     }
+    ]
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Etwa einen Satz einer neuen Sprache.",
+   "head": "",
+   "graphic": {
+    "kind": "none"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Wieder 24 Stunden im Jahr, ohne neuen Termin.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 24,
+    "unit": "Stunden im Jahr"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "right"
+   },
+   "key": "24"
+  },
+  {
+   "vo": "Häng heute Abend 2 Minuten Neues dran.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Häng heute",
+     "Abend 2 Minuten",
+     "*Neues dran.*"
+    ],
+    "chip": "Neue Sprache oder Buch?"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und merk dir:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und",
+     "*merk dir:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "id": "031-zweieinhalb-tage-warten",
+ "title": "Zweieinhalb Tage Warten",
+ "style": "punch",
+ "note": "angenommen: 10 Min. Warten täglich",
+ "scenes": [
+  {
+   "vo": "Wie viel deines Jahres verbringst du mit Warten?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wie viel deines",
+     "Jahres verbringst du",
+     "mit *Warten?*"
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Rund zweieinhalb Tage am Stück, jedes Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Rund zweieinhalb",
+     "Tage am Stück,",
+     "*jedes Jahr.*"
+    ]
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Kasse, Bahnsteig, Wartezimmer, Ladebalken.",
+   "head": "",
+   "graphic": {
+    "kind": "none"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Wenn du täglich 10 Minuten wartest,",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 10,
+    "unit": "Minuten pro Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "sind das im Jahr 3650 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "10",
+     "label": "Minuten pro Tag"
+    },
+    "right": {
+     "value": "3650",
+     "label": "Minuten im Jahr"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das sind 61 Stunden im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 61,
+    "unit": "Stunden im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Also zweieinhalb Tage rund um die Uhr.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "Stunden",
+      "value": "61"
+     },
+     {
+      "label": "Tage",
+      "value": "2,5",
+      "hi": true
+     }
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "right"
+   },
+   "key": "zweieinhalb"
+  },
+  {
+   "vo": "In 60 Jahren: 152 Tage, fünf Monate.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 152,
+    "unit": "Tage Warten"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "left"
+   },
+   "key": "152"
+  },
+  {
+   "vo": "Diese Zeit ist schon da.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Diese Zeit",
+     "ist *schon da.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "10 Minuten reichen für 10 Vokabeln.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "10",
+     "label": "Minuten"
+    },
+    "right": {
+     "value": "10",
+     "label": "Vokabeln"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das sind 3650 Vokabeln im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 3650,
+    "unit": "Vokabeln im Jahr"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   },
+   "key": "3650"
+  },
+  {
+   "vo": "Wähl jetzt: Lernen oder einfach durchatmen.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wähl jetzt:",
+     "Lernen oder",
+     "einfach *durchatmen.*"
+    ],
+    "chip": "Lernen oder durchatmen?"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und",
+     "*denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
