@@ -1,0 +1,44 @@
+== 024-100000-schlaege | start 2026-11-29T01:18:10Z | Linux x86_64, 4 cpus
+  s09 22.06-24.93  Klar: Dein Puls ist anders. Das ist ein Beispiel.
+  s10 25.06-27.18  Es arbeitet ohne Pause. Für dich.
+  s11 27.31-29.57  Hand auf die Brust, zähl zehn Schläge mit.
+  s12 29.81-30.43  Und denk dran:
+ton: fertig in 34 s
+CUTS   12 sentences | loudest sound right outside a cut: -22 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -77 dB
+WORDS  67 of 73 script words heard, each sentence listened to on its own | words the recognition was unsure about: s04 '4' (0.34), s12 'Und' (0.39), s11 'zehn' (0.41), s06 'Im' (0.47)
+LEVEL  sentences between -16.1 and -14.0 dBFS (middle -15.1)
+FLOW   pauses between sentences 0.12 to 0.38 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s03 after '70' 0.31 s, s04 after 'Minuten,' 0.26 s, s05 after 'Stunden,' 0.23 s, s06 after '36' 0.29 s, s07 after '2' 0.25 s, s08 after 'so,' 0.19 s, s08 after 'ohne' 0.18 s, s09 after 'Klar,' 0.16 s, s09 after 'anders.' 0.30 s, s10 after 'Pause.' 0.23 s, s11 after 'zählt' 0.16 s
+hoerpruefung: bitte anhoeren
+  - s04: script 'Mal 60 Minuten: 4200 pro Stunde.' | heard 'Mal 60 Minuten 4 .200 pro Stunde.'
+  - s05: script 'Mal 24 Stunden: hunderttausendachthundert.' | heard 'Mal 24 Stunden, 100 .800.'
+  - s06: script 'Im Jahr: 36,8 Millionen.' | heard 'Im Jahr 36 ,8 Millionen.'
+  - s07: script 'Und in 80 Jahren: 2,9 Milliarden.' | heard 'und in 80 Jahren 2 ,9 Milliarden.'
+  - s11: script 'Hand auf die Brust, zähl zehn Schläge mit.' | heard 'Hand auf die Brust zählt zehn Schläge mit.'
+  - s12: script 'Und denk dran:' | heard 'Und denkt dran!'
+  - s03: a pause of 0.31 s after '70', where the script has no comma or full stop
+  - s06: a pause of 0.29 s after '36', where the script has no comma or full stop
+laenge: 32.0 s (1920 Bilder)
+SAFE ZONE  24 stills | all clear
+GLITCH 024-100000-schlaege-1080p.mp4: 3 of 1920 frames broken (s: 27.75, 29.20, 29.47)
+full hd: kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH 024-100000-schlaege-1080p.mp4: none of 1920 frames broken
+full hd: fertig in 661 s
+GLITCH c000.mov: 199 of 600 frames broken (s: 0.22, 0.23, 0.25, 0.35, 0.37, 0.38, 0.40, 0.72, 0.73, 0.75, 0.77, 0.78 ...)
+4k: abschnitt 0 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: 199 of 600 frames broken (s: 0.03, 0.05, 0.07, 0.08, 0.10, 0.12, 0.13, 0.30, 0.48, 0.55, 0.57, 0.58 ...)
+4k: abschnitt 1 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: 111 of 600 frames broken (s: 0.08, 0.20, 0.22, 0.23, 0.25, 0.33, 0.50, 0.52, 0.53, 0.55, 0.92, 1.23 ...)
+4k: abschnitt 2 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c002.mov: none of 600 frames broken
+GLITCH c003.mov: 22 of 120 frames broken (s: 0.32, 0.33, 0.43, 0.45, 0.52, 0.53, 0.87, 0.88, 0.90, 1.03, 1.05, 1.07 ...)
+4k: abschnitt 3 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c003.mov: none of 120 frames broken
+GLITCH 024-100000-schlaege-4K.mp4: none of 1920 frames broken
+4k: fertig in 2575 s (4 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=32.000000|size=10374742 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=32.000000|size=33545216 
+== 024-100000-schlaege | fertig 2026-11-29T02:13:16Z
