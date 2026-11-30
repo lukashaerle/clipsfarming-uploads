@@ -91,6 +91,7 @@ nichts lesen, nichts in andere Kanäle oder Direktnachrichten schreiben, niemals
    ```
    (Der Slack-Connector nutzt normales Markdown: **fett**. Die Webhook-Nachrichten nutzen *fett*.)
    Dies ist der einzige erlaubte Einsatz des Slack-Connectors außer dem Notfall-Weg aus Abschnitt 5.
-3. Zum Schluss eine Bot-Nachricht per `$SLACK_WEBHOOK_LR_UPLOADS`:
-   `<@U0CJ23KT5MK> *Freigabe gesucht:* „<Titel 1>“ (<time>) und „<Titel 2>“ (<time>) – bitte ✅ unter das jeweilige Video.`
-   Eingeplant wird danach automatisch vom Mac (Aufgabe „Lebensrechnung Freigabe“), sobald dein ✅ da ist.
+3. Zum Schluss eine Bot-Nachricht per `$SLACK_WEBHOOK_LR_UPLOADS` – OHNE Erwähnung von Lukas (keine Push-Nachricht in der Nacht):
+   `*Bereit für die Sammel-Freigabe:* „<Titel 1>“ (<time>) und „<Titel 2>“ (<time>) – kommen um 07:30 in die Sammel-Freigabe.`
+   Seit 01.12.2026 gibt Lukas alle Videos aller Kanäle einmal am Tag frei (Aufgabe „SAMMEL-FREIGABE 07:30“). Diese setzt das ✅ unter die Videos;
+   eingeplant wird danach wie bisher automatisch vom Mac (Aufgabe „Lebensrechnung Freigabe“).
