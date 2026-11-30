@@ -1,0 +1,40 @@
+== 025-licht-arbeit | start 2026-11-30T01:14:02Z | Linux x86_64, 4 cpus
+  s09 22.56-24.62  Das Licht liegt genau in deiner Arbeitszeit.
+  s10 24.81-27.25  Eine halbe Stunde draußen holt 6 Prozent zurück.
+  s11 27.56-29.14  Nimm morgen die Mittagspause draußen.
+  s12 29.31-29.95  Und denk dran:
+ton: fertig in 34 s
+CUTS   12 sentences | loudest sound right outside a cut: -70 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -76 dB
+WORDS  73 of 78 script words heard, each sentence listened to on its own | words the recognition was unsure about: s12 'Und' (0.40), s10 'Prozent' (0.42)
+LEVEL  sentences between -15.8 and -13.5 dBFS (middle -15.2)
+FLOW   pauses between sentences 0.12 to 0.46 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s03 after 'Sonne' 0.29 s
+hoerpruefung: bitte anhoeren
+  - s03: script 'Berlin: Sonne von 7:54 bis 15:55 Uhr.' | heard 'Berlin. Sonne von 7 .54 Uhr bis 15 .55 Uhr.'
+  - s05: script 'Bist du von 7:30 bis 17:30 unterwegs:' | heard 'Bist du von 7 .30 Uhr bis 17 .30 Uhr unterwegs?'
+  - s12: script 'Und denk dran:' | heard 'Und denkt dran!'
+  - s03: a pause of 0.29 s after 'Sonne', where the script has no comma or full stop
+laenge: 32.0 s (1920 Bilder)
+SAFE ZONE  24 stills | all clear
+GLITCH 025-licht-arbeit-1080p.mp4: 5 of 1920 frames broken (s: 14.85, 28.87, 28.98, 29.10, 29.20)
+full hd: kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH 025-licht-arbeit-1080p.mp4: none of 1920 frames broken
+full hd: fertig in 710 s
+GLITCH c000.mov: 181 of 600 frames broken (s: 0.32, 0.33, 0.35, 0.37, 0.38, 0.58, 0.60, 0.62, 0.63, 0.72, 0.82, 0.83 ...)
+4k: abschnitt 0 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: 242 of 600 frames broken (s: 0.08, 0.17, 0.18, 0.20, 0.22, 0.23, 0.32, 0.33, 0.35, 0.37, 0.38, 0.40 ...)
+4k: abschnitt 1 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: 133 of 600 frames broken (s: 0.13, 0.15, 0.17, 0.18, 0.20, 0.43, 0.65, 0.73, 0.75, 0.77, 1.07, 1.08 ...)
+4k: abschnitt 2 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c002.mov: none of 600 frames broken
+GLITCH c003.mov: 36 of 120 frames broken (s: 0.13, 0.27, 0.28, 0.35, 0.47, 0.48, 0.60, 0.62, 0.63, 0.85, 0.87, 0.88 ...)
+4k: abschnitt 3 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c003.mov: none of 120 frames broken
+GLITCH 025-licht-arbeit-4K.mp4: none of 1920 frames broken
+4k: fertig in 2780 s (4 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=32.000000|size=10343977 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=32.000000|size=33474959 
+== 025-licht-arbeit | fertig 2026-11-30T02:13:26Z
