@@ -1,0 +1,36 @@
+== 026-dankesbrief | start 2026-11-30T02:13:26Z | Linux x86_64, 4 cpus
+  s10 20.56-23.06  An den vier Adventssonntagen: 20 Minuten.
+  s11 23.31-25.25  Es zählt die Geste, nicht die Worte.
+  s12 25.56-27.95  Schreib heute drei Sätze an jemanden, der dir half.
+  s13 28.06-28.88  Und stell dir vor:
+ton: fertig in 37 s
+CUTS   13 sentences | loudest sound right outside a cut: -72 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -79 dB
+WORDS  81 of 84 script words heard, each sentence listened to on its own | words the recognition was unsure about: s02 'Und' (0.40), s10 'vier' (0.41)
+LEVEL  sentences between -16.2 and -14.0 dBFS (middle -15.1)
+FLOW   pauses between sentences 0.11 to 0.40 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s02 after 'denkt,' 0.22 s, s03 after 'sie,' 0.19 s, s06 after 'unterschätzt.' 0.38 s, s10 after '20' 0.23 s
+hoerpruefung: bitte anhoeren
+  - s01: script 'Sie schreibt ihrer alten Lehrerin drei Sätze.' | heard 'Sie schreit ihre alten Lehrerin drei Sätze.'
+  - s05: script 'In vier Versuchen schrieben Menschen Dankesbriefe.' | heard 'In vier Versuchen schreiben Menschen Dankesbriefe.'
+  - s10: a pause of 0.23 s after '20', where the script has no comma or full stop
+laenge: 30.0 s (1800 Bilder)
+SAFE ZONE  26 stills | all clear
+GLITCH 026-dankesbrief-1080p.mp4: 6 of 1800 frames broken (s: 11.53, 25.88, 27.37, 27.60, 27.72, 27.80)
+full hd: kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH 026-dankesbrief-1080p.mp4: none of 1800 frames broken
+full hd: fertig in 680 s
+GLITCH c000.mov: 141 of 600 frames broken (s: 0.57, 0.58, 0.60, 0.62, 0.68, 0.70, 0.72, 0.73, 0.80, 0.98, 1.00, 1.10 ...)
+4k: abschnitt 0 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: 232 of 600 frames broken (s: 0.13, 0.15, 0.17, 0.18, 0.20, 0.27, 0.28, 0.30, 0.32, 0.33, 0.35, 0.37 ...)
+4k: abschnitt 1 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: 151 of 600 frames broken (s: 0.05, 0.07, 0.08, 0.17, 0.18, 0.20, 0.22, 0.23, 0.25, 0.27, 0.28, 0.35 ...)
+4k: abschnitt 2 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c002.mov: none of 600 frames broken
+GLITCH 026-dankesbrief-4K.mp4: none of 1800 frames broken
+4k: fertig in 2622 s (3 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=30.016000|size=10091844 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=30.000000|size=32539411 
+== 026-dankesbrief | fertig 2026-11-30T03:09:50Z
