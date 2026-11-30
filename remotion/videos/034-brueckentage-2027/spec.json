@@ -1,0 +1,248 @@
+{
+ "id": "034-brueckentage-2027",
+ "title": "Brückentage 2027",
+ "style": "punch",
+ "scenes": [
+  {
+   "vo": "Sie schlägt den Kalender 2027 auf.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Sie schlägt",
+     "den Kalender",
+     "*2027* auf."
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Vier Feiertage fallen aufs Wochenende.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Vier Feiertage",
+     "fallen aufs",
+     "*Wochenende.*"
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Der erste Mai, der dritte Oktober, beide Weihnachtstage.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "1. Mai",
+      "value": "Sa"
+     },
+     {
+      "label": "3. Oktober",
+      "value": "So"
+     },
+     {
+      "label": "25. Dezember",
+      "value": "Sa"
+     },
+     {
+      "label": "26. Dezember",
+      "value": "So"
+     }
+    ]
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "key": "Weihnachtstage",
+   "cap": "Der 1. Mai, der 3. Oktober, beide Weihnachtstage."
+  },
+  {
+   "vo": "256 Arbeitstage, 2026 waren es 254 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "254",
+     "label": "Arbeitstage 2026"
+    },
+    "right": {
+     "value": "256",
+     "label": "Arbeitstage 2027"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Ostern: 4 Urlaubstage ergeben 10 freie Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "Ostern",
+      "value": 10
+     },
+     {
+      "label": "Himmelfahrt",
+      "value": 4
+     },
+     {
+      "label": "Pfingsten",
+      "value": 9
+     }
+    ],
+    "show": 1,
+    "unit": "Tage",
+    "title": "freie Tage"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Himmelfahrt: 1 Urlaubstag ergibt 4 freie Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "Ostern",
+      "value": 10
+     },
+     {
+      "label": "Himmelfahrt",
+      "value": 4
+     },
+     {
+      "label": "Pfingsten",
+      "value": 9
+     }
+    ],
+    "show": 2,
+    "unit": "Tage",
+    "title": "freie Tage"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Pfingsten: 4 Urlaubstage ergeben 9 freie Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "Ostern",
+      "value": 10
+     },
+     {
+      "label": "Himmelfahrt",
+      "value": 4
+     },
+     {
+      "label": "Pfingsten",
+      "value": 9
+     }
+    ],
+    "show": 3,
+    "unit": "Tage",
+    "title": "freie Tage"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Zusammen: 9 Urlaubstage, 23 freie Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 23,
+    "unit": "freie Tage"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Klar: Gezählt sind nur bundesweite Feiertage.",
+   "head": "",
+   "graphic": {
+    "kind": "none"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Wer jetzt plant, holt mehr raus.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wer jetzt plant,",
+     "holt *mehr raus.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Trag dir heute deine 3 Brücken ein.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Trag dir heute",
+     "deine 3 *Brücken*",
+     "ein."
+    ],
+    "chip": "Ostern oder Pfingsten?"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und stell dir vor:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und stell",
+     "dir *vor:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

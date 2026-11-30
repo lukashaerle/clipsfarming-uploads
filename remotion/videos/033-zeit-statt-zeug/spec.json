@@ -1,0 +1,209 @@
+{
+ "id": "033-zeit-statt-zeug",
+ "title": "Zeit statt Zeug",
+ "style": "punch",
+ "note": "angenommen: 4 Std. pro Monat",
+ "scenes": [
+  {
+   "vo": "Ein teures Geschenk bringt dich näher?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Ein teures",
+     "Geschenk bringt",
+     "dich *näher?*"
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Von wegen. Erlebnisse wirken stärker.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Von wegen.",
+     "Erlebnisse",
+     "wirken *stärker.*"
+    ]
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "In 4 Studien war es genau so.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 4,
+    "unit": "Studien"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Ein Ausflug stärkt mehr als ein Paket.",
+   "head": "",
+   "graphic": {
+    "kind": "none"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Er löst einfach mehr Gefühle aus.",
+   "head": "",
+   "graphic": {
+    "kind": "none"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Doch 78 % kauften zuletzt nur ein Ding.",
+   "head": "",
+   "graphic": {
+    "kind": "bars",
+    "bars": [
+     {
+      "label": "Ding",
+      "value": 78,
+      "hi": true
+     },
+     {
+      "label": "Erlebnis",
+      "value": 22
+     }
+    ],
+    "unit": "%"
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Wenn du jeden Monat 4 Stunden schenkst:",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "Mal im Jahr",
+      "value": "12"
+     },
+     {
+      "label": "Stunden je Mal",
+      "value": "4",
+      "hi": true
+     }
+    ]
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 48 Stunden im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 48,
+    "unit": "Stunden im Jahr"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Zwei volle Tage, nur für euch.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 12,
+    "hi": 12,
+    "cols": 6,
+    "label": "12 Nachmittage",
+    "hiLabel": "nur für euch"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Auch ein Fotoalbum voller Gefühl zählt.",
+   "head": "",
+   "graphic": {
+    "kind": "none"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Gefühl schlägt Verpackung.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Gefühl schlägt",
+     "*Verpackung.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Schreib einen Gutschein und häng ein Datum dran.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Schreib einen",
+     "Gutschein und häng",
+     "ein *Datum dran.*"
+    ],
+    "chip": "Eher Kino oder Wandern?"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und frag dich:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und",
+     "*frag dich:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
