@@ -1,0 +1,263 @@
+{
+ "id": "036-23-leute-ein-geburtstag",
+ "title": "23 Leute, ein Geburtstag",
+ "style": "punch",
+ "note": "angenommen: gleich verteilt",
+ "scenes": [
+  {
+   "vo": "Auf der Weihnachtsfeier sind 23 Leute.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Auf der",
+     "Weihnachtsfeier",
+     "sind *23 Leute.*"
+    ]
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Zwei haben wohl am selben Tag Geburtstag.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Zwei haben wohl",
+     "am selben Tag",
+     "*Geburtstag.*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Bei 23 Leuten gibt es 253 Paare.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 253,
+    "unit": "Paare im Raum"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Jedes Paar ist eine Chance: 50,7 Prozent.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "23 Leute",
+      "value": 50.7
+     },
+     {
+      "label": "30 Leute",
+      "value": 70.6
+     },
+     {
+      "label": "40 Leute",
+      "value": 89.1
+     },
+     {
+      "label": "57 Leute",
+      "value": 99.0
+     }
+    ],
+    "show": 1,
+    "unit": "%",
+    "title": "Chance auf Treffer"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Bei 30 Leuten: 70,6 Prozent.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "23 Leute",
+      "value": 50.7
+     },
+     {
+      "label": "30 Leute",
+      "value": 70.6
+     },
+     {
+      "label": "40 Leute",
+      "value": 89.1
+     },
+     {
+      "label": "57 Leute",
+      "value": 99.0
+     }
+    ],
+    "show": 2,
+    "unit": "%",
+    "title": "Chance auf Treffer"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Bei 40 Leuten: 89,1 Prozent.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "23 Leute",
+      "value": 50.7
+     },
+     {
+      "label": "30 Leute",
+      "value": 70.6
+     },
+     {
+      "label": "40 Leute",
+      "value": 89.1
+     },
+     {
+      "label": "57 Leute",
+      "value": 99.0
+     }
+    ],
+    "show": 3,
+    "unit": "%",
+    "title": "Chance auf Treffer"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Bei 57 Leuten sind es 99 Prozent.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "23 Leute",
+      "value": 50.7
+     },
+     {
+      "label": "30 Leute",
+      "value": 70.6
+     },
+     {
+      "label": "40 Leute",
+      "value": 89.1
+     },
+     {
+      "label": "57 Leute",
+      "value": 99.0
+     }
+    ],
+    "show": 4,
+    "unit": "%",
+    "title": "Chance auf Treffer"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Zufälle sind häufiger, als du denkst.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Zufälle sind",
+     "häufiger,",
+     "als du *denkst.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Dass jemand deinen Tag teilt: nur 5,9 Prozent.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "50,7 %",
+     "label": "irgendwer teilt"
+    },
+    "right": {
+     "value": "5,9 %",
+     "label": "jemand teilt deinen"
+    },
+    "hi": "left"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Klar: Das gilt bei gleich verteilten Geburtstagen.",
+   "head": "",
+   "graphic": {
+    "kind": "none"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Frag auf deiner nächsten Feier in die Runde.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Frag auf deiner",
+     "nächsten Feier",
+     "in die *Runde.*"
+    ],
+    "chip": "Ja oder nein: schon erlebt?"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und stell dir vor:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und stell",
+     "*dir vor:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "id": "035-ein-satz-am-tag",
+ "title": "Ein Satz am Tag",
+ "style": "punch",
+ "note": "angenommen: 12 Wörter pro Satz",
+ "scenes": [
+  {
+   "vo": "Was war letztes Jahr an Nikolaus?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Was war",
+     "letztes Jahr",
+     "an *Nikolaus?*"
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Die meisten Tage verschwimmen einfach.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Die meisten Tage",
+     "*verschwimmen*",
+     "*einfach.*"
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Die Lösung: Ein Satz am Abend. Etwa 12 Wörter lang.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 12,
+    "unit": "Wörter, ein Satz"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das dauert eine Minute. Im Jahr rund 6 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "1",
+     "label": "Minute am Abend"
+    },
+    "right": {
+     "value": "6",
+     "label": "Stunden im Jahr"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Nach 1 Jahr: 365 Sätze.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "1 Jahr",
+      "value": 365
+     },
+     {
+      "label": "5 Jahre",
+      "value": 1825
+     },
+     {
+      "label": "10 Jahre",
+      "value": 3650
+     }
+    ],
+    "show": 1,
+    "unit": "Sätze",
+    "title": "Sätze gesamt"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Nach 5 Jahren: 1825 Sätze.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "1 Jahr",
+      "value": 365
+     },
+     {
+      "label": "5 Jahre",
+      "value": 1825
+     },
+     {
+      "label": "10 Jahre",
+      "value": 3650
+     }
+    ],
+    "show": 2,
+    "unit": "Sätze",
+    "title": "Sätze gesamt"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Nach 10 Jahren: 3650 Sätze.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "1 Jahr",
+      "value": 365
+     },
+     {
+      "label": "5 Jahre",
+      "value": 1825
+     },
+     {
+      "label": "10 Jahre",
+      "value": 3650
+     }
+    ],
+    "show": 3,
+    "unit": "Sätze",
+    "title": "Sätze gesamt"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Das sind rund vierundvierzigtausend Wörter.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 44000,
+    "unit": "Wörter"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "cap": "Das sind rund 44.000 Wörter.",
+   "key": "vierund"
+  },
+  {
+   "vo": "Das ist so viel wie ein dünner Roman.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das ist so viel",
+     "wie ein dünner",
+     "*Roman.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Klar: Gerechnet mit 12 Wörtern pro Satz, nicht mehr.",
+   "head": "",
+   "graphic": {
+    "kind": "none"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Schreib heute Abend einen Satz über diesen Tag.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Schreib heute",
+     "Abend einen Satz",
+     "über *diesen Tag.*"
+    ],
+    "chip": "Heute oder morgen starten?"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und",
+     "*denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
