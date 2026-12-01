@@ -15,6 +15,7 @@
   "shorts"
  ],
  "id": "025-licht-arbeit",
- "status": "freigabe-angefragt",
- "style": "punch"
+ "status": "verpasst",
+ "style": "punch",
+ "grund": "Freigabe (✅) lag vor, aber beim Lauf am 01.12. 12:59 UTC war 11:30 UTC schon vorbei; nicht gepostet."
 }
