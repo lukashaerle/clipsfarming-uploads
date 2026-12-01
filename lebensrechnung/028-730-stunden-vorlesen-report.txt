@@ -1,0 +1,28 @@
+== 028-730-stunden-vorlesen | start 2026-12-01T03:13:59Z | Linux x86_64, 4 cpus
+  s10 25.81-27.82  Das sind gut 30 Tage rund um die Uhr.
+  s11 28.06-29.91  Ein ganzer Monat, nur für euch.
+  s12 30.06-32.33  Lies heute Abend einem Menschen eine Seite vor.
+  s13 32.56-33.23  Und merk dir:
+ton: fertig in 35 s
+CUTS   13 sentences | loudest sound right outside a cut: -35 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -81 dB
+WORDS  76 of 82 script words heard, each sentence listened to on its own | words the recognition was unsure about: none
+LEVEL  sentences between -16.2 and -14.0 dBFS (middle -15.2)
+FLOW   pauses between sentences 0.11 to 0.63 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s07 after 'Jahren,' 0.26 s, s08 after 'Jahren,' 0.24 s, s09 after 'Jahren,' 0.22 s
+hoerpruefung: bitte anhoeren
+  - s03: script 'Von 67,7 auf 76,4 Prozent.' | heard 'Von 67 ,7 auf 76 ,4 Prozent.'
+  - s05: script '15 Minuten sind 1 Prozent deines Tages.' | heard '15 Minuten sind 1 % deines Tages.'
+  - s12: script 'Lies heute Abend einem Menschen eine Seite vor.' | heard 'Lies heute Abend eine Menschen eine Seite vor.'
+  - s13: script 'Und merk dir:' | heard 'und merkt ihr.'
+laenge: 34.0 s (2040 Bilder)
+SAFE ZONE  26 stills | all clear
+GLITCH 028-730-stunden-vorlesen-1080p.mp4: 2 of 2040 frames broken (s: 31.82, 32.22)
+full hd: kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH 028-730-stunden-vorlesen-1080p.mp4: none of 2040 frames broken
+full hd: fertig in 734 s
+GLITCH 028-730-stunden-vorlesen-4K.mp4: none of 2040 frames broken
+4k: fertig in 228 s (4 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=34.005000|size=11293387 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=34.000000|size=36116778 
+== 028-730-stunden-vorlesen | fertig 2026-12-01T03:31:21Z
