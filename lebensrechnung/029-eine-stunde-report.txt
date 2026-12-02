@@ -1,0 +1,28 @@
+== 029-eine-stunde | start 2026-12-02T01:52:15Z | Linux x86_64, 4 cpus
+  s11 24.56-26.80  Das sind 65 volle Arbeitstage.
+  s12 27.06-28.97  Eine Stunde, die für andere zählt.
+  s13 29.31-31.81  Such dir heute einen Ort, wo eine Stunde fehlt.
+  s14 32.06-32.66  Und merk dir:
+ton: fertig in 20 s
+CUTS   14 sentences | loudest sound right outside a cut: -55 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -70 dB
+WORDS  skipped, no recognition model here (LocalEntryNotFoundError)
+LEVEL  sentences between -16.5 and -14.2 dBFS (middle -15.1)
+FLOW   pauses between sentences 0.14 to 0.35 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s08 after 'Jahr:' 0.25 s, s09 after 'Jahren:' 0.18 s, s10 after 'Jahren:' 0.14 s
+hoerpruefung: ok
+laenge: 34.0 s (2040 Bilder)
+SAFE ZONE  28 stills | all clear
+GLITCH 029-eine-stunde-1080p.mp4: none of 2040 frames broken
+full hd: fertig in 248 s
+GLITCH c002.mov: 84 of 600 frames broken (s: 0.03, 0.13, 0.32, 0.33, 0.35, 0.37, 0.38, 0.40, 0.42, 0.43, 0.55, 0.63 ...)
+4k: abschnitt 2 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c002.mov: none of 600 frames broken
+GLITCH c003.mov: 37 of 240 frames broken (s: 0.18, 0.28, 0.30, 0.40, 0.77, 1.22, 1.23, 1.37, 1.38, 1.40, 1.42, 1.62 ...)
+4k: abschnitt 3 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c003.mov: none of 240 frames broken
+GLITCH 029-eine-stunde-4K.mp4: none of 2040 frames broken
+4k: fertig in 941 s (4 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=34.005000|size=10697255 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=34.000000|size=34102482 
+== 029-eine-stunde | fertig 2026-12-02T02:12:50Z
