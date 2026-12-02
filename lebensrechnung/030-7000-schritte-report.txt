@@ -1,0 +1,34 @@
+== 030-7000-schritte | start 2026-12-02T02:12:50Z | Linux x86_64, 4 cpus
+  s09 23.06-25.62  Bei 4000 Schritten fehlen dir 3000 zum Ziel.
+  s10 25.81-28.50  Bei 100 Schritten pro Minute sind das 30 Minuten.
+  s11 28.81-31.27  Schau auf deine Schrittzahl, leg 1000 drauf.
+  s12 31.56-32.20  Und merk dir:
+ton: fertig in 18 s
+CUTS   12 sentences | loudest sound right outside a cut: -29 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -78 dB
+WORDS  skipped, no recognition model here (LocalEntryNotFoundError)
+LEVEL  sentences between -15.9 and -13.9 dBFS (middle -15.2)
+FLOW   pauses between sentences 0.11 to 0.54 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s02 after 'wegen.' 0.29 s, s07 after 'Klar:' 0.22 s, s08 after 'hat:' 0.25 s, s11 after 'Schrittzahl,' 0.16 s
+hoerpruefung: ok
+laenge: 34.0 s (2040 Bilder)
+SAFE ZONE  24 stills | all clear
+GLITCH 030-7000-schritte-1080p.mp4: none of 2040 frames broken
+full hd: fertig in 239 s
+GLITCH c000.mov: 111 of 600 frames broken (s: 0.55, 0.57, 0.58, 0.60, 0.62, 0.72, 0.82, 0.90, 1.30, 1.32, 1.33, 1.35 ...)
+4k: abschnitt 0 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: 101 of 600 frames broken (s: 0.18, 0.32, 0.33, 0.35, 0.37, 0.38, 0.52, 0.53, 0.55, 0.57, 0.70, 0.78 ...)
+4k: abschnitt 1 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: 96 of 600 frames broken (s: 0.13, 0.28, 0.38, 0.70, 0.72, 0.73, 0.75, 0.77, 0.78, 0.80, 0.82, 0.83 ...)
+4k: abschnitt 2 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c002.mov: none of 600 frames broken
+GLITCH c003.mov: 33 of 240 frames broken (s: 0.18, 0.32, 0.80, 1.02, 1.75, 1.92, 2.27, 2.35, 2.37, 2.38, 2.40, 2.65 ...)
+4k: abschnitt 3 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c003.mov: none of 240 frames broken
+GLITCH 030-7000-schritte-4K.mp4: none of 2040 frames broken
+4k: fertig in 2237 s (4 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=34.005000|size=10812829 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=34.000000|size=34850835 
+== 030-7000-schritte | fertig 2026-12-02T02:54:37Z
