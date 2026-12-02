@@ -1,0 +1,261 @@
+{
+ "id": "037-ab-dem-21-heller",
+ "title": "Ab dem 21. wird es heller",
+ "style": "punch",
+ "note": "Feierabend angenommen: 16:30",
+ "scenes": [
+  {
+   "vo": "Am kürzesten Tag geht die Sonne um 15:53 Uhr unter.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Am kürzesten Tag",
+     "geht die Sonne um",
+     "*15:53 Uhr unter.*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Ab dann wird es jeden Tag heller.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Ab dann wird",
+     "es jeden Tag",
+     "*heller.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Von 8:15 Uhr bis 15:53 Uhr ist es hell.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "Sonnenaufgang",
+      "value": "8:15"
+     },
+     {
+      "label": "Sonnenuntergang",
+      "value": "15:53",
+      "hi": true
+     }
+    ]
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Am kürzesten Tag: 7 Stunden 38 Minuten Licht.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "21.12.",
+      "value": 458
+     },
+     {
+      "label": "31.1.",
+      "value": 539
+     },
+     {
+      "label": "21.6.",
+      "value": 1009
+     }
+    ],
+    "show": 1,
+    "unit": "min",
+    "title": "Minuten Tageslicht"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Ende Januar: 8 Stunden 59 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "21.12.",
+      "value": 458
+     },
+     {
+      "label": "31.1.",
+      "value": 539
+     },
+     {
+      "label": "21.6.",
+      "value": 1009
+     }
+    ],
+    "show": 2,
+    "unit": "min",
+    "title": "Minuten Tageslicht"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Im Juni: 16 Stunden 49 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "21.12.",
+      "value": 458
+     },
+     {
+      "label": "31.1.",
+      "value": 539
+     },
+     {
+      "label": "21.6.",
+      "value": 1009
+     }
+    ],
+    "show": 3,
+    "unit": "min",
+    "title": "Minuten Tageslicht"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Ende Januar geht sie erst um 16:49 Uhr unter.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "15:53",
+     "label": "Sonne weg, 21.12."
+    },
+    "right": {
+     "value": "16:49",
+     "label": "Sonne weg, 31.1."
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Am Nachmittag sind das 56 Minuten mehr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 56,
+    "unit": "Minuten mehr Licht"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Insgesamt sind das 81 Minuten mehr Licht.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Insgesamt sind",
+     "das *81 Minuten*",
+     "mehr Licht."
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Schluss um 16:30 Uhr? Dann ist es dunkel.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "Feierabend",
+      "value": "16:30"
+     },
+     {
+      "label": "Sonne 21.12.",
+      "value": "15:53"
+     }
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Ende Januar bist du da noch im Hellen.",
+   "head": "",
+   "graphic": {
+    "kind": "none"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Schau dir morgen den Abendhimmel an.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Schau dir",
+     "morgen den",
+     "*Abendhimmel an.*"
+    ],
+    "chip": "Heimweg hell oder dunkel?"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und merk dir:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und",
+     "*merk dir:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

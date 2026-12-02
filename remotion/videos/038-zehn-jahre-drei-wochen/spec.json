@@ -1,0 +1,214 @@
+{
+ "id": "038-zehn-jahre-drei-wochen",
+ "title": "Zehn Jahre für drei Wochen",
+ "style": "punch",
+ "note": "angenommen: 10 Jahre Wachstum",
+ "scenes": [
+  {
+   "vo": "Dein Baum ist wohl zehn Jahre gewachsen.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Dein Baum ist",
+     "wohl *zehn Jahre*",
+     "gewachsen."
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und steht nur drei Wochen im Wohnzimmer.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und steht nur",
+     "*drei Wochen*",
+     "im Wohnzimmer."
+    ]
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Zehn Jahre sind 520 Wochen.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 520,
+    "unit": "Wochen Wachstum"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Nur 3 davon stehen im Wohnzimmer.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 520,
+    "hi": 3,
+    "cols": 40,
+    "label": "520 Wochen",
+    "hiLabel": "im Wohnzimmer"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 0,6 Prozent seines Lebens.",
+   "head": "",
+   "graphic": {
+    "kind": "ring",
+    "percent": 0.6,
+    "center": "0,6 %"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Jedes Jahr werden rund 25 Millionen Bäume verkauft.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 25,
+    "unit": "Millionen Bäume im Jahr"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Jeder davon hat Jahre gebraucht.",
+   "head": "",
+   "graphic": {
+    "kind": "timeline",
+    "from": 0,
+    "to": 10,
+    "unit": "Jahre",
+    "marks": [
+     {
+      "at": 0,
+      "label": "Setzling"
+     },
+     {
+      "at": 10,
+      "label": "Verkauf"
+     }
+    ],
+    "hiFrom": 0,
+    "hiTo": 10
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Sie standen draußen, bevor sie bei dir leuchten.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "draußen",
+      "value": "10 Jahre"
+     },
+     {
+      "label": "bei dir",
+      "value": "3 Wochen",
+      "hi": true
+     }
+    ]
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Klar: Die zehn Jahre sind eine Schätzung.",
+   "head": "",
+   "graphic": {
+    "kind": "none"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Gute Dinge brauchen Zeit.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Gute Dinge",
+     "brauchen",
+     "*Zeit.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Dein Projekt darf auch zehn Jahre brauchen.",
+   "head": "",
+   "graphic": {
+    "kind": "none"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Fang heute etwas an.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Fang heute",
+     "etwas *an.*"
+    ],
+    "chip": "Neues Hobby oder Projekt?"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und",
+     "*denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
