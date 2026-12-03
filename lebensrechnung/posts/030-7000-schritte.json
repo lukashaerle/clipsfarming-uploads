@@ -15,8 +15,9 @@
   "shorts"
  ],
  "id": "030-7000-schritte",
- "status": "freigegeben-warten",
+ "status": "eingeplant",
  "style": "punch",
- "retryAfter": "2026-12-03T08:05:00Z",
- "hinweis": "YouTube-Tageslimit am 03.12. 07:35Z; unveröffentlichter vidIQ-Entwurf 5afd0c2f-fbff-49bf-b06a-10acb292bcd2 (nicht veröffentlicht)"
+ "hinweis": "YouTube-Tageslimit am 03.12. 07:35Z; unveröffentlichter vidIQ-Entwurf 5afd0c2f-fbff-49bf-b06a-10acb292bcd2 (nicht veröffentlicht)",
+ "postId": "cb7a25c2-8bf9-492a-9a72-2f243e2fa2f6",
+ "youtube": "https://www.youtube.com/watch?v=Y18IgEx6hVM"
 }
