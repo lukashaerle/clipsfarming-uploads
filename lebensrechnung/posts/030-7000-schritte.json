@@ -15,6 +15,8 @@
   "shorts"
  ],
  "id": "030-7000-schritte",
- "status": "freigabe-angefragt",
- "style": "punch"
+ "status": "freigegeben-warten",
+ "style": "punch",
+ "retryAfter": "2026-12-03T08:05:00Z",
+ "hinweis": "YouTube-Tageslimit am 03.12. 07:35Z; unveröffentlichter vidIQ-Entwurf 5afd0c2f-fbff-49bf-b06a-10acb292bcd2 (nicht veröffentlicht)"
 }
