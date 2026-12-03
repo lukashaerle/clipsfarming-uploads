@@ -1,0 +1,242 @@
+{
+ "id": "040-zwei-tage-unter-der-dusche",
+ "title": "Zwei Tage unter der Dusche",
+ "style": "punch",
+ "note": "angenommen: 8 Minuten pro Tag",
+ "scenes": [
+  {
+   "vo": "Wie lange stehst du um 6:40 Uhr unter der Dusche?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wie lange stehst",
+     "du um 6:40 Uhr",
+     "unter der *Dusche?*"
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Bei 8 Minuten sind das 2 Tage im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Bei 8 Minuten",
+     "sind das",
+     "*2 Tage im Jahr.*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Die Rechnung: 8 Minuten mal 365 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "pro Tag",
+      "value": "8 Min"
+     },
+     {
+      "label": "Tage im Jahr",
+      "value": "365"
+     }
+    ]
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das sind 2920 Minuten im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 2920,
+    "unit": "Minuten im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Also 48 Stunden und 40 Minuten im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "48",
+     "label": "Stunden"
+    },
+    "right": {
+     "value": "40",
+     "label": "Minuten"
+    },
+    "hi": "left"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Im ersten Jahr sind das gut 2 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "1 Jahr",
+      "value": 2
+     },
+     {
+      "label": "5 Jahre",
+      "value": 10
+     },
+     {
+      "label": "10 Jahre",
+      "value": 20
+     }
+    ],
+    "show": 1,
+    "unit": "Tage",
+    "title": "Tage unter der Dusche"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Nach 5 Jahren: rund 10 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "1 Jahr",
+      "value": 2
+     },
+     {
+      "label": "5 Jahre",
+      "value": 10
+     },
+     {
+      "label": "10 Jahre",
+      "value": 20
+     }
+    ],
+    "show": 2,
+    "unit": "Tage",
+    "title": "Tage unter der Dusche"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Nach 10 Jahren: rund 20 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "1 Jahr",
+      "value": 2
+     },
+     {
+      "label": "5 Jahre",
+      "value": 10
+     },
+     {
+      "label": "10 Jahre",
+      "value": 20
+     }
+    ],
+    "show": 3,
+    "unit": "Tage",
+    "title": "Tage unter der Dusche"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "2 Minuten mehr sind gut 12 Stunden im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 12,
+    "unit": "Stunden mehr im Jahr"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Du entscheidest ganz allein, wie du die Zeit nutzt.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Du entscheidest",
+     "ganz allein, wie",
+     "du die Zeit *nutzt.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Denk morgen unter der Dusche nur an den Tag.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Denk morgen",
+     "unter der Dusche",
+     "nur an *den Tag.*"
+    ],
+    "chip": "Dusche morgens oder abends?"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und",
+     "*denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+{
+ "id": "039-eine-million-sekunden",
+ "title": "Eine Million Sekunden",
+ "style": "punch",
+ "note": "angenommen: 8.12., 12:30 Uhr",
+ "scenes": [
+  {
+   "vo": "Vor einer Million Sekunden war Donnerstag.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Vor einer",
+     "Million Sekunden",
+     "war *Donnerstag.*"
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Das war Ende November um 22:43 Uhr.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das war Ende",
+     "*November*",
+     "um 22:43 Uhr."
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Eine Million Sekunden sind gut 11 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 11,
+    "unit": "Tage"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Eine Milliarde Sekunden sind schon fast 32 Jahre.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "11",
+     "label": "Tage"
+    },
+    "right": {
+     "value": "32",
+     "label": "Jahre"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Vor einer Milliarde Sekunden war 1995 noch jung.",
+   "head": "",
+   "graphic": {
+    "kind": "timeline",
+    "from": 1995,
+    "to": 2026,
+    "unit": "Jahr",
+    "marks": [
+     {
+      "at": 1995,
+      "label": "1995"
+     },
+     {
+      "at": 2026,
+      "label": "heute"
+     }
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Nimm dir nur 1 Minute am Tag.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "am Tag",
+      "value": "1 Min"
+     },
+     {
+      "label": "im Jahr",
+      "value": "365 Min",
+      "hi": true
+     }
+    ]
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Im Jahr sind das gut 2 Prozent einer Million.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "1 Jahr",
+      "value": 2
+     },
+     {
+      "label": "10 Jahre",
+      "value": 22
+     },
+     {
+      "label": "46 Jahre",
+      "value": 100
+     }
+    ],
+    "show": 1,
+    "unit": "%",
+    "title": "Anteil an 1 Mio. s"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Nach 10 Jahren sind es rund 22 Prozent.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "1 Jahr",
+      "value": 2
+     },
+     {
+      "label": "10 Jahre",
+      "value": 22
+     },
+     {
+      "label": "46 Jahre",
+      "value": 100
+     }
+    ],
+    "show": 2,
+    "unit": "%",
+    "title": "Anteil an 1 Mio. s"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Nach 46 Jahren ist es die ganze Million.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "1 Jahr",
+      "value": 2
+     },
+     {
+      "label": "10 Jahre",
+      "value": 22
+     },
+     {
+      "label": "46 Jahre",
+      "value": 100
+     }
+    ],
+    "show": 3,
+    "unit": "%",
+    "title": "Anteil an 1 Mio. s"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Kleine Zeitstücke werden mit der Zeit riesig.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Kleine Zeitstücke",
+     "werden mit der",
+     "Zeit *riesig.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Gib heute einer Sache 1 Minute.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Gib heute",
+     "einer Sache",
+     "*1 Minute.*"
+    ],
+    "chip": "Sport oder Lesen?"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und",
+     "*denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

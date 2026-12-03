@@ -1,46 +1,47 @@
 {
-  "_info": "Tipps aus der täglichen Lebensrechnung-Tagesreview. Die Tagesreview trägt hier jeden Abend genau einen Tipp ein (status offen). Wer neue Skripte schreibt (Routine 'LEBENSRECHNUNG Skripte'), setzt die offenen Tipps um, soweit sie zu SKRIPTE.md passen, und setzt danach status auf umgesetzt mit der Video-id. Bereits produzierte oder freigegebene Videos werden dafür nicht geändert.",
-  "tipps": [
-    {
-      "datum": "2026-11-27",
-      "tipp": "Beim nächsten neuen Skript den Hook-Typ szene nehmen (Mini-Szene mit einer Person, die man vor sich sieht, wie bei 008, 009 und 013), statt einer reinen Zahl oder Frage im ersten Satz.",
-      "begruendung": "Auf TikTok liegen die 4 Szene-Videos bei Ø 198 Aufrufen, zahl (5 Videos), frage (2, ohne beworbenes 004) und mythos (2) nur bei Ø 86–88; auf Instagram sind alle Typen ähnlich (Ø 130–224), YouTube fehlt heute – noch wenige Daten, daher vorsichtig.",
-      "status": "umgesetzt",
-      "video": "029-eine-stunde"
-    },
-    {
-      "datum": "2026-11-28",
-      "tipp": "Beim nächsten neuen Skript die Kommentarfrage (chip und Posttext) als Entweder-oder-Frage mit zwei kurzen Antworten stellen (z. B. „Eher Plan A oder Plan B?“) statt einer offenen Frage wie „Schreib's in die Kommentare“.",
-      "begruendung": "Über 14 Videos mit offenen Fragen (ohne das beworbene 004) kamen nur 1 Kommentar auf TikTok (bei 1.724 Aufrufen) und 3 auf Instagram (bei 2.369 Plays); noch wenige Daten, daher als Test.",
-      "status": "umgesetzt",
-      "video": "031-zweieinhalb-tage-warten"
-    },
-    {
-      "datum": "2026-11-29",
-      "tipp": "Beim nächsten mythos-Skript die Widerlegung in Szene 2–3 sofort auf den Alltag des Zuschauers übertragen (wie 008: „Wer um halb sieben aufsteht, ist um halb zwölf an diesem Punkt“), mit Zahlen nur aus dem Wochenplan, statt nur eine Prozentzahl zu nennen.",
-      "begruendung": "mythos ist auf TikTok der schwächste Hook-Typ (Ø 82 Aufrufe, 3 Videos; 020 „Vorsätze“ mit reiner Prozent-Widerlegung nur 70 TikTok/124 Instagram), szene mit Alltagsbild liegt bei Ø 178 (5 Videos); wenig Daten, daher als Test.",
-      "status": "umgesetzt",
-      "video": "033-zeit-statt-zeug"
-    },
-    {
-      "datum": "2026-11-30",
-      "tipp": "Beim nächsten neuen Skript mit Kalenderbezug aus dem Wochenplan (Advent, Weihnachten, Silvester) den Anlass schon im ersten Satz als konkretes Bild nennen, wie bei 023 („Was, wenn jedes Türchen 15 Minuten wäre?“), statt ihn erst später zu erwähnen.",
-      "begruendung": "023 „24 Türchen Zeit“ kam auf Instagram in unter 10 Stunden auf 1.254 Plays, rund achtmal so viel wie die übrigen Reels (meist 124–165), auf TikTok aber nur 65; 016 „Noch 39 Tage“ mit Silvester-Bezug lag nur bei 149/116 – erst ein Video, daher als Test.",
-      "status": "umgesetzt",
-      "video": "035-ein-satz-am-tag"
-    },
-    {
-      "datum": "2026-12-01",
-      "tipp": "Beim nächsten zahl-Skript die Zahl an eine Alltagshandlung des Zuschauers binden (wie 012 „1 Buch im Monat sind 720 Bücher“), statt an eine reine Körper- oder Naturzahl wie bei 024 („Dein Herz schlägt hunderttausendmal“).",
-      "begruendung": "zahl liegt auf TikTok bei Ø 88 Aufrufen (6 Videos) gegen szene Ø 174; 012 „720 Bücher“ kam auf 262, 024 „100.000 Schläge“ nur auf 62 (TikTok) und 111 (Instagram) – wenig Daten, daher als Test.",
-      "status": "umgesetzt",
-      "video": "037-ab-dem-21-heller"
-    },
-    {
-      "datum": "2026-12-02",
-      "tipp": "Beim nächsten frage-Skript die Frage als konkretes Bild mit „du“ stellen (Ort, Uhrzeit, Handlung) statt als abstrakte Mengenfrage wie bei 027 „Wie viele Wochen pendelst du pro Jahr?“.",
-      "begruendung": "frage liegt im Median nur bei 203 Aufrufen (5 Videos ohne gekaufte TikTok-Aufrufe bei 004): 027 kam auf 78 TikTok/125 Instagram, 003 auf 143 gesamt, während die Kalender-Frage 023 mit konkretem Türchen-Bild 1.346 erreichte und szene (6 Videos) bei Ø 319 ohne Ausreißer nach unten liegt – wenig Daten, daher als Test.",
-      "status": "offen"
-    }
-  ]
+ "_info": "Tipps aus der täglichen Lebensrechnung-Tagesreview. Die Tagesreview trägt hier jeden Abend genau einen Tipp ein (status offen). Wer neue Skripte schreibt (Routine 'LEBENSRECHNUNG Skripte'), setzt die offenen Tipps um, soweit sie zu SKRIPTE.md passen, und setzt danach status auf umgesetzt mit der Video-id. Bereits produzierte oder freigegebene Videos werden dafür nicht geändert.",
+ "tipps": [
+  {
+   "datum": "2026-11-27",
+   "tipp": "Beim nächsten neuen Skript den Hook-Typ szene nehmen (Mini-Szene mit einer Person, die man vor sich sieht, wie bei 008, 009 und 013), statt einer reinen Zahl oder Frage im ersten Satz.",
+   "begruendung": "Auf TikTok liegen die 4 Szene-Videos bei Ø 198 Aufrufen, zahl (5 Videos), frage (2, ohne beworbenes 004) und mythos (2) nur bei Ø 86–88; auf Instagram sind alle Typen ähnlich (Ø 130–224), YouTube fehlt heute – noch wenige Daten, daher vorsichtig.",
+   "status": "umgesetzt",
+   "video": "029-eine-stunde"
+  },
+  {
+   "datum": "2026-11-28",
+   "tipp": "Beim nächsten neuen Skript die Kommentarfrage (chip und Posttext) als Entweder-oder-Frage mit zwei kurzen Antworten stellen (z. B. „Eher Plan A oder Plan B?“) statt einer offenen Frage wie „Schreib's in die Kommentare“.",
+   "begruendung": "Über 14 Videos mit offenen Fragen (ohne das beworbene 004) kamen nur 1 Kommentar auf TikTok (bei 1.724 Aufrufen) und 3 auf Instagram (bei 2.369 Plays); noch wenige Daten, daher als Test.",
+   "status": "umgesetzt",
+   "video": "031-zweieinhalb-tage-warten"
+  },
+  {
+   "datum": "2026-11-29",
+   "tipp": "Beim nächsten mythos-Skript die Widerlegung in Szene 2–3 sofort auf den Alltag des Zuschauers übertragen (wie 008: „Wer um halb sieben aufsteht, ist um halb zwölf an diesem Punkt“), mit Zahlen nur aus dem Wochenplan, statt nur eine Prozentzahl zu nennen.",
+   "begruendung": "mythos ist auf TikTok der schwächste Hook-Typ (Ø 82 Aufrufe, 3 Videos; 020 „Vorsätze“ mit reiner Prozent-Widerlegung nur 70 TikTok/124 Instagram), szene mit Alltagsbild liegt bei Ø 178 (5 Videos); wenig Daten, daher als Test.",
+   "status": "umgesetzt",
+   "video": "033-zeit-statt-zeug"
+  },
+  {
+   "datum": "2026-11-30",
+   "tipp": "Beim nächsten neuen Skript mit Kalenderbezug aus dem Wochenplan (Advent, Weihnachten, Silvester) den Anlass schon im ersten Satz als konkretes Bild nennen, wie bei 023 („Was, wenn jedes Türchen 15 Minuten wäre?“), statt ihn erst später zu erwähnen.",
+   "begruendung": "023 „24 Türchen Zeit“ kam auf Instagram in unter 10 Stunden auf 1.254 Plays, rund achtmal so viel wie die übrigen Reels (meist 124–165), auf TikTok aber nur 65; 016 „Noch 39 Tage“ mit Silvester-Bezug lag nur bei 149/116 – erst ein Video, daher als Test.",
+   "status": "umgesetzt",
+   "video": "035-ein-satz-am-tag"
+  },
+  {
+   "datum": "2026-12-01",
+   "tipp": "Beim nächsten zahl-Skript die Zahl an eine Alltagshandlung des Zuschauers binden (wie 012 „1 Buch im Monat sind 720 Bücher“), statt an eine reine Körper- oder Naturzahl wie bei 024 („Dein Herz schlägt hunderttausendmal“).",
+   "begruendung": "zahl liegt auf TikTok bei Ø 88 Aufrufen (6 Videos) gegen szene Ø 174; 012 „720 Bücher“ kam auf 262, 024 „100.000 Schläge“ nur auf 62 (TikTok) und 111 (Instagram) – wenig Daten, daher als Test.",
+   "status": "umgesetzt",
+   "video": "037-ab-dem-21-heller"
+  },
+  {
+   "datum": "2026-12-02",
+   "tipp": "Beim nächsten frage-Skript die Frage als konkretes Bild mit „du“ stellen (Ort, Uhrzeit, Handlung) statt als abstrakte Mengenfrage wie bei 027 „Wie viele Wochen pendelst du pro Jahr?“.",
+   "begruendung": "frage liegt im Median nur bei 203 Aufrufen (5 Videos ohne gekaufte TikTok-Aufrufe bei 004): 027 kam auf 78 TikTok/125 Instagram, 003 auf 143 gesamt, während die Kalender-Frage 023 mit konkretem Türchen-Bild 1.346 erreichte und szene (6 Videos) bei Ø 319 ohne Ausreißer nach unten liegt – wenig Daten, daher als Test.",
+   "status": "umgesetzt",
+   "video": "040-zwei-tage-unter-der-dusche"
+  }
+ ]
 }
