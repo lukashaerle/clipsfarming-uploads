@@ -1,6 +1,6 @@
 {
  "_info": "Hook-Typ je Video (frage, zahl, mythos, szene). Die Tagesauswertung vergleicht Aufrufe nach Typ. Neue Skripte tragen sich hier ein.",
- "bevorzugt": null,
+ "bevorzugt": "szene",
  "beworben": {
   "_info": "Aufrufe auf diesen Plattformen sind gekauft (Werbung). Sie zählen nicht für den Hook-Vergleich.",
   "004-ein-prozent": [
