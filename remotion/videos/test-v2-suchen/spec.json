@@ -1,0 +1,244 @@
+{
+ "id": "test-v2-suchen",
+ "title": "Zwei Tage suchen",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 10 Minuten pro Tag",
+ "serie": {
+  "name": "Hochgerechnet",
+  "folge": 1
+ },
+ "hooks": [
+  "2 Tage im Jahr verlierst du beim Suchen.",
+  "Rechne mal: Suchen kostet dich 2 Tage.",
+  "Du suchst jedes Jahr 2 Tage nach Zeug."
+ ],
+ "hookText": [
+  "2 Tage im Jahr",
+  "nur *suchen*"
+ ],
+ "bewertung": {
+  "hook": 5,
+  "rechnung": 4,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "2 Tage im Jahr verlierst du beim Suchen.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 0,
+    "to": 2,
+    "unit": "Tage im Jahr",
+    "top": "SUCHEN"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   },
+   "key": "2"
+  },
+  {
+   "vo": "Schlüssel, Handy, Brille, Ladekabel, Fernbedienung.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Schlüssel, Handy,",
+     "*Brille, Ladekabel,*",
+     "*Fernbedienung.*"
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Im Schnitt sind es 10 Minuten am Tag, ganz nebenbei.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 10,
+    "unit": "Minuten am Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Mal 365 Tage im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 365,
+    "unit": "Tage",
+    "top": "TAG"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 3650 Minuten im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 3650,
+    "unit": "Minuten im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Also gut 60 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 60,
+    "unit": "Stunden"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   },
+   "stamp": "WEG"
+  },
+  {
+   "vo": "Das sind 2,5 Tage am Stück.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "*2,5 Tage*",
+     "am Stück."
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "In 40 Jahren über 100 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 101,
+    "unit": "Tage in 40 Jahren"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "stamp": "VERSCHENKT"
+  },
+  {
+   "vo": "Über drei Monate nur suchen.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Über *drei Monate*",
+     "nur suchen."
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Zeit, die du nie wieder zurückbekommst.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Zeit, die du",
+     "*nie wieder*",
+     "zurückbekommst."
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Der Trick: Jedes Ding hat einen Platz.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Der Trick:",
+     "Jedes Ding hat",
+     "*einen Platz.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Schlüssel immer in dieselbe Schale.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Schlüssel immer",
+     "in *dieselbe*",
+     "*Schale.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wer sucht bei dir am meisten?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wer sucht",
+     "bei dir",
+     "am *meisten?*"
+    ],
+    "chip": "Schick's der Person"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

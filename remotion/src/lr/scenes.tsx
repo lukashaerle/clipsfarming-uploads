@@ -395,6 +395,135 @@ const Rise: React.FC<{g: Extract<Graphic, {kind: 'rise'}>; lt: number; kt?: numb
   );
 };
 
+// ---- objects that build the calculation in the picture (rules version 2, December 2026) ----
+// They change on screen: pages tear off, strokes are drawn, a ring runs out. The change lands on the key word.
+
+/** progress of an object from the cut to the key word (punch style), else over the first part of the scene */
+const toKey = (lt: number, dur: number, kt?: number) => (kt !== undefined ? smooth(seg(lt, 0.1, Math.max(0.55, kt))) : grow(lt, dur, 0.25, 1.4));
+
+const Flip: React.FC<{g: Extract<Graphic, {kind: 'flip'}>; lt: number; dur: number; kt?: number}> = ({g, lt, dur, kt}) => {
+  const n = Math.max(1, Math.min(12, Math.abs(Math.round(g.to - g.from))));
+  const val = (k: number) => Math.round(g.from + ((g.to - g.from) * k) / n);
+  const pos = toKey(lt, dur, kt) * n;
+  const under = val(Math.min(n, Math.ceil(pos - 1e-6)));
+  const tearing = pos < n - 1e-6 ? Math.floor(pos) : -1;
+  const p = pos - Math.floor(pos);
+  const X = 260;
+  const W = 560;
+  const TOP = 590;
+  const BIND = 104;
+  const H = 470;
+  const PT = TOP + BIND;
+  const page = (v: number) => {
+    const text = num(v);
+    const size = Math.min(290, 470 / Math.max(1.6, text.length * 0.6));
+    return (
+      <g>
+        <rect x={X} y={PT} width={W} height={H - BIND} rx={18} fill={C.ink} />
+        <Tx x={X + W / 2} y={PT + (H - BIND) / 2 + size * 0.36} size={size} fill={C.bg0} ls={-3}>
+          {text}
+        </Tx>
+      </g>
+    );
+  };
+  const a = smooth(seg(lt, 0, 0.25));
+  return (
+    <g opacity={a}>
+      <Glow x={540} y={TOP + H / 2} r={420} a={0.25} />
+      {/* the block: two pages showing underneath, the binding on top */}
+      <rect x={X + 10} y={PT + 18} width={W - 20} height={H - BIND} rx={18} fill={C.dim} opacity={0.55} />
+      <rect x={X + 5} y={PT + 9} width={W - 10} height={H - BIND} rx={18} fill={C.dim} opacity={0.8} />
+      {page(under)}
+      {tearing >= 0 ? (
+        <g opacity={1 - p} transform={`translate(${X + W / 2} ${PT}) rotate(${-14 * p}) translate(${-(X + W / 2)} ${-PT - 260 * p * p})`}>
+          {page(val(tearing))}
+        </g>
+      ) : null}
+      <rect x={X} y={TOP} width={W} height={BIND} rx={18} fill={C.you} />
+      <rect x={X} y={TOP + BIND - 26} width={W} height={26} fill={C.you} />
+      {[0.25, 0.75].map((f) => (
+        <circle key={f} cx={X + W * f} cy={TOP + 24} r={11} fill={C.bg0} />
+      ))}
+      <Tx x={X + W / 2} y={TOP + 80} size={48} fill={C.bg0} ls={10}>
+        {(g.top ?? 'TAG').toUpperCase()}
+      </Tx>
+      <Tx x={540} y={TOP + H + 92} size={64} fill={C.ink} ls={8}>
+        {g.unit.toUpperCase()}
+      </Tx>
+    </g>
+  );
+};
+
+const Tally: React.FC<{g: Extract<Graphic, {kind: 'tally'}>; lt: number; dur: number; kt?: number}> = ({g, lt, dur, kt}) => {
+  const from = g.from ?? 0;
+  const d = from + (g.to - from) * toKey(lt, dur, kt);
+  const drawn = Math.min(40, d);
+  const full = Math.floor(drawn);
+  const part = drawn - full;
+  // hand-drawn: every stroke leans a little differently, the same in every frame
+  const jit = (i: number, k: number) => Math.sin(i * 12.9898 + k * 78.233) * 7;
+  // the sheet is as wide as the groups it will hold (at most 4 per row), centred
+  const perRow = Math.max(1, Math.min(4, Math.ceil(Math.min(40, Math.max(g.to, from)) / 5)));
+  const PW = perRow * 196 + 76;
+  const PX = 540 - PW / 2;
+  const stroke = (i: number) => {
+    const gi = Math.floor(i / 5);
+    const j = i % 5;
+    const gx = PX + 58 + (gi % 4) * 196;
+    const gy = 640 + Math.floor(gi / 4) * 196;
+    if (j < 4) return {x1: gx + j * 34 + jit(i, 1), y1: gy + jit(i, 2) * 0.6, x2: gx + j * 34 + jit(i, 3), y2: gy + 140 + jit(i, 4) * 0.6};
+    return {x1: gx - 18, y1: gy + 116 + jit(i, 5), x2: gx + 3 * 34 + 18, y2: gy + 24 + jit(i, 6)};
+  };
+  const lines = [];
+  for (let i = 0; i < Math.min(40, Math.ceil(drawn)); i++) {
+    const s = stroke(i);
+    const f = i < full ? 1 : part;
+    const newest = i === Math.ceil(drawn) - 1;
+    lines.push(<line key={i} x1={s.x1} y1={s.y1} x2={s.x1 + (s.x2 - s.x1) * f} y2={s.y1 + (s.y2 - s.y1) * f} stroke={newest ? C.you : C.ink} strokeWidth={13} strokeLinecap="round" />);
+  }
+  const a = smooth(seg(lt, 0, 0.25));
+  return (
+    <g opacity={a}>
+      <rect x={PX} y={600} width={PW} height={Math.floor((Math.max(1, Math.ceil(Math.min(40, g.to) / 20))) * 196) + 50} rx={26} fill={C.panel} stroke={C.line} strokeWidth={4} />
+      {lines}
+      <Tx x={540} y={1150} size={92} fill={C.you} ls={-1}>
+        {`${num(Math.round(d))} ${g.unit.toUpperCase()}`}
+      </Tx>
+    </g>
+  );
+};
+
+const Countdown: React.FC<{g: Extract<Graphic, {kind: 'countdown'}>; lt: number; dur: number}> = ({g, lt, dur}) => {
+  // seconds of the scene (the graphics run on a clock 1.5 times as fast, from 0.22): the digits follow real time
+  const raw = (lt - 0.22) / 1.5;
+  const len = (dur - 0.22) / 1.5;
+  const from = g.from ?? 3;
+  const step = countdownStep(len, from);
+  const k = Math.floor((raw - 0.15) / step);
+  const done = k >= from;
+  const digit = done ? (g.then ?? '?') : String(from - Math.max(0, k));
+  const left = done ? 0 : 1 - clamp((raw - 0.15) / (step * from));
+  const local = done ? raw - 0.15 - step * from : (raw - 0.15) - Math.max(0, k) * step;
+  const bump = 1 + 0.14 * (1 - smooth(clamp(local / 0.18)));
+  const R = 230;
+  const CY = 860;
+  const circ = 2 * Math.PI * R;
+  return (
+    <g>
+      <circle cx={540} cy={CY} r={R} fill="none" stroke={C.line} strokeWidth={26} />
+      <circle cx={540} cy={CY} r={R} fill="none" stroke={C.you} strokeWidth={26} strokeLinecap="round" strokeDasharray={`${circ * left} ${circ}`} transform={`rotate(-90 540 ${CY})`} />
+      <g transform={`translate(540 ${CY}) scale(${bump}) translate(-540 ${-CY})`}>
+        <Tx x={540} y={CY + 110} size={300} fill={done ? C.you : C.ink} ls={-4}>
+          {digit}
+        </Tx>
+      </g>
+    </g>
+  );
+};
+
+/** seconds between the digits of a countdown scene of `len` seconds (also used for its ticks in build_audio.py) */
+export const countdownStep = (len: number, from: number) => Math.max(0.45, Math.min(0.9, (len - 0.6) / Math.max(1, from)));
+
 export const GraphicLayer: React.FC<{g: Graphic; lt: number; dur: number; kt?: number}> = ({g, lt, dur, kt}) => {
   switch (g.kind) {
     case 'counter':
@@ -421,6 +550,12 @@ export const GraphicLayer: React.FC<{g: Graphic; lt: number; dur: number; kt?: n
       return <Statement g={g} lt={lt} />;
     case 'rise':
       return <Rise g={g} lt={lt} kt={kt} />;
+    case 'flip':
+      return <Flip g={g} lt={lt} dur={dur} kt={kt} />;
+    case 'tally':
+      return <Tally g={g} lt={lt} dur={dur} kt={kt} />;
+    case 'countdown':
+      return <Countdown g={g} lt={lt} dur={dur} />;
     default:
       return null;
   }

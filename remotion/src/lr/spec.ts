@@ -57,6 +57,14 @@ export type Graphic =
       light?: number;
       chip?: string;
     }
+  /** a tear-off calendar: the big number on the page flips from `from` to `to`, page by page, and lands on the key
+   *  word; `top` is the word on the red binding ("TAG", "WOCHE", "JAHR") */
+  | {kind: 'flip'; from: number; to: number; unit: string; top?: string}
+  /** a tally on paper: strokes are drawn one by one in groups of five, from `from` to `to` (the last stroke lands on
+   *  the key word); above 40 strokes the sheet shows 40 and the number underneath carries the rest */
+  | {kind: 'tally'; from?: number; to: number; unit: string}
+  /** a countdown ring for the viewer to think along (series "Schätz mal"): 3 - 2 - 1, then `then` lights up */
+  | {kind: 'countdown'; from?: number; then?: string}
   /** nothing but the figure and the headline */
   | {kind: 'none'};
 
@@ -79,6 +87,10 @@ export type Scene = {
    *  calcTotal marks the result line */
   calc?: string;
   calcTotal?: boolean;
+  /** a stamp that slams onto the picture just after the key word (at most 12 characters, e.g. "VERSCHENKT") */
+  stamp?: string;
+  /** the reveal: the music almost stops for the second before this scene, and its key word lands with a boom */
+  drop?: boolean;
 };
 
 export type VideoSpec = {
@@ -95,6 +107,16 @@ export type VideoSpec = {
   /** punch style: a short line that stays on screen for the whole video, e.g. the assumption the numbers rest on
    *  ("angenommen: 5 % pro Jahr"); at most about 30 characters */
   note?: string;
+  /** rules version: 2 = series, hook check and the objects of December 2026 (scripts/lr/check_spec.py) */
+  regeln?: number;
+  /** the series the video belongs to; a chip with name and episode stays in the upper left for the whole video */
+  serie?: {name: string; folge: number};
+  /** the hook on the first picture (cover), at most 2 short lines, `*word*` bright; only when scene 1 shows an object */
+  hookText?: string[];
+  /** the three hook variants written for this video (the spoken first sentence is one of them) */
+  hooks?: string[];
+  /** the script's self-assessment before the voice, 1-5 per point (see SKRIPTE.md) */
+  bewertung?: Record<string, number>;
   scenes: Scene[];
 };
 

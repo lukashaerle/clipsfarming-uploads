@@ -39,6 +39,8 @@ cd remotion && bash scripts/lr/night.sh <id> ../lebensrechnung
 ```
 Dauer ungefähr: Ton 1 Min, Full HD 10 Min, 4K 25 Min pro Video. Der Punch-Stil (Spec mit `"style": "punch"`, seit 21.11. Standard: etwa 34 s, Schleife ohne Ausblenden), der Story-Stil (`"style": "story"`, ein gezeichneter Raum mit Kamerafahrten) und der ältere Action-Stil brauchen keine Extra-Schritte: Tempo, Beat, Schnitte, Untertitel und Effekte macht `night.sh` selbst. Das Skript ist fortsetzbar (fertige 4K-Abschnitte werden übersprungen).
 **Kaputte Bilder (seit 26.11.):** Der Cloud-Browser liefert manchmal unfertige Einzelbilder (schwarz oder gekachelt; so gingen „720 Bücher“ und „Zeit schlägt Betrag“ kaputt auf YouTube). `night.sh` prüft deshalb jedes Video und jeden 4K-Abschnitt mit `scripts/lr/glitch.py`, rendert bei Fund bis zu zweimal neu (ein Tab, dann zusätzlich `--gl=swangle`) und bricht sonst mit `KAPUTTE BILDER` ab (exit 1). Dann gilt das Video als gescheitert: nicht auf `lr-videos` pushen, Fehler-Meldung mit der GLITCH-Zeile aus dem Report. Nie ein Video mit `KAPUTTE BILDER` im Report weitergeben.
+**Hook-Länge (seit 05.12.):** Der Report enthält die Zeile `HOOK-ENDE <s> s` (wann der erste Satz zu Ende gesprochen ist). Liegt der
+Wert über 3,0 s, das Video trotzdem fertig machen, aber in der Meldung „Hook zu lang (x,x s)“ vermerken.
 Danach:
 - **Videos** kommen NICHT auf `main`, sondern auf den Branch `lr-videos`:
   `bash remotion/scripts/lr/push_videos.sh lebensrechnung/<id>-1080p.mp4 lebensrechnung/<id>-4K.mp4`

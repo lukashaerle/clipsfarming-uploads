@@ -53,6 +53,9 @@ EOF
 LEN=$("$PY" -I -c "import json,sys; print(json.load(open(sys.argv[1]))['length'])" "$WORK/timeline.json")
 FRAMES=$("$PY" -I -c "import sys; print(round(float(sys.argv[1]) * 60))" "$LEN")
 say "laenge: $LEN s ($FRAMES Bilder)"
+# when the first sentence (the hook) has been spoken: the target is 3.0 s at most (reported, does not stop the run)
+HOOKEND=$("$PY" -I -c "import json,sys; s=json.load(open(sys.argv[1]))['scenes'][0]; print('%.1f' % s.get('ve', s['end']))" "$WORK/timeline.json")
+say "HOOK-ENDE $HOOKEND s"
 
 # ---- 2b. safe zone: no text or graphic where the app's buttons and captions cover the video
 node scripts/lr/safezone.mjs "$DIR/spec.json" "$WORK/timeline.json" "$WORK/zone" >"$WORK/zone.log" 2>&1

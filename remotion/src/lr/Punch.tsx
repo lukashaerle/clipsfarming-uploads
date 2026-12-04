@@ -39,6 +39,9 @@ const chipsTransform = (rows: number) => {
 /** horizontal bars carry their value to the right of the bar and reach x 1046 at full size: drawn at 0.9 they end at 995 */
 const BARS_TRANSFORM = `translate(540 ${STAGE.cy}) scale(0.9) translate(-540 ${-STAGE.cy - 290})`;
 
+/** scene 1 with an object and a hook above it: the object is drawn smaller and lower (stage y 270-890 becomes 523-982) */
+const COVER_TRANSFORM = `translate(540 ${STAGE.cy + 170}) scale(0.74) translate(-540 ${-STAGE.cy})`;
+
 type W = {text: string; s: number; e: number};
 
 /** the words of a text with the times of the spoken tokens; when the counts differ the time is shared by length */
@@ -362,6 +365,134 @@ const Receipt: React.FC<{spec: VideoSpec; times: Times[]; idx: number; t: number
   );
 };
 
+/** The series chip in the upper left (below the app's top bar, which covers x 308-760 up to y 211): name and episode,
+ *  for the whole video, so a viewer knows the series in the first second. */
+const SeriesChip: React.FC<{serie: {name: string; folge: number}; dark: boolean; note?: string}> = ({serie, dark, note}) => {
+  const text = `${serie.name.toUpperCase()} #${serie.folge}`;
+  return (
+    <div style={{position: 'absolute', left: 56, top: 222, display: 'flex', alignItems: 'center', gap: 20}}>
+    <div
+      style={{
+        flex: 'none',
+        height: 56,
+        padding: '0 22px',
+        borderRadius: 28,
+        boxSizing: 'border-box',
+        display: 'flex',
+        alignItems: 'center',
+        background: dark ? INK_DARK : C.you,
+        color: dark ? C.you : INK_DARK,
+        fontFamily: FONT,
+        fontWeight: 800,
+        fontSize: 30,
+        letterSpacing: 3,
+        lineHeight: 1,
+        whiteSpace: 'nowrap',
+      }}
+    >
+      {text}
+    </div>
+      {/* the assumption the numbers rest on stands next to the chip */}
+      {note ? (
+        <div style={{fontFamily: FONT, fontWeight: 600, fontSize: 26, lineHeight: 1, letterSpacing: 2, whiteSpace: 'nowrap', color: dark ? INK_DARK : C.dim, opacity: dark ? 0.7 : 1}}>
+          {note.toUpperCase()}
+        </div>
+      ) : null}
+    </div>
+  );
+};
+
+/** The hook on the cover when scene 1 shows an object: two short lines above the object, complete from frame 0. */
+const HOOK_TOP = 300;
+const HookText: React.FC<{lines: string[]; t: number; tm: Times; debug: boolean}> = ({lines, t, tm, debug}) => {
+  const words = kineticWords(lines);
+  let y = HOOK_TOP;
+  const out = lines.map((_, li) => {
+    const ws = words.filter((w) => w.line === li);
+    const size = Math.max(64, Math.min(112, 860 / Math.max(0.5, textEm(ws.map((w) => w.text).join(' ')))));
+    const top = y;
+    y += size * 0.98;
+    return {ws, size, top};
+  });
+  // it leaves when the first scene ends; a short bump on the key word keeps it alive
+  const bump = debug ? 0 : Math.sin(Math.PI * clamp((t - tm.kt) / 0.24));
+  return (
+    <AbsoluteFill>
+      {out.map((l, li) => (
+        <div
+          key={li}
+          style={{
+            position: 'absolute',
+            left: CAP.x0,
+            width: CAP.x1 - CAP.x0,
+            top: l.top,
+            height: l.size,
+            display: 'flex',
+            justifyContent: 'center',
+            alignItems: 'center',
+            gap: SPACE_EM * l.size,
+            fontFamily: FONT,
+            fontWeight: 800,
+            fontSize: l.size,
+            lineHeight: 1,
+            fontKerning: 'none',
+            whiteSpace: 'nowrap',
+            transform: `scale(${1 + 0.05 * bump})`,
+          }}
+        >
+          {l.ws.map((w) => (
+            <span key={w.i} style={{display: 'inline-block', color: w.hi ? C.you : C.ink, textShadow: OUTLINE}}>
+              {w.text}
+            </span>
+          ))}
+        </div>
+      ))}
+    </AbsoluteFill>
+  );
+};
+
+/** A stamp that slams onto the stage just after the key word and stays for the rest of the scene. */
+const Stamp: React.FC<{text: string; t: number; tm: Times; debug: boolean}> = ({text, t, tm, debug}) => {
+  const at = Math.min(tm.kt + 0.22, tm.e - 0.3);
+  const u = debug ? 1 : clamp((t - at) / 0.12);
+  if (u <= 0) return null;
+  const label = text.toUpperCase();
+  const size = Math.min(110, 640 / Math.max(0.5, textEm(label) + label.length * 0.05));
+  const sc = lerp(1.7, 1, easeOut(u));
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        left: 540 - 400,
+        width: 800,
+        top: 770,
+        display: 'flex',
+        justifyContent: 'center',
+        opacity: clamp(u * 2),
+        transform: `rotate(-9deg) scale(${sc})`,
+      }}
+    >
+      <div
+        style={{
+          padding: '14px 34px',
+          border: `10px solid ${C.you}`,
+          borderRadius: 18,
+          background: 'rgba(5,5,5,0.78)',
+          color: C.you,
+          fontFamily: FONT,
+          fontWeight: 800,
+          fontSize: size,
+          letterSpacing: size * 0.05,
+          lineHeight: 1,
+          whiteSpace: 'nowrap',
+        }}
+      >
+        {label}
+      </div>
+    </div>
+  );
+};
+
 export const PunchVideo: React.FC<LrProps> = ({spec, timeline, debugSafe}) => {
   setPalette(spec.accent ?? 'gelb');
   const frame = useCurrentFrame();
@@ -402,6 +533,8 @@ export const PunchVideo: React.FC<LrProps> = ({spec, timeline, debugSafe}) => {
   // a ring of light leaves the graphic when its number lands
   const ring = !statement && !room && !debug ? (t - tm.kt) / 0.45 : -1;
   const ink = invert ? INK_DARK : C.you;
+  // scene 1 may show the object with its number instead of a statement: the hook then stands above it (hookText)
+  const coverObject = idx === 0 && !statement && !room && !!spec.hookText?.length;
 
   return (
     <AbsoluteFill style={{backgroundColor: invert ? C.you : C.bg0}}>
@@ -421,26 +554,31 @@ export const PunchVideo: React.FC<LrProps> = ({spec, timeline, debugSafe}) => {
         ) : (
           <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{position: 'absolute'}}>
             <Defs />
-            <g transform={g.kind === 'chips' ? chipsTransform(g.items.length) : g.kind === 'bars' ? BARS_TRANSFORM : `translate(0 ${STAGE.shift})`}>
-              <GraphicLayer g={g} lt={raw * 1.5 + (idx === 0 ? 1.4 : 0.22)} dur={len * 1.5 + 0.22} kt={(tm.kt - tm.s) * 1.5 + 0.22} />
+            <g transform={coverObject ? COVER_TRANSFORM : ''}>
+              <g transform={g.kind === 'chips' ? chipsTransform(g.items.length) : g.kind === 'bars' ? BARS_TRANSFORM : `translate(0 ${STAGE.shift})`}>
+                <GraphicLayer g={g} lt={raw * 1.5 + (idx === 0 ? 1.4 : 0.22)} dur={len * 1.5 + 0.22} kt={coverObject ? 0 : (tm.kt - tm.s) * 1.5 + 0.22} />
+              </g>
             </g>
           </svg>
         )}
+        {scene.stamp && !statement && !room ? <Stamp text={scene.stamp} t={t} tm={tm} debug={debug} /> : null}
       </AbsoluteFill>
+      {coverObject ? <HookText lines={spec.hookText as string[]} t={t} tm={tm} debug={debug} /> : null}
+      {spec.serie ? <SeriesChip serie={spec.serie} dark={invert} note={coverObject ? undefined : spec.note} /> : null}
       <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{position: 'absolute', display: debug ? 'none' : undefined, filter: C.glow && !invert ? `drop-shadow(0 0 14px ${C.glow})` : undefined}}>
         <Defs />
         <line x1={60} y1={story ? STORY_LINE : FLOOR} x2={880} y2={story ? STORY_LINE : FLOOR} stroke={invert ? INK_DARK : C.ink} strokeOpacity={0.3} strokeWidth={4} strokeLinecap="round" />
         <line x1={60} y1={story ? STORY_LINE : FLOOR} x2={60 + 820 * clamp(t / Math.max(1, timeline.length))} y2={story ? STORY_LINE : FLOOR} stroke={ink} strokeWidth={7} strokeLinecap="round" />
         {story ? null : <Figure x={pose.x} y={FLOOR} s={1.0} color={C.ink} phone={pose.phone} slump={pose.slump} look={[pose.lookX, pose.lookY]} aura={pose.aura * 0.5} opacity={invert ? 0 : pose.op} t={t} bob={hop} />}
       </svg>
-      {spec.note ? (
+      {spec.note && !coverObject && !spec.serie ? (
         <div style={{position: 'absolute', left: 62, top: 228, fontFamily: FONT, fontWeight: 600, fontSize: 30, lineHeight: 1, letterSpacing: 3, whiteSpace: 'nowrap', color: invert ? INK_DARK : C.dim, opacity: invert ? 0.7 : 1}}>
           {spec.note.toUpperCase()}
         </div>
       ) : null}
       {/* a caption text of its own (cap) follows the voice too when it has as many words as the sentence */}
       {story && !invert ? <Receipt spec={spec} times={times} idx={idx} t={t} debug={debug} /> : null}
-      {statement ? null : <Captions text={scene.cap ?? scene.vo} tok={timeline.scenes[idx].tok} t={t} tm={tm} debug={debug} first={idx === 0} stack={story && idx === 0} />}
+      {statement || coverObject ? null : <Captions text={scene.cap ?? scene.vo} tok={timeline.scenes[idx].tok} t={t} tm={tm} debug={debug} first={idx === 0} stack={story && idx === 0} />}
       {timeline.audio ? <Audio src={staticFile(timeline.audio)} /> : null}
     </AbsoluteFill>
   );

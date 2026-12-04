@@ -22,12 +22,8 @@ sind kein Vorbild mehr.
 - **12–14 Szenen**, jede mit **einem kurzen Satz** (höchstens ~50 Zeichen). Sprechtext gesamt **430–520 Zeichen** (≈ 30–35 s).
 - **Keine Überschriften:** in jeder Szene `"head": ""`. Den Satz tragen die Untertitel (Wort für Wort, automatisch aus `vo`),
   die Grafik zeigt nur die Zahl oder das Bild dazu.
-- **Szene 1 = Hook als `statement`.** Ihr erstes Bild ist das Vorschaubild. **Hook-Test:** jedes Skript bekommt einen von vier
-  Hook-Typen, im Wechsel, so dass jeder Typ etwa gleich oft vorkommt (Zählung in `lebensrechnung/hooks.json`, dort die neue id mit
-  Typ eintragen): `frage` („Wie oft siehst du deine Eltern noch?“), `zahl` (Schockzahl zuerst: „Aufschieben kostet heute nur 2 Minuten.“),
-  `mythos` (verbreiteter Irrtum, sofort widerlegt: „21 Tage, dann sitzt die Gewohnheit?“ → „Leider nein.“),
-  `szene` (Mini-Szene, die man vor sich sieht: „Sie hat keinen Tropfen getrunken.“). Steht in `hooks.json` unter `"bevorzugt"`
-  ein Typ, nimm diesen bei jedem zweiten Skript. Szene 2 löst sofort auf („Am Ende kostet es 15 Stunden.“, „Von wegen. …“).
+- **Szene 1 = Hook.** Ihr erstes Bild ist das Vorschaubild. Wie der Hook entsteht, steht unter „Regeln v2“ (Hook-Check statt
+  Hook-Typ-Wechsel; `hooks.json` wird nicht mehr gezählt). Szene 2 löst sofort auf („Am Ende kostet es 15 Stunden.“, „Von wegen. …“).
 - **`statement`-Szenen sind Schrift im Takt der Stimme:** die `lines` enthalten **genau die Wörter von `vo`**, in derselben
   Reihenfolge und Schreibweise (jedes Wort erscheint, wenn es gesprochen wird). 2–3 Zeilen, je Zeile 7–18 Zeichen: jede Zeile
   wird auf dieselbe Breite gezogen, kurze Zeilen werden also groß. Die Kernaussage mit `*…*` markieren, das darf mehrere
@@ -61,12 +57,66 @@ sind kein Vorbild mehr.
 - Eine Szene mit Einordnung (Durchschnitt, Schätzung, Laborwert …), wenn der Plan unter „Hinweis“ eine verlangt. Reine
   Rechenbeispiele („wenn …“) brauchen keine.
 
+## Regeln v2 (seit 05.12.2026, Pflicht für jedes neue Skript)
+Gelernt von unseren erfolgreicheren Schwesterkanälen. Jede neue Spec bekommt `"regeln": 2`; `check_spec.py` prüft dann alles
+unten. Ältere Specs bleiben, wie sie sind. Vorbild: `remotion/videos/test-v2-suchen/spec.json` (Testvideo, wird nie gepostet und zählt bei Nummern und Folgen nicht mit).
+
+**1. Feste Serie mit Folgennummer.** Jedes Video gehört zu genau einer Serie, `"serie": {"name": …, "folge": n}`. Oben links
+steht dann die ganze Zeit ein Chip „HOCHGERECHNET #4“, daneben klein die `note`.
+- **Hochgerechnet**: eine Alltagsgewohnheit mal Zeit (Duschen, Suchen, Zähneputzen, Arbeitsweg). Bitte: teilen.
+- **Schätz mal**: eine Zahl, die man raten kann. Szene 2 oder 3 ist ein `countdown` („Schätz mal. Drei, zwei, eins.“), dann die
+  Auflösung. Bitte: Schätzung in die Kommentare.
+- **Preis in Stunden**: Dinge oder Geld in Stunden Arbeit oder Lebenszeit umgerechnet. Bitte: Ja/Nein-Frage („Wär's dir das wert?“).
+- `folge` = höchste `folge` dieser Serie in allen `remotion/videos/*/spec.json` (ohne `test-*`) plus 1 (die erste ist 1). Doppelte Nummern
+  meldet `check_spec.py`.
+
+**2. Hook-Check statt Wechsel.** Schreibe zum Thema **drei** Hook-Varianten (die aus dem Wochenplan ist eine davon, umgeformt
+erlaubt) und trage sie als `"hooks": [..3..]` ein. Bewerte sie mit
+`python3 -I scripts/lr/hookcheck.py "<Hook 1>" "<Hook 2>" "<Hook 3>"` und nimm die mit den meisten Punkten als ersten Satz
+(mindestens **70 von 100**). Punkte gibt es für: höchstens 9 Wörter, „du“ oder ein Befehl am Anfang (Rechne, Schätz …), eine
+Zahl oder ein Zeitwort, einen Einsatz (weg, verlierst, kostet, nur, schon …), Zahl oder „du“ in den ersten vier Wörtern,
+höchstens 44 Zeichen. **Verboten als Anfang:** „Warum“, „Was ist“, „Wusstest du“, „Weißt du“, „Stell dir vor“. Erreicht keine
+Variante 70, schreibe neue.
+
+**3. Erstes Bild = Objekt plus große Zahl.** Szene 1 darf statt eines `statement` ein Objekt zeigen (`flip`, `tally`, `counter` …),
+fertig aufgebaut ab dem ersten Bild. Dann ist `"hookText"` Pflicht: der Hook in 1–2 kurzen Zeilen, höchstens 6 Wörter, das
+Schlüsselwort mit `*…*` („2 Tage im Jahr“, „nur *suchen*“). Er ersetzt in Szene 1 die Untertitel. Etwa jede Sekunde muss sich
+im Bild etwas ändern (neue Zahl, Seite, Strich, Stempel, Schnitt); kein Bild steht länger als 3 s still.
+
+**4. Die Rechnung baut sich im Bild auf.** Mindestens **3 Szenen** zeigen die Rechnung als Objekt: `flip` (Abreißkalender,
+Seiten fallen bis zur Zahl), `tally` (Strichliste in Fünfergruppen), `counter`, `rise`, `grid`, `clock`, `countdown` oder eine
+Szene mit `"stamp"` (Stempel, der nach dem Schlüsselwort aufs Bild knallt, höchstens 12 Zeichen: „WEG“, „VERSCHENKT“, „2,5 TAGE“;
+höchstens zweimal pro Video, nicht auf statements).
+
+**5. Stille vor der Auflösung.** Genau **eine** Szene (ab Szene 3, nicht die letzte) bekommt `"drop": true`: die große
+Auflösung. Die Musik setzt eine Sekunde davor fast aus, das Schlüsselwort landet mit einem Schlag. Am besten ein `statement`.
+
+**6. Genau eine Bitte, passend zur Serie.** Nur ein `statement` mit `chip` (der Schlusssatz vor der Schleife). Die Bitte richtet
+sich nach der Serie (teilen, schätzen oder Ja/Nein). Dieselbe Frage wird die erste Zeile des Posttexts (`POSTTEXTE.md`).
+
+**7. Selbstbewertung vor der Stimme.** Bewerte das fertige Skript ehrlich, 1–5 je Punkt, und trage es als `"bewertung"` ein:
+`hook` (stoppt es das Scrollen?), `rechnung` (stimmt und ist nachvollziehbar), `bild` (die Rechnung baut sich sichtbar auf),
+`bitte` (eine klare Bitte, passt zum Thema), `schluss` (letzter + erster Satz klingen wie einer), `neu` (überrascht die Zahl?),
+`klar` (versteht es eine Zwölfjährige beim ersten Hören?), `teilen` (würde man es jemandem schicken?). Mindestens **32 von 40**
+und kein Punkt unter 3, sonst umschreiben, bis es stimmt.
+
+**8. Regie-Durchgang (vor der Stimme).** `node scripts/lr/bogen.mjs videos/<id>/spec.json /tmp/bogen-<id>` rendert den
+Kontaktbogen `/tmp/bogen-<id>/bogen.jpg` (Cover plus ein Bild je Szene). Sieh ihn dir an, nenne die **drei schwächsten Szenen**
+(leer, zu voll, doppelt, langweilig, Zahl nicht zu sehen) und verbessere sie in der Spec. Dann `check_spec.py` und `safezone.mjs`
+erneut. Die drei Szenen und was du geändert hast, kommen in die Routine-Meldung.
+
+**Themen-Punkte (für den Wochenplan).** Jedes Thema bekommt 0–2 Punkte je Kriterium: Alltag (jeder kennt es), Überraschung (die
+Zahl ist größer oder kleiner als gedacht), Bild (die Rechnung lässt sich als Objekt zeigen), Gesprächsstoff (man will es jemandem
+sagen), sicher (Rechnung oder gute Quelle, kein heikles Thema). Nur Themen mit **mindestens 8 von 10** kommen in den Plan.
+
 ## Grafiken (`graphic.kind`)
 counter {to, decimals?, suffix?, unit, chips?} · bars {bars[{label,value,hi?}], unit, decimals?} · grid {total, hi, cols?, label, hiLabel?, gone?}
 · ring {percent, center, chips?} · clock {times[], total} · blocks {n (≤ 24), hi?, label (kurz oder ""), caption?}
 · timeline {from, to, unit, marks[{at,label}], hiFrom?, hiTo?} · compare {left{value,label}, right{value,label}, hi?}
 · chips {items[2–4]{label,value,hi?}} · curve {base, days, marks?, label} · statement {lines[], chip?, invert?} · none
 · rise {bars[{label,value}], show, unit, title?, limit?{value,label}} · grid mit `gone` (alle Felder leuchten, `gone` davon gehen aus: Tage, die verstreichen)
+· flip {from, to, unit, top?} (Abreißkalender, `top` = Wort auf dem Kalenderkopf: TAG, WOCHE, SUCHEN) · tally {from?, to, unit} (Strichliste, bis 40 Striche)
+· countdown {from? (3), then? ("?")} (Serie Schätz mal) · in der Szene: `stamp` (≤ 12 Zeichen) und `drop` (siehe Regeln v2)
 - **Kurz halten** (sonst ragt es in die verdeckte Zone): `unit` höchstens ~20 Zeichen, bei `bars` am besten nur `h`, `min`, `%`,
   `Sekunden`; Chip-Texte höchstens ~22 Zeichen; Timeline-Marken nicht dichter als 15 % der Achse und kurze Labels.
 - `rise`: Balken-Labels höchstens 11 Zeichen, `title` höchstens ~20, `unit` kurz (`h`, `min`, `%`, `€`), 3–5 Balken.
@@ -75,7 +125,10 @@ counter {to, decimals?, suffix?, unit, chips?} · bars {bars[{label,value,hi?}],
 ## Prüfen (Pflicht)
 ```
 cd remotion && npm ci --no-audit --no-fund   # einmal
-python3 -I scripts/lr/check_spec.py videos/<id>/spec.json          # Länge, statements, Schleife, Ziffern: muss „ok“ melden
+pip install --break-system-packages pillow || pip install pillow   # einmal, für den Kontaktbogen
+python3 -I scripts/lr/hookcheck.py "<Hook 1>" "<Hook 2>" "<Hook 3>" # Hook-Varianten bewerten (beste nehmen, ≥ 70)
+python3 -I scripts/lr/check_spec.py videos/<id>/spec.json          # Länge, statements, Schleife, Ziffern, Regeln v2: muss „ok“ melden
+node scripts/lr/bogen.mjs videos/<id>/spec.json /tmp/bogen-<id>     # Kontaktbogen ansehen, drei schwächste Szenen verbessern
 node scripts/lr/safezone.mjs videos/<id>/spec.json /tmp/zone-<id>   # muss „all clear“ melden (prüft auch die Untertitel)
 ```
 Meldet `check_spec.py` Probleme, behebe sie und prüfe erneut. Meldet die sichere Zone etwas, Beschriftungen kürzen oder

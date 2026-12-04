@@ -151,6 +151,18 @@ def cues_for(spec):
     return out
 
 
+def to_key_time(u, kt):
+    """when the progress smooth(seg(t, 0.1, max(0.55, kt))) of toKey in src/lr/scenes.tsx reaches u"""
+    lo, hi = 0.0, 1.0
+    for _ in range(30):
+        m = (lo + hi) / 2
+        if m * m * m * (m * (m * 6 - 15) + 10) < u:
+            lo = m
+        else:
+            hi = m
+    return round(0.1 + (max(0.55, kt) - 0.1) * hi, 3)
+
+
 def key_time(sc, tl):
     """When the picture of a scene punches in (the same rule as timesOf in src/lr/Punch.tsx), in seconds of the video."""
     tok, s, e = tl.get("tok") or [], tl["start"], tl["end"]
@@ -189,6 +201,8 @@ def cues_punch(spec, scenes):
         g, ev = sc["graphic"], []
         k = g["kind"]
         kt = round(key_time(sc, tl) - tl["start"], 3)
+        # the cover object (scene 1 with hookText) stands finished from frame 0: no build-up sounds
+        cover = i == 0 and bool(spec.get("hookText")) and sc["graphic"]["kind"] not in ("statement", "room")
         joined = k == "room" and prev_kind == "room"
         prev_kind = k
         if joined:
@@ -263,6 +277,34 @@ def cues_punch(spec, scenes):
             ev.append({"k": "impulse", "at": kt, "v": 0.7})
         elif k in ("bars", "chips", "blocks", "ring", "clock", "curve"):
             ev.append({"k": "impulse", "at": kt, "v": 0.75})
+        elif k == "flip":
+            # one dull tick per page that tears off, the last on the key word (Flip and toKey in src/lr/scenes.tsx)
+            n = max(1, min(12, abs(round(g["to"] - g["from"]))))
+            for j in ([] if cover else range(1, n + 1)):
+                ev.append({"k": "tok", "at": to_key_time(j / n, kt), "x": 540, "p": j, "v": 0.7})
+            ev.append({"k": "impulse", "at": kt, "v": 0.8})
+        elif k == "tally":
+            # a short scratch per stroke (up to 8 audible: the last 8), then the number lands
+            fr0, to = g.get("from", 0), g["to"]
+            n = int(abs(to - fr0))
+            for j in ([] if cover else range(max(1, n - 7), n + 1)):
+                ev.append({"k": "click", "at": to_key_time(j / max(1, n), kt), "x": 400 + 40 * (j % 8), "p": -6, "v": 0.8})
+            ev.append({"k": "impulse", "at": kt, "v": 0.8})
+        elif k == "countdown":
+            # the ticks follow the digits (Countdown and countdownStep in src/lr/scenes.tsx)
+            ln = tl["end"] - tl["start"]
+            frm = g.get("from", 3)
+            step = max(0.45, min(0.9, (ln - 0.6) / max(1, frm)))
+            for j in range(frm):
+                ev.append({"k": "tok", "at": round(0.15 + j * step, 3), "x": 540, "p": 4, "v": 1.0})
+            ev.append({"k": "ping", "at": round(0.15 + frm * step, 3), "x": 540, "v": 0.9})
+        if sc.get("stamp") and k not in ("statement", "room"):
+            at = round(min(kt + 0.22, (tl["end"] - tl["start"]) - 0.3), 3)
+            ev.append({"k": "tok", "at": at, "x": 600, "p": -8, "v": 1.2})
+            ev.append({"k": "impulse", "at": round(at + 0.01, 3), "v": 0.9})
+        if sc.get("drop"):
+            # the reveal after a second of near silence (the music dips in the mix below)
+            ev.append({"k": "boom", "at": kt, "v": 0.95})
         cues["s%02d" % (i + 1)] = ev
     return {"whoosh": {"default": 1.2, "off": off}, "slots": cues}
 
@@ -381,6 +423,12 @@ def main():
     if loop:
         bed = np.full(n, bed_g, np.float32)   # the same level at the last and the first frame
     gain = (bed - (bed_g - duck_g) * env).astype(np.float32)
+    # "drop": for the second before a reveal the music almost stops, and comes back with the boom on its key word
+    for i, (sc, tl) in enumerate(zip(spec["scenes"], scenes)):
+        if sc.get("drop"):
+            kt = key_time(sc, tl)
+            dip = np.interp(tt, [kt - 1.25, kt - 1.0, kt - 0.02, kt + 0.05], [1.0, 0.12, 0.12, 1.0]).astype(np.float32)
+            gain = gain * dip
     left, right = ml * gain + track + fl, mr * gain + track + fr
     if loop:
         # what still rings after the last frame (reverb, a boom) continues at the start, as it would in a real loop;

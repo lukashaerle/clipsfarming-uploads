@@ -7,7 +7,12 @@ Für jedes Video gibt es `lebensrechnung/posts/<id>.json`:
 Fehlt die Datei für ein produziertes Video, schreibe sie nach diesen Regeln (Beispiele: die vorhandenen Dateien):
 - **text** (TikTok/Instagram): 1. Zeile = Hook aus dem ersten Satz des Videos plus ein passendes Emoji. Leerzeile. 1–2 Sätze
   Kernaussage. Leerzeile. Eine Frage an die Zuschauer. Leerzeile. 6 Hashtags, der letzte immer `#lebensrechnung`.
-- **yt_title**: höchstens 60 Zeichen, endet mit ` #shorts`.
+- **Specs mit `"regeln": 2` (seit 05.12.2026):** 1. Zeile = **die Bitte aus dem Video** (genau der `chip`-Satz bzw. die Frage:
+  „Wer sucht bei dir am meisten? Schick's der Person.“) plus Emoji. 2. Zeile = Serie und Folge: „Hochgerechnet #4“. Leerzeile.
+  Hook und 1–2 Sätze Kernaussage. Leerzeile. 6 Hashtags, der vorletzte `#<serie ohne Leerzeichen>` (z. B. `#hochgerechnet`),
+  der letzte `#lebensrechnung`. Keine zweite Frage, keine zweite Bitte.
+- **yt_title**: höchstens 60 Zeichen, endet mit ` #shorts`. Bei `"regeln": 2`: `<Titel> | Hochgerechnet, Folge 4 #shorts`
+  (Serie und Folge ohne „#“; wird es zu lang, den Titel kürzen).
 - **yt_text**: Hook, Leerzeile, die Rechnung mit allen Zahlen und Quellen aus `remotion/videos/<id>/spec.json` und
   `themen`-Quellen im Video, Annahmen mit „wenn“, eine Einordnung (Durchschnitt/Schätzung), Leerzeile, 4 Hashtags mit
   `#shorts` vorne und `#lebensrechnung` hinten.
