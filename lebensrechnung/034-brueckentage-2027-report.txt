@@ -1,0 +1,36 @@
+== 034-brueckentage-2027 | start 2026-12-04T01:59:40Z | Linux x86_64, 4 cpus
+  s09 27.81-30.43  Klar: Gezählt sind nur bundesweite Feiertage.
+  s10 30.56-32.34  Wer jetzt plant, holt mehr raus.
+  s11 32.56-34.30  Trag dir heute deine 3 Brücken ein.
+  s12 34.56-35.37  Und stell dir vor:
+ton: fertig in 24 s
+CUTS   12 sentences | loudest sound right outside a cut: -71 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -75 dB
+WORDS  skipped, no recognition model here (LocalEntryNotFoundError)
+LEVEL  sentences between -16.5 and -13.9 dBFS (middle -14.9)
+FLOW   pauses between sentences 0.13 to 0.45 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s03 after 'Oktober,' 0.14 s, s04 after 'Arbeitstage,' 0.17 s, s05 after 'Ostern:' 0.27 s, s06 after 'Himmelfahrt:' 0.30 s, s07 after 'Pfingsten:' 0.25 s, s08 after 'Zusammen:' 0.27 s, s09 after 'Klar:' 0.24 s
+hoerpruefung: ok
+laenge: 36.0 s (2160 Bilder)
+SAFE ZONE  24 stills | all clear
+GLITCH 034-brueckentage-2027-1080p.mp4: 3 of 2160 frames broken (s: 5.17, 34.10, 34.45)
+full hd: kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH 034-brueckentage-2027-1080p.mp4: none of 2160 frames broken
+full hd: fertig in 795 s
+GLITCH c000.mov: 190 of 600 frames broken (s: 0.40, 0.42, 0.52, 0.60, 0.62, 0.72, 0.73, 0.75, 0.77, 0.83, 0.90, 1.07 ...)
+4k: abschnitt 0 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: 262 of 600 frames broken (s: 0.12, 0.13, 0.15, 0.17, 0.18, 0.20, 0.22, 0.30, 0.32, 0.33, 0.40, 0.42 ...)
+4k: abschnitt 1 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: 298 of 600 frames broken (s: 0.17, 0.32, 0.33, 0.35, 0.37, 0.38, 0.40, 0.42, 0.43, 0.45, 0.47, 0.48 ...)
+4k: abschnitt 2 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c002.mov: none of 600 frames broken
+GLITCH c003.mov: 79 of 360 frames broken (s: 0.05, 0.23, 0.25, 0.37, 0.38, 2.60, 2.62, 2.70, 2.72, 2.73, 3.02, 3.03 ...)
+4k: abschnitt 3 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c003.mov: none of 360 frames broken
+GLITCH 034-brueckentage-2027-4K.mp4: none of 2160 frames broken
+4k: fertig in 3224 s (4 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=36.011000|size=11380511 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=36.000000|size=36571569 
+== 034-brueckentage-2027 | fertig 2026-12-04T03:07:20Z
