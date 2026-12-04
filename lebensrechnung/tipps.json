@@ -1,5 +1,5 @@
 {
- "_info": "Tipps aus der täglichen Lebensrechnung-Tagesreview. Die Tagesreview trägt hier jeden Abend genau einen Tipp ein (status offen). Wer neue Skripte schreibt (Routine 'LEBENSRECHNUNG Skripte'), setzt die offenen Tipps um, soweit sie zu SKRIPTE.md passen, und setzt danach status auf umgesetzt mit der Video-id. Bereits produzierte oder freigegebene Videos werden dafür nicht geändert.",
+ "_info": "Tipps aus der täglichen Lebensrechnung-Tagesreview. Die Tagesreview trägt hier jeden Abend genau einen Tipp ein (status offen). Wer neue Skripte schreibt (Routine 'LEBENSRECHNUNG Skripte'), setzt die offenen Tipps um, soweit sie zu SKRIPTE.md passen, und setzt danach status auf umgesetzt mit der Video-id. Bereits produzierte oder freigegebene Videos werden dafür nicht geändert. Seit 05.12.2026 gelten für die Tagesreview zusätzlich die Regeln in lebensrechnung/MESSEN.md (Vergleich nach Serie und Hook-Punkten, Treffer = mindestens 3× Median der letzten 10 → Folge mit derselben Formel, drei Flops einer Serie → eine Woche pausieren, höchstens ein Aufbau-Tipp pro Woche mit \"art\": \"aenderung\", sonst status \"beobachten\").",
  "tipps": [
   {
    "datum": "2026-11-27",

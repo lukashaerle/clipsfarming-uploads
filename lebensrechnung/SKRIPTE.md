@@ -11,7 +11,8 @@ Nummer + Kurzname, z. B. `011-buecher`. Beispiele: alle vorhandenen `remotion/vi
 - **Tipps aus der Tagesreview:** Vor dem Schreiben `lebensrechnung/tipps.json` lesen. Jeden Tipp mit `"status": "offen"` im nächsten
   neuen Skript umsetzen (Hook-Typ, Aufbau, Länge, Schlusssatz, Posttext …), soweit er zu den Regeln hier passt; Zahlen und Quellen
   kommen trotzdem nur aus dem Wochenplan. Danach beim Tipp `"status": "umgesetzt"` und `"video": "<id>"` setzen. Passt ein Tipp nicht
-  zu den Regeln, `"status": "verworfen"` mit kurzem `"grund"`. Schon produzierte Videos nicht ändern.
+  zu den Regeln, `"status": "verworfen"` mit kurzem `"grund"`. Schon produzierte Videos nicht ändern. Tipps mit
+  `"status": "beobachten"` nicht umsetzen. Wie die Tipps entstehen (Treffer-Regel, Pausen, eine Änderung pro Woche): `MESSEN.md`.
 - Gehen die unverbrauchten Themen zur Neige (weniger als 4), schreibe trotzdem, was geht, und melde es (siehe Routine).
 
 ## Aufbau (Punch-Stil, seit 21.11.2026 Standard für alle neuen Videos)
