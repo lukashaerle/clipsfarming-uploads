@@ -1,0 +1,259 @@
+{
+ "id": "041-15-tage-am-herd",
+ "title": "15 Tage am Herd",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 1 Stunde am Tag",
+ "serie": {
+  "name": "Schätz mal",
+  "folge": 1
+ },
+ "hooks": [
+  "Um 18 Uhr stehst du schon am Herd.",
+  "Jeden Abend kostet dich der Herd Tage.",
+  "Jeden Abend um 18 Uhr stehst du schon am Herd."
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Um 18 Uhr stehst du schon am Herd.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Um *18 Uhr*",
+     "stehst du schon",
+     "am Herd."
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Zwiebeln schneiden, rühren, später noch abwaschen.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "value": "Schneiden"
+     },
+     {
+      "value": "Rühren"
+     },
+     {
+      "value": "Abwaschen",
+      "hi": true
+     }
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Mit allem Drumherum ist das eine Stunde am Tag.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 60,
+    "unit": "Minuten am Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "key": "Stunde"
+  },
+  {
+   "vo": "Schätz mal. Drei, zwei, eins.",
+   "head": "",
+   "graphic": {
+    "kind": "countdown"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Mal 365 Tage im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 365,
+    "unit": "Tage",
+    "top": "TAG"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 365 Stunden im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 365,
+    "unit": "Stunden im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Geteilt durch 24 Stunden pro Tag.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "365",
+     "label": "Stunden"
+    },
+    "right": {
+     "value": "24",
+     "label": "Stunden pro Tag"
+    },
+    "hi": "left"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind über 15 Tage am Stück.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "über *15 Tage*",
+     "am Stück."
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Das ist so viel wie ein langer Urlaub.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 365,
+    "hi": 15,
+    "cols": 20,
+    "label": "Tage im Jahr",
+    "hiLabel": "am Herd"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "In 10 Jahren sind es 152 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 152,
+    "unit": "Tage in 10 Jahren"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "stamp": "5 MONATE"
+  },
+  {
+   "vo": "Das sind über fünf Monate nur Küche.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind über",
+     "*fünf Monate*",
+     "nur Küche."
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Mach dir Musik an, dann ist es deine Zeit.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "value": "Musik"
+     },
+     {
+      "value": "Hörbuch"
+     },
+     {
+      "value": "Podcast",
+      "hi": true
+     }
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wie viele Tage sind es bei dir?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wie viele",
+     "Tage sind es",
+     "bei *dir?*"
+    ],
+    "chip": "Schreib deine Zahl"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "id": "042-52-premieren",
+ "title": "52 Premieren",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 1 Neues pro Woche",
+ "serie": {
+  "name": "Hochgerechnet",
+  "folge": 1
+ },
+ "hooks": [
+  "Jeden Samstag probierst du schon Neues.",
+  "Du probierst nur einmal pro Woche Neues.",
+  "Jeden Samstag probierst du schon etwas Neues."
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Jeden Samstag probierst du schon Neues.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Jeden Samstag",
+     "probierst du",
+     "schon *Neues.*"
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Ein neuer Weg, ein neues Lied, ein neues Gericht.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "value": "Weg"
+     },
+     {
+      "value": "Lied"
+     },
+     {
+      "value": "Gericht",
+      "hi": true
+     }
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Das ist eine einzige Premiere pro Woche.",
+   "head": "",
+   "graphic": {
+    "kind": "blocks",
+    "n": 7,
+    "hi": 1,
+    "label": "Tage",
+    "caption": "eine Premiere pro Woche"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "key": "Premiere"
+  },
+  {
+   "vo": "Mal 52 Wochen, so viele hat das Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 52,
+    "unit": "Wochen",
+    "top": "WOCHE"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 52 erste Male im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 52,
+    "unit": "erste Male"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das sind 14 Prozent aller deiner Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "ring",
+    "percent": 14,
+    "center": "14 %"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Mit einer im Monat sind es 12 Premieren.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 12,
+    "unit": "Premieren im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Einmal pro Woche ist 4,3-mal so viel.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "12",
+     "label": "pro Monat"
+    },
+    "right": {
+     "value": "52",
+     "label": "pro Woche"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "In 10 Jahren sind es 520 erste Male.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "In 10 Jahren",
+     "sind es",
+     "*520 erste Male.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Neu muss nicht groß sein.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Neu muss nicht",
+     "*groß* sein."
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Ein anderer Heimweg ist schon eine Premiere.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Ein anderer",
+     "Heimweg ist schon",
+     "eine *Premiere.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wem schickst du das für diese Woche?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wem schickst du",
+     "das für",
+     "diese *Woche?*"
+    ],
+    "chip": "Schick's der Person"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
