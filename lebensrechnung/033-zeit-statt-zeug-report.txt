@@ -1,0 +1,31 @@
+== 033-zeit-statt-zeug | start 2026-12-04T01:13:48Z | Linux x86_64, 4 cpus
+  s10 20.56-22.44  Auch ein Fotoalbum voller Gefühl zählt.
+  s11 22.56-23.95  Gefühl schlägt Verpackung.
+  s12 24.06-26.02  Schreib einen Gutschein und häng ein Datum dran.
+  s13 26.31-27.02  Und frag dich:
+ton: fertig in 25 s
+CUTS   13 sentences | loudest sound right outside a cut: -15 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -65 dB
+WORDS  skipped, no recognition model here (LocalEntryNotFoundError)
+LEVEL  sentences between -16.9 and -13.7 dBFS (middle -15.2)
+FLOW   pauses between sentences 0.11 to 0.59 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s09 after 'Tage,' 0.14 s
+hoerpruefung: ok
+laenge: 28.0 s (1680 Bilder)
+SAFE ZONE  26 stills | all clear
+GLITCH 033-zeit-statt-zeug-1080p.mp4: none of 1680 frames broken
+full hd: fertig in 261 s
+GLITCH c000.mov: 190 of 600 frames broken (s: 0.15, 0.45, 0.47, 0.48, 0.57, 0.58, 0.60, 0.62, 0.85, 0.87, 0.88, 0.90 ...)
+4k: abschnitt 0 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: 216 of 600 frames broken (s: 0.03, 0.37, 0.38, 0.75, 0.77, 0.78, 0.80, 0.82, 0.90, 1.35, 1.37, 1.38 ...)
+4k: abschnitt 1 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: 104 of 480 frames broken (s: 0.03, 0.05, 0.07, 0.32, 0.33, 0.35, 0.57, 0.93, 1.05, 1.18, 1.28, 1.38 ...)
+4k: abschnitt 2 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c002.mov: none of 480 frames broken
+GLITCH 033-zeit-statt-zeug-4K.mp4: none of 1680 frames broken
+4k: fertig in 2418 s (3 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=28.011000|size=9299396 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=28.000000|size=29767552 
+== 033-zeit-statt-zeug | fertig 2026-12-04T01:59:29Z
