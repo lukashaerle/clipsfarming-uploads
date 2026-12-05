@@ -1,0 +1,42 @@
+== 035-ein-satz-am-tag | start 2026-12-05T01:51:36Z | Linux x86_64, 4 cpus
+  s09 23.56-25.52  Das ist so viel wie ein dünner Roman.
+  s10 25.81-28.77  Klar: Gerechnet mit 12 Wörtern pro Satz, nicht mehr.
+  s11 29.06-31.27  Schreib heute Abend einen Satz über diesen Tag.
+  s12 31.56-32.16  Und denk dran:
+ton: fertig in 37 s
+CUTS   12 sentences | loudest sound right outside a cut: -73 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -78 dB
+WORDS  70 of 78 script words heard, each sentence listened to on its own | words the recognition was unsure about: s07 '3' (0.44), s12 'Und' (0.46)
+LEVEL  sentences between -15.9 and -13.6 dBFS (middle -15.2)
+FLOW   pauses between sentences 0.16 to 0.57 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s03 after 'Lösung?' 0.33 s, s03 after 'Abend,' 0.21 s, s04 after 'Minute.' 0.30 s, s05 after '365' 0.34 s, s06 after '1' 0.28 s, s07 after '3' 0.26 s, s10 after 'Klar,' 0.23 s, s10 after 'Satz.' 0.17 s
+hoerpruefung: bitte anhoeren
+  - s03: script 'Die Lösung: Ein Satz am Abend. Etwa 12 Wörter lang.' | heard 'Die Lösung? Einsatz an Abend, etwa zwölf Wörter lang.'
+  - s05: script 'Nach 1 Jahr: 365 Sätze.' | heard 'Nach einem Jahr 365 Sätze.'
+  - s06: script 'Nach 5 Jahren: 1825 Sätze.' | heard 'Nach fünf Jahren 1 .825 Sätze.'
+  - s07: script 'Nach 10 Jahren: 3650 Sätze.' | heard 'Nach 10 Jahren 3 .650 Sätze.'
+  - s08: script 'Das sind rund vierundvierzigtausend Wörter.' | heard 'Das sind rund 44 .000 Wörter.'
+  - s12: script 'Und denk dran:' | heard 'Und denkt dran!'
+  - s05: a pause of 0.34 s after '365', where the script has no comma or full stop
+  - s06: a pause of 0.28 s after '1', where the script has no comma or full stop
+laenge: 34.0 s (2040 Bilder)
+HOOK-ENDE 1.8 s
+SAFE ZONE  24 stills | all clear
+GLITCH 035-ein-satz-am-tag-1080p.mp4: 9 of 2040 frames broken (s: 29.57, 30.08, 30.80, 30.92, 31.10, 31.22, 31.23, 31.25, 31.27)
+full hd: kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH 035-ein-satz-am-tag-1080p.mp4: none of 2040 frames broken
+full hd: fertig in 786 s
+GLITCH c001.mov: 278 of 600 frames broken (s: 0.13, 0.15, 0.17, 0.18, 0.20, 0.22, 0.23, 0.25, 0.27, 0.28, 0.35, 0.37 ...)
+4k: abschnitt 1 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: 185 of 600 frames broken (s: 0.05, 0.07, 0.08, 0.10, 0.12, 0.20, 0.22, 0.23, 0.30, 0.32, 0.33, 0.35 ...)
+4k: abschnitt 2 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c002.mov: none of 600 frames broken
+GLITCH c003.mov: 73 of 240 frames broken (s: 0.18, 0.20, 0.28, 0.30, 0.32, 0.43, 0.45, 0.47, 0.48, 0.55, 0.57, 0.65 ...)
+4k: abschnitt 3 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c003.mov: none of 240 frames broken
+GLITCH 035-ein-satz-am-tag-4K.mp4: none of 2040 frames broken
+4k: fertig in 2270 s (4 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=34.005000|size=11009475 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=34.000000|size=35952119 
+== 035-ein-satz-am-tag | fertig 2026-12-05T02:43:50Z
