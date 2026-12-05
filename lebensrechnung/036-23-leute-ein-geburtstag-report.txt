@@ -1,0 +1,45 @@
+== 036-23-leute-ein-geburtstag | start 2026-12-05T02:43:59Z | Linux x86_64, 4 cpus
+  s09 23.31-26.52  Dass jemand deinen Tag teilt: nur 5,9 Prozent.
+  s10 26.81-29.33  Klar: Das gilt bei gleich verteilten Geburtstagen.
+  s11 29.56-31.31  Frag auf deiner nächsten Feier in die Runde.
+  s12 31.56-32.46  Und stell dir vor:
+ton: fertig in 40 s
+CUTS   12 sentences | loudest sound right outside a cut: -71 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -78 dB
+WORDS  69 of 77 script words heard, each sentence listened to on its own | words the recognition was unsure about: s04 'Prozent.' (0.38), s07 'Prozent.' (0.43), s06 'Prozent.' (0.50)
+LEVEL  sentences between -16.0 and -14.1 dBFS (middle -15.0)
+FLOW   pauses between sentences 0.11 to 0.54 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s04 after 'Chance.' 0.27 s, s05 after '70' 0.27 s, s06 after '89' 0.32 s, s09 after 'teilt,' 0.25 s, s10 after 'Klar,' 0.21 s
+hoerpruefung: bitte anhoeren
+  - s04: script 'Jedes Paar ist eine Chance: 50,7 Prozent.' | heard 'Jedes Paar ist eine Chance. 50 ,7 Prozent.'
+  - s05: script 'Bei 30 Leuten: 70,6 Prozent.' | heard 'Bei 30 Leuten, 70 ,6 Prozent.'
+  - s06: script 'Bei 40 Leuten: 89,1 Prozent.' | heard 'bei 40 Leuten, 89 ,1 Prozent.'
+  - s09: script 'Dass jemand deinen Tag teilt: nur 5,9 Prozent.' | heard 'dass jemand deinen Tag teilt, nur 5 ,9%.'
+  - s10: script 'Klar: Das gilt bei gleich verteilten Geburtstagen.' | heard 'Klar, das gilt bei gleichverteilten Geburtstagen.'
+  - s12: script 'Und stell dir vor:' | heard 'und stelle dir vor.'
+  - s05: a pause of 0.27 s after '70', where the script has no comma or full stop
+  - s06: a pause of 0.32 s after '89', where the script has no comma or full stop
+laenge: 34.0 s (2040 Bilder)
+HOOK-ENDE 2.4 s
+SAFE ZONE  24 stills | all clear
+GLITCH 036-23-leute-ein-geburtstag-1080p.mp4: 5 of 2040 frames broken (s: 31.05, 31.07, 31.08, 31.10, 31.18)
+full hd: kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH 036-23-leute-ein-geburtstag-1080p.mp4: none of 2040 frames broken
+full hd: fertig in 730 s
+GLITCH c000.mov: 201 of 600 frames broken (s: 0.03, 0.05, 0.07, 0.18, 0.25, 0.27, 0.28, 0.38, 0.45, 0.72, 0.73, 0.75 ...)
+4k: abschnitt 0 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: 248 of 600 frames broken (s: 0.18, 0.20, 0.22, 0.23, 0.37, 0.57, 0.58, 0.60, 0.67, 0.68, 0.70, 0.78 ...)
+4k: abschnitt 1 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: 161 of 600 frames broken (s: 0.07, 0.18, 0.20, 0.22, 0.33, 0.35, 0.37, 0.38, 0.48, 0.50, 0.52, 0.63 ...)
+4k: abschnitt 2 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c002.mov: none of 600 frames broken
+GLITCH c003.mov: 63 of 240 frames broken (s: 0.55, 0.57, 0.58, 0.60, 0.62, 0.95, 0.97, 0.98, 1.00, 1.02, 1.03, 1.22 ...)
+4k: abschnitt 3 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c003.mov: none of 240 frames broken
+GLITCH 036-23-leute-ein-geburtstag-4K.mp4: none of 2040 frames broken
+4k: fertig in 3090 s (4 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=34.005000|size=11156271 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=34.000000|size=35798593 
+== 036-23-leute-ein-geburtstag | fertig 2026-12-05T03:48:57Z
