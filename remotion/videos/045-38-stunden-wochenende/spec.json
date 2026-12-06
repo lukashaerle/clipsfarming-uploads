@@ -1,0 +1,237 @@
+{
+ "id": "045-38-stunden-wochenende",
+ "title": "38 Stunden Wochenende",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: Fr 17 bis Mo 7 Uhr",
+ "serie": {
+  "name": "Schätz mal",
+  "folge": 2
+ },
+ "hooks": [
+  "Du hast Freitag um 17 Uhr schon 62 Stunden.",
+  "Dein Wochenende hat nur 38 Stunden.",
+  "Freitag um 17 Uhr verlierst du 24 Stunden."
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Du hast Freitag um 17 Uhr schon 62 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Du hast Freitag",
+     "um 17 Uhr schon",
+     "*62 Stunden.*"
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Bis Montag um 7 Uhr. Schätz mal, wie viele davon du wach bist.",
+   "head": "",
+   "graphic": {
+    "kind": "countdown"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Das sind drei Nächte mit je 8 Stunden Schlaf.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 62,
+    "hi": 62,
+    "gone": 24,
+    "cols": 10,
+    "label": "Stunden",
+    "hiLabel": "bis Montag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "62 minus 24 Stunden Schlaf.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "62",
+     "label": "Stunden"
+    },
+    "right": {
+     "value": "24",
+     "label": "Stunden Schlaf"
+    },
+    "hi": "left"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Dir bleiben 38 Stunden Wachzeit.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Dir bleiben",
+     "*38 Stunden*",
+     "Wachzeit."
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Das sind 2280 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 2280,
+    "unit": "Minuten wach"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "10 Prozent davon sind 3,8 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "ring",
+    "percent": 10,
+    "center": "10 %"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   },
+   "key": "3,8"
+  },
+  {
+   "vo": "Das ist ein ganzer Nachmittag, nur für dich.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "value": "Spaziergang"
+     },
+     {
+      "value": "Freunde"
+     },
+     {
+      "value": "Buch",
+      "hi": true
+     }
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Das sind 1,6 Tage am Stück.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 1.6,
+    "decimals": 1,
+    "unit": "Tage wach"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Zu kurz? Von wegen.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Zu kurz?",
+     "*Von wegen.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Plane heute einen Block von 4 Stunden, nur für dich.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Plane heute einen",
+     "Block von 4 Stunden,",
+     "nur für *dich.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wie viele Stunden planst du für dich?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wie viele Stunden",
+     "planst du",
+     "für *dich?*"
+    ],
+    "chip": "Schreib deine Zahl"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

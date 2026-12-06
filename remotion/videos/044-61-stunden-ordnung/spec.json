@@ -1,0 +1,236 @@
+{
+ "id": "044-61-stunden-ordnung",
+ "title": "61 Stunden Ordnung",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 10 Min pro Tag",
+ "serie": {
+  "name": "Hochgerechnet",
+  "folge": 3
+ },
+ "hooks": [
+  "Jeden Morgen räumst du nur 10 Minuten.",
+  "Stell den Wecker nur 10 Minuten früher.",
+  "Du räumst nur 10 Minuten am Tag."
+ ],
+ "bewertung": {
+  "hook": 5,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Jeden Morgen räumst du nur 10 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Jeden Morgen",
+     "räumst du nur",
+     "*10 Minuten.*"
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Ein Tisch, ein Regal, ein Stapel Post, mehr nicht.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "value": "Tisch"
+     },
+     {
+      "value": "Regal"
+     },
+     {
+      "value": "Post",
+      "hi": true
+     }
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Dafür stellst du morgens den Timer auf 10 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 10,
+    "unit": "Minuten pro Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Mal 365 Tage im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 365,
+    "unit": "Tage",
+    "top": "TAG"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 3650 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 3650,
+    "unit": "Minuten im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das sind rund 61 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 61,
+    "hi": 61,
+    "cols": 10,
+    "label": "Stunden",
+    "hiLabel": "im Jahr"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   },
+   "key": "61"
+  },
+  {
+   "vo": "Das sind 2,5 Tage am Stück.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "*2,5 Tage*",
+     "am Stück."
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Pro Woche sind das nur 70 Minuten, gut eine Stunde.",
+   "head": "",
+   "graphic": {
+    "kind": "blocks",
+    "n": 7,
+    "hi": 7,
+    "label": "",
+    "caption": "7 mal 10 = 70 Minuten"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "In 10 Jahren sind es 25 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 25,
+    "unit": "Tage in 10 Jahren",
+    "top": "TAGE"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Zehn Minuten sind schnell gemacht, aber nicht nichts.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Zehn Minuten sind",
+     "schnell gemacht,",
+     "aber *nicht nichts.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Stell heute Abend den Timer auf 10 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Stell heute Abend",
+     "den Timer auf",
+     "*10 Minuten.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wer braucht diese 10 Minuten?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wer braucht",
+     "diese",
+     "*10 Minuten?*"
+    ],
+    "chip": "Schick's der Person"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

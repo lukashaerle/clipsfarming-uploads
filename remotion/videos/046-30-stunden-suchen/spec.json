@@ -1,0 +1,260 @@
+{
+ "id": "046-30-stunden-suchen",
+ "title": "30 Stunden Suchen",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 5 Min pro Tag",
+ "serie": {
+  "name": "Hochgerechnet",
+  "folge": 4
+ },
+ "hooks": [
+  "Um 7:55 Uhr fehlt dein Schlüssel schon wieder.",
+  "Du suchst jeden Tag nach deinem Schlüssel.",
+  "Du stehst im Flur und suchst schon wieder."
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Um 7:55 Uhr fehlt dein Schlüssel schon wieder.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Um *7:55 Uhr* fehlt",
+     "dein Schlüssel",
+     "schon wieder."
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Schlüssel, Handy, Brille, Ladekabel.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "",
+      "value": "Schlüssel"
+     },
+     {
+      "value": "Handy"
+     },
+     {
+      "value": "Brille"
+     },
+     {
+      "value": "Kabel",
+      "hi": true
+     }
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Dafür gehen 5 Minuten am Tag drauf.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 5,
+    "unit": "Minuten am Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Mal 365 Tage im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 365,
+    "unit": "Tage",
+    "top": "TAG"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 1825 Minuten im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 1825,
+    "unit": "Minuten im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Geteilt durch 60 Minuten pro Stunde.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "1.825",
+     "label": "Minuten"
+    },
+    "right": {
+     "value": "60",
+     "label": "Minuten pro Stunde"
+    },
+    "hi": "left"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 30 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 30,
+    "unit": "Stunden im Jahr"
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "right"
+   },
+   "stamp": "WEG"
+  },
+  {
+   "vo": "Das ist mehr als ein ganzer Tag.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das ist mehr als",
+     "*ein ganzer Tag.*"
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "In 10 Jahren sind es 304 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 304,
+    "unit": "Stunden in 10 Jahren"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   },
+   "stamp": "FAST 13 TAGE"
+  },
+  {
+   "vo": "Dauert es halb so lang, sind es 15 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "30",
+     "label": "Stunden"
+    },
+    "right": {
+     "value": "15",
+     "label": "Stunden"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Jedes Ding braucht einen festen Platz.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Jedes Ding braucht",
+     "einen *festen*",
+     "*Platz.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Leg heute Schlüssel und Handy dorthin.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Leg heute",
+     "Schlüssel und",
+     "*Handy* dorthin."
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wer sucht bei dir am meisten?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wer sucht",
+     "bei dir",
+     "am *meisten?*"
+    ],
+    "chip": "Schick's der Person"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

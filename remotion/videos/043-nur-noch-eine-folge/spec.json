@@ -1,0 +1,230 @@
+{
+ "id": "043-nur-noch-eine-folge",
+ "title": "Nur noch eine Folge",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 45 Min pro Abend",
+ "serie": {
+  "name": "Hochgerechnet",
+  "folge": 2
+ },
+ "hooks": [
+  "Du sagst jeden Abend: nur noch eine Folge.",
+  "Was, wenn du jeden Abend nur eine Folge schaust?",
+  "Nur noch eine Folge kostet dich 11 Tage."
+ ],
+ "bewertung": {
+  "hook": 5,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Du sagst jeden Abend: nur noch eine Folge.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Du sagst jeden",
+     "Abend: nur noch",
+     "*eine Folge.*"
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Eine Folge: 45 Minuten, dann startet die nächste.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 45,
+    "unit": "Minuten pro Folge"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Mal 365 Abende im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 365,
+    "unit": "Abende",
+    "top": "ABEND"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind über 270 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 274,
+    "unit": "Stunden im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "key": "270"
+  },
+  {
+   "vo": "Geteilt durch 24 Stunden pro Tag.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "274",
+     "label": "Stunden"
+    },
+    "right": {
+     "value": "24",
+     "label": "Stunden pro Tag"
+    },
+    "hi": "left"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 11 Tage am Stück.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "*11 Tage*",
+     "am Stück."
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Lass nur 2 Abende pro Woche mal aus, einfach so.",
+   "head": "",
+   "graphic": {
+    "kind": "blocks",
+    "n": 7,
+    "hi": 2,
+    "label": "",
+    "caption": "7 Abende, 2 ohne Folge"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das sind 78 Stunden im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 78,
+    "unit": "Stunden im Jahr"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das reicht für 9 Bücher mit je 8 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "blocks",
+    "n": 9,
+    "hi": 9,
+    "label": "",
+    "caption": "9 Bücher à 8 Stunden"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Du musst nichts streichen, nur tauschen.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Du musst nichts",
+     "streichen,",
+     "nur *tauschen.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Plane diese Woche einen Abend ganz ohne Folge.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Plane diese Woche",
+     "einen *Abend*",
+     "ganz ohne Folge."
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wer schaut bei dir am meisten?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wer schaut",
+     "bei dir",
+     "am *meisten?*"
+    ],
+    "chip": "Schick's der Person"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
