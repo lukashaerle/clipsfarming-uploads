@@ -1,0 +1,45 @@
+== 037-ab-dem-21-heller | start 2026-12-07T01:11:41Z | Linux x86_64, 4 cpus
+  s10 28.06-30.55  Schluss um 16:30 Uhr? Dann ist es dunkel.
+  s11 30.81-32.40  Ende Januar bist du da noch im Hellen.
+  s12 32.56-34.03  Schau dir morgen den Abendhimmel an.
+  s13 34.31-34.98  Und merk dir:
+ton: fertig in 41 s
+CUTS   13 sentences | loudest sound right outside a cut: -70 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -62 dB
+WORDS  86 of 94 script words heard, each sentence listened to on its own | words the recognition was unsure about: s07 'Uhr' (0.49)
+LEVEL  sentences between -16.8 and -14.1 dBFS (middle -14.9)
+FLOW   pauses between sentences 0.12 to 0.36 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s04 after '7' 0.21 s, s05 after '8' 0.25 s, s06 after '16' 0.27 s, s10 after 'Uhr,' 0.20 s
+hoerpruefung: bitte anhoeren
+  - s01: script 'Am kürzesten Tag geht die Sonne um 15:53 Uhr unter.' | heard 'Am kürzesten Tag geht die Sonne um 15 .53 Uhr unter.'
+  - s03: script 'Von 8:15 Uhr bis 15:53 Uhr ist es hell.' | heard 'Von 8 .15 Uhr bis 15 .53 Uhr ist es hell.'
+  - s07: script 'Ende Januar geht sie erst um 16:49 Uhr unter.' | heard 'Ende Januar geht sie erst um 16 Uhr 49 unter.'
+  - s10: script 'Schluss um 16:30 Uhr? Dann ist es dunkel.' | heard 'Schluss um 16 .30 Uhr, dann ist es dunkel.'
+  - s12: script 'Schau dir morgen den Abendhimmel an.' | heard 'Schau dir morgen den Abentimmel an.'
+  - s13: script 'Und merk dir:' | heard 'und merkt ihr.'
+  - s04: a pause of 0.21 s after '7', where the script has no comma or full stop
+  - s05: a pause of 0.25 s after '8', where the script has no comma or full stop
+laenge: 36.0 s (2160 Bilder)
+HOOK-ENDE 3.5 s
+SAFE ZONE  26 stills | all clear
+GLITCH 037-ab-dem-21-heller-1080p.mp4: 3 of 2160 frames broken (s: 1.22, 2.88, 24.12)
+full hd: kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH 037-ab-dem-21-heller-1080p.mp4: none of 2160 frames broken
+full hd: fertig in 777 s
+GLITCH c000.mov: 143 of 600 frames broken (s: 0.30, 0.45, 0.47, 1.42, 1.43, 1.45, 1.47, 1.67, 1.68, 1.70, 1.72, 1.73 ...)
+4k: abschnitt 0 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: 174 of 600 frames broken (s: 0.08, 0.10, 0.23, 0.30, 0.32, 0.43, 0.57, 0.58, 0.60, 0.75, 0.77, 0.78 ...)
+4k: abschnitt 1 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: 177 of 600 frames broken (s: 0.13, 0.15, 0.67, 0.68, 0.70, 0.72, 0.95, 1.07, 1.08, 1.10, 1.28, 1.30 ...)
+4k: abschnitt 2 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c002.mov: none of 600 frames broken
+GLITCH c003.mov: 107 of 360 frames broken (s: 0.27, 0.42, 0.58, 0.72, 0.73, 0.75, 0.77, 0.93, 1.00, 1.02, 1.03, 1.05 ...)
+4k: abschnitt 3 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c003.mov: none of 360 frames broken
+GLITCH 037-ab-dem-21-heller-4K.mp4: none of 2160 frames broken
+4k: fertig in 2987 s (4 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=36.011000|size=11897504 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=36.000000|size=37963557 
+== 037-ab-dem-21-heller | fertig 2026-12-07T02:16:01Z
