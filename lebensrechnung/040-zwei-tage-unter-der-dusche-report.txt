@@ -1,0 +1,40 @@
+== 040-zwei-tage-unter-der-dusche | start 2026-12-07T04:08:22Z | Linux x86_64, 4 cpus
+  s09 22.56-24.96  2 Minuten mehr sind gut 12 Stunden im Jahr.
+  s10 25.06-27.21  Du entscheidest ganz allein, wie du die Zeit nutzt.
+  s11 27.56-29.70  Denk morgen unter der Dusche nur an den Tag.
+  s12 29.81-30.44  Und denk dran:
+ton: fertig in 35 s
+CUTS   12 sentences | loudest sound right outside a cut: -23 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -76 dB
+WORDS  87 of 90 script words heard, each sentence listened to on its own | words the recognition was unsure about: s07 'rund' (0.25), s03 '8' (0.43), s01 'Uhr' (0.50)
+LEVEL  sentences between -16.4 and -14.1 dBFS (middle -15.2)
+FLOW   pauses between sentences 0.10 to 0.55 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s03 after 'Rechnung.' 0.33 s, s07 after 'Jahren,' 0.23 s, s08 after 'Jahren,' 0.19 s
+hoerpruefung: bitte anhoeren
+  - s01: script 'Wie lange stehst du um 6:40 Uhr unter der Dusche?' | heard 'Wie lange stehst du um 6 .40 Uhr unter der Dusche?'
+  - s04: script 'Das sind 2920 Minuten im Jahr.' | heard 'Das sind 2 .920 Minuten im Jahr.'
+  - s12: script 'Und denk dran:' | heard 'und denkt dran!'
+laenge: 32.0 s (1920 Bilder)
+HOOK-ENDE 2.5 s
+SAFE ZONE  24 stills | all clear
+GLITCH 040-zwei-tage-unter-der-dusche-1080p.mp4: 3 of 1920 frames broken (s: 29.25, 29.50, 29.67)
+full hd: kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH 040-zwei-tage-unter-der-dusche-1080p.mp4: none of 1920 frames broken
+full hd: fertig in 695 s
+GLITCH c000.mov: 175 of 600 frames broken (s: 0.18, 0.20, 0.22, 0.42, 0.72, 0.88, 0.97, 0.98, 1.00, 1.08, 1.10, 1.12 ...)
+4k: abschnitt 0 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: 282 of 600 frames broken (s: 0.05, 0.13, 0.15, 0.17, 0.18, 0.20, 0.22, 0.23, 0.25, 0.32, 0.33, 0.35 ...)
+4k: abschnitt 1 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: 188 of 600 frames broken (s: 0.03, 0.05, 0.07, 0.08, 0.22, 0.23, 0.25, 0.27, 0.28, 0.30, 0.32, 0.33 ...)
+4k: abschnitt 2 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c002.mov: none of 600 frames broken
+GLITCH c003.mov: 24 of 120 frames broken (s: 0.15, 0.22, 0.23, 0.25, 0.27, 0.28, 0.55, 0.63, 0.82, 0.83, 0.85, 0.93 ...)
+4k: abschnitt 3 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c003.mov: none of 120 frames broken
+GLITCH 040-zwei-tage-unter-der-dusche-4K.mp4: none of 1920 frames broken
+4k: fertig in 2734 s (4 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=32.000000|size=10677027 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=32.000000|size=34142241 
+== 040-zwei-tage-unter-der-dusche | fertig 2026-12-07T05:06:39Z
