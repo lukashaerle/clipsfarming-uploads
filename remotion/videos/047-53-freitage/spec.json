@@ -1,0 +1,240 @@
+{
+ "id": "047-53-freitage",
+ "title": "53 Freitage",
+ "style": "punch",
+ "regeln": 2,
+ "note": "Kalender 2027",
+ "serie": {
+  "name": "Schätz mal",
+  "folge": 3
+ },
+ "hooks": [
+  "2027 schenkt dir schon einen Freitag mehr.",
+  "Du bekommst 2027 einen Freitag extra.",
+  "Rechne mal: 2027 hat mehr Freitage."
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "2027 schenkt dir schon einen Freitag mehr.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "2027 schenkt dir",
+     "schon *einen Freitag*",
+     "mehr."
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Schätz mal, wie viele Freitage das sind. Drei, zwei, eins.",
+   "head": "",
+   "graphic": {
+    "kind": "countdown"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Ein Jahr hat 52 Wochen und einen Tag.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 0,
+    "to": 52,
+    "unit": "Wochen",
+    "top": "WOCHE"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   },
+   "key": "52"
+  },
+  {
+   "vo": "52 mal 7 sind 364 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 364,
+    "unit": "Tage"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "365 minus 364 ist 1 Tag.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 365,
+    "hi": 1,
+    "cols": 25,
+    "label": "Tage",
+    "hiLabel": "1 Tag übrig"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "2027 beginnt und endet an einem Freitag.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "1.1.2027",
+      "value": "Freitag"
+     },
+     {
+      "label": "31.12.2027",
+      "value": "Freitag",
+      "hi": true
+     }
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   },
+   "key": "Freitag",
+   "stamp": "FREITAG"
+  },
+  {
+   "vo": "Das sind 53 Freitage im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "*53 Freitage*",
+     "im Jahr."
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Jeder andere Wochentag kommt nur 52 Mal.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "53",
+     "label": "Freitage"
+    },
+    "right": {
+     "value": "52",
+     "label": "jeder andere Tag"
+    },
+    "hi": "left"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Ein Plan pro Freitag sind 53 Pläne im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 53,
+    "unit": "Pläne im Jahr"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   },
+   "stamp": "53 PLÄNE"
+  },
+  {
+   "vo": "Ein Extra-Freitag ist ein Extra-Plan.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Ein Extra-Freitag",
+     "ist ein",
+     "*Extra-Plan.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Trag dir den Freitag nach Neujahr ein.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Trag dir den",
+     "*Freitag nach*",
+     "Neujahr ein."
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wie viele Pläne schaffst du im Jahr?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wie viele Pläne",
+     "schaffst du",
+     "im *Jahr?*"
+    ],
+    "chip": "Schreib deine Zahl"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
