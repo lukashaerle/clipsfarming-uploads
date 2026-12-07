@@ -64,6 +64,13 @@
    "tipp": "Diese Woche am Aufbau nichts mehr ändern: beim nächsten neuen Skript den Abend-/Alltagsbild-Hook (szene bzw. „Jeden Abend um 9 …“) und die Kommentarfrage unverändert lassen und erst ab KW 50 die Wirkung der Änderungen vergleichen.",
    "begruendung": "Seit 30.11. wurden schon vier Aufbau-Änderungen umgesetzt (KW 49), kein neues Video liegt ≥ 3× Median (363, Schwelle 1.089; 029 = 810, 030 = 756, 032 = 369), szene führt mit Median 362 über 7 Videos gegen 236–265 bei zahl, frage und mythos – und seit dem 05.12. sind keine neuen Videos erschienen, also fehlen frische Daten.",
    "status": "beobachten"
+  },
+  {
+   "datum": "2026-12-07",
+   "art": "beobachten",
+   "tipp": "Am Aufbau diese Woche nichts ändern und beim nächsten neuen Skript den Alltags-Hook mit konkreter Uhrzeit oder Zahl im ersten Satz beibehalten (wie 037 „15:53 Uhr“); 037 wird erst nach 48 h gegen die Treffer-Schwelle (3× Median) bewertet.",
+   "begruendung": "037 „Ab dem 21. wird es heller“ liegt nach rund 9 h bei 844 Aufrufen (TikTok 697, Instagram 147), Median der letzten 10 Videos ≥ 48 h online ist 364 (Schwelle 1.092) – noch kein Treffer; 038 (szene) liegt nach rund 2 h bei 416, und es sind erst 2 neue Videos seit der Pause, also zu wenig Daten für eine Änderung.",
+   "status": "beobachten"
   }
  ]
 }
