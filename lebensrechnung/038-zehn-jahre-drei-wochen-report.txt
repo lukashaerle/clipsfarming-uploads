@@ -1,0 +1,36 @@
+== 038-zehn-jahre-drei-wochen | start 2026-12-07T02:16:01Z | Linux x86_64, 4 cpus
+  s10 21.31-22.63  Gute Dinge brauchen Zeit.
+  s11 22.81-24.77  Dein Projekt darf auch zehn Jahre brauchen.
+  s12 25.06-26.09  Fang heute etwas an.
+  s13 26.31-26.94  Und denk dran:
+ton: fertig in 35 s
+CUTS   13 sentences | loudest sound right outside a cut: -70 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -77 dB
+WORDS  75 of 77 script words heard, each sentence listened to on its own | words the recognition was unsure about: s03 '10' (0.46), s13 'Und' (0.50)
+LEVEL  sentences between -16.8 and -13.0 dBFS (middle -15.2)
+FLOW   pauses between sentences 0.12 to 0.56 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s09 after 'Klar,' 0.25 s
+hoerpruefung: bitte anhoeren
+  - s05: script 'Das sind 0,6 Prozent seines Lebens.' | heard 'Das sind 0 ,6 Prozent seines Lebens.'
+  - s13: script 'Und denk dran:' | heard 'Und denkt dran!'
+laenge: 28.0 s (1680 Bilder)
+HOOK-ENDE 2.2 s
+SAFE ZONE  26 stills | all clear
+GLITCH 038-zehn-jahre-drei-wochen-1080p.mp4: 1 of 1680 frames broken (s: 0.93)
+full hd: kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH 038-zehn-jahre-drei-wochen-1080p.mp4: none of 1680 frames broken
+full hd: fertig in 642 s
+GLITCH c000.mov: 248 of 600 frames broken (s: 0.05, 0.15, 0.25, 0.35, 0.37, 0.53, 0.55, 0.62, 0.63, 0.65, 0.67, 0.68 ...)
+4k: abschnitt 0 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: 235 of 600 frames broken (s: 0.13, 0.15, 0.17, 0.18, 0.20, 0.22, 0.23, 0.25, 0.37, 0.38, 0.47, 0.53 ...)
+4k: abschnitt 1 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: 121 of 480 frames broken (s: 0.33, 0.43, 0.45, 0.47, 0.48, 0.50, 0.80, 0.82, 0.83, 0.85, 1.02, 1.03 ...)
+4k: abschnitt 2 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c002.mov: none of 480 frames broken
+GLITCH 038-zehn-jahre-drei-wochen-4K.mp4: none of 1680 frames broken
+4k: fertig in 2613 s (3 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=28.011000|size=9667759 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=28.000000|size=31042957 
+== 038-zehn-jahre-drei-wochen | fertig 2026-12-07T03:11:27Z
