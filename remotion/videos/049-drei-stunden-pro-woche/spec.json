@@ -1,0 +1,231 @@
+{
+ "id": "049-drei-stunden-pro-woche",
+ "title": "Drei Stunden pro Woche",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 3 Std pro Woche",
+ "serie": {
+  "name": "Hochgerechnet",
+  "folge": 6
+ },
+ "hooks": [
+  "Du brauchst nur 3 Stunden pro Woche fürs Hobby.",
+  "Dir fehlt die Zeit fürs Hobby? Nur 3 Stunden.",
+  "Rechne mal: 3 Stunden pro Woche sind fast 4 Wochen."
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Du brauchst nur 3 Stunden pro Woche fürs Hobby.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Du brauchst nur *3*",
+     "*Stunden* pro Woche",
+     "fürs Hobby."
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Fest eingetragen: 3 von 168 Stunden für dich.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 168,
+    "hi": 3,
+    "cols": 24,
+    "label": "Stunden pro Woche",
+    "hiLabel": "3 für dich"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Mal 52 Wochen im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 52,
+    "unit": "Wochen",
+    "top": "WOCHE"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 156 Stunden im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 156,
+    "unit": "Stunden im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Geteilt durch 40 Stunden pro Arbeitswoche.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "156",
+     "label": "Stunden im Jahr"
+    },
+    "right": {
+     "value": "40",
+     "label": "Stunden pro Woche"
+    },
+    "hi": "left"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 3,9 Arbeitswochen.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 3.9,
+    "decimals": 1,
+    "unit": "Arbeitswochen"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "right"
+   },
+   "stamp": "3,9 WOCHEN"
+  },
+  {
+   "vo": "Fast vier Wochen nur für dich.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Fast *vier Wochen*",
+     "nur für dich."
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "In 10 Jahren sind es 1560 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 1560,
+    "unit": "Stunden in 10 Jahren"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind nur 1,8 Prozent deiner ganzen Woche.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 1.8,
+    "decimals": 1,
+    "suffix": " %",
+    "unit": "deiner Woche"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Ein Hobby braucht nur einen Termin.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Ein Hobby",
+     "braucht nur",
+     "*einen Termin.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Trag dir heute einen festen Termin ein.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Trag dir heute",
+     "einen *festen*",
+     "*Termin* ein."
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wem schickst du das heute?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wem schickst",
+     "du das",
+     "*heute?*"
+    ],
+    "chip": "Schick's der Person"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und merk dir:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *merk dir:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

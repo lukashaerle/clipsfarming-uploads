@@ -1,0 +1,226 @@
+{
+ "id": "050-erste-15-minuten",
+ "title": "Die ersten 15 Minuten zu Hause",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 220 Arbeitstage",
+ "serie": {
+  "name": "Schätz mal",
+  "folge": 4
+ },
+ "hooks": [
+  "Schon 15 Minuten nach der Tür gehören dir.",
+  "Um 17:40 Uhr schließt du die Tür auf.",
+  "Du kommst heim und nimmst dir nur 15 Minuten."
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Schon 15 Minuten nach der Tür gehören dir.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Schon *15 Minuten*",
+     "nach der Tür",
+     "gehören dir."
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Schätz mal, wie viele Stunden. Drei, zwei, eins.",
+   "head": "",
+   "graphic": {
+    "kind": "countdown"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Ohne Handy und Herd, nur 15 Minuten am Tag.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 15,
+    "unit": "Minuten am Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Mal 220 Arbeitstage im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 220,
+    "unit": "Arbeitstage",
+    "top": "TAG"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 3300 Minuten im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 3300,
+    "unit": "Minuten im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Geteilt durch 60 Minuten pro Stunde.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "3300",
+     "label": "Minuten"
+    },
+    "right": {
+     "value": "60",
+     "label": "Minuten pro Stunde"
+    },
+    "hi": "left"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 55 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 55,
+    "unit": "Stunden im Jahr"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "right"
+   },
+   "stamp": "55 STUNDEN"
+  },
+  {
+   "vo": "Das sind 2,3 Tage am Stück.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "*2,3 Tage*",
+     "am Stück."
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "In 10 Jahren sind es 550 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 550,
+    "unit": "Stunden in 10 Jahren"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   },
+   "stamp": "FAST 23 TAGE"
+  },
+  {
+   "vo": "In diesen Minuten muss gar nichts.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "In diesen",
+     "Minuten muss",
+     "*gar nichts.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Gönn dir heute nach der Tür 15 Minuten Ruhe.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Gönn dir heute",
+     "nach der Tür",
+     "*15 Minuten Ruhe.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wie viele Stunden hattest du geschätzt?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wie viele Stunden",
+     "hattest du",
+     "*geschätzt?*"
+    ],
+    "chip": "Schreib deine Zahl"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
