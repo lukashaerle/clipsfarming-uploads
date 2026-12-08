@@ -71,6 +71,13 @@
    "tipp": "Am Aufbau diese Woche nichts ändern und beim nächsten neuen Skript den Alltags-Hook mit konkreter Uhrzeit oder Zahl im ersten Satz beibehalten (wie 037 „15:53 Uhr“); 037 wird erst nach 48 h gegen die Treffer-Schwelle (3× Median) bewertet.",
    "begruendung": "037 „Ab dem 21. wird es heller“ liegt nach rund 9 h bei 844 Aufrufen (TikTok 697, Instagram 147), Median der letzten 10 Videos ≥ 48 h online ist 364 (Schwelle 1.092) – noch kein Treffer; 038 (szene) liegt nach rund 2 h bei 416, und es sind erst 2 neue Videos seit der Pause, also zu wenig Daten für eine Änderung.",
    "status": "beobachten"
+  },
+  {
+   "datum": "2026-12-08",
+   "tipp": "Am Aufbau diese Woche nichts ändern: beim nächsten neuen Skript den Alltags-Hook mit konkreter Zahl oder Uhrzeit im ersten Satz beibehalten (wie 037 „15:53 Uhr“ und 038 „Weihnachtsbaum“), und 037 und 038 erst nach 48 h gegen die Treffer-Schwelle bewerten.",
+   "begruendung": "037 (zahl) liegt nach rund 32 h bei 847 und 038 (szene) bei 748 Aufrufen, beide klar über dem Median von rund 370, aber unter der Treffer-Schwelle von rund 1.110; 039 (219 TikTok, 145 Instagram) und 040 (187 TikTok, 142 Instagram) sind erst wenige Stunden online, YouTube liefert keine Daten – zu wenig Daten für eine Änderung.",
+   "status": "beobachten",
+   "art": "beobachten"
   }
  ]
 }
