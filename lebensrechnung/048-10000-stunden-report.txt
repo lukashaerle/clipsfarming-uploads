@@ -1,0 +1,28 @@
+== 048-10000-stunden | start 2026-12-09T22:19:59Z | Linux x86_64, 2 cpus
+  s10 25.56-28.15  Du musst kein Profi werden. Jede Stunde zählt.
+  s11 28.31-30.95  Üb heute eine Stunde. Das ist Stunde eins.
+  s12 31.06-32.56  Wer übt bei dir jeden Abend?
+  s13 32.81-33.90  Oder anders gefragt:
+ton: fertig in 22 s
+CUTS   13 sentences | loudest sound right outside a cut: -22 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -80 dB
+WORDS  skipped, no recognition model here (LocalEntryNotFoundError)
+LEVEL  sentences between -16.5 and -14.3 dBFS (middle -15.0)
+FLOW   pauses between sentences 0.11 to 0.32 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s01 after 'üben?' 0.18 s, s03 after 'Stunde,' 0.17 s, s10 after 'werden.' 0.15 s, s11 after 'Stunde.' 0.22 s
+hoerpruefung: ok
+laenge: 36.0 s (2160 Bilder)
+HOOK-ENDE 3.4 s
+SAFE ZONE  26 stills | all clear
+GLITCH 048-10000-stunden-1080p.mp4: none of 2160 frames broken
+full hd: fertig in 949 s
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: none of 600 frames broken
+GLITCH c003.mov: none of 360 frames broken
+4K: zusammenfuegen im Skript abgebrochen (ffmpeg Speichermangel beim Ton-Mux), von Hand in zwei Schritten neu kodiert (Video, dann Ton)
+GLITCH 048-10000-stunden-4K.mp4: none of 2160 frames broken
+4k: fertig (4 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=36.011000|size=12274089 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=36.000000|size=37235778 
+== 048-10000-stunden | fertig 2026-12-09T23:49:58Z
