@@ -1,0 +1,38 @@
+== 044-61-stunden-ordnung | start 2026-12-09T01:50:40Z | Linux x86_64, 4 cpus
+  s10 22.56-25.15  Zehn Minuten sind schnell gemacht, aber nicht nichts.
+  s11 25.31-27.50  Stell heute Abend den Timer auf 10 Minuten.
+  s12 27.81-29.32  Wer braucht diese 10 Minuten?
+  s13 29.56-30.16  Und denk dran:
+ton: fertig in 27 s
+CUTS   13 sentences | loudest sound right outside a cut: -19 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -73 dB
+WORDS  83 of 86 script words heard, each sentence listened to on its own | words the recognition was unsure about: s13 'und' (0.50)
+LEVEL  sentences between -17.2 and -12.6 dBFS (middle -15.0)
+FLOW   pauses between sentences 0.16 to 0.33 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s08 after 'Minuten.' 0.17 s
+hoerpruefung: bitte anhoeren
+  - s05: script 'Das sind 3650 Minuten.' | heard 'Das sind 3 .650 Minuten.'
+  - s07: script 'Das sind 2,5 Tage am Stück.' | heard 'Das sind 2 ,5 Tage am Stück.'
+  - s13: script 'Und denk dran:' | heard 'und denkt dran!'
+laenge: 32.0 s (1920 Bilder)
+HOOK-ENDE 2.1 s
+SAFE ZONE  26 stills | all clear
+GLITCH 044-61-stunden-ordnung-1080p.mp4: none of 1920 frames broken
+full hd: fertig in 219 s
+GLITCH c000.mov: 118 of 600 frames broken (s: 0.17, 0.32, 0.33, 0.35, 0.37, 0.43, 0.62, 0.70, 0.72, 0.73, 1.12, 1.30 ...)
+4k: abschnitt 0 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: 91 of 600 frames broken (s: 0.18, 0.30, 0.67, 1.18, 1.20, 1.22, 1.62, 1.75, 1.77, 1.78, 1.80, 1.82 ...)
+4k: abschnitt 1 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: 51 of 600 frames broken (s: 0.17, 0.32, 0.45, 0.75, 0.77, 0.87, 0.93, 1.00, 1.07, 1.67, 1.68, 1.70 ...)
+4k: abschnitt 2 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c002.mov: none of 600 frames broken
+GLITCH c003.mov: 10 of 120 frames broken (s: 0.88, 1.15, 1.17, 1.18, 1.20, 1.22, 1.23, 1.43, 1.52, 1.63)
+4k: abschnitt 3 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c003.mov: none of 120 frames broken
+GLITCH 044-61-stunden-ordnung-4K.mp4: none of 1920 frames broken
+4k: fertig in 2065 s (4 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=32.000000|size=10813333 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=32.000000|size=34558993 
+== 044-61-stunden-ordnung | fertig 2026-12-09T02:29:42Z
