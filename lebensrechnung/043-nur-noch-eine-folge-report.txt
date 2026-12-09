@@ -1,0 +1,33 @@
+== 043-nur-noch-eine-folge | start 2026-12-09T01:11:46Z | Linux x86_64, 4 cpus
+  s10 21.56-23.43  Du musst nichts streichen, nur tauschen.
+  s11 23.56-25.91  Plane diese Woche einen Abend ganz ohne Folge.
+  s12 26.06-27.20  Wer schaut bei dir am meisten?
+  s13 27.31-27.89  Und denk dran:
+ton: fertig in 28 s
+CUTS   13 sentences | loudest sound right outside a cut: -47 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -52 dB
+WORDS  85 of 86 script words heard, each sentence listened to on its own | words the recognition was unsure about: none
+LEVEL  sentences between -16.4 and -12.7 dBFS (middle -15.5)
+FLOW   pauses between sentences 0.11 to 0.33 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s02 after 'Folge.' 0.20 s, s10 after 'streichen,' 0.12 s
+hoerpruefung: bitte anhoeren
+  - s13: script 'Und denk dran:' | heard 'und denkt dran!'
+laenge: 30.0 s (1800 Bilder)
+HOOK-ENDE 2.7 s
+SAFE ZONE  26 stills | all clear
+GLITCH 043-nur-noch-eine-folge-1080p.mp4: none of 1800 frames broken
+full hd: fertig in 218 s
+GLITCH c000.mov: 116 of 600 frames broken (s: 0.30, 0.40, 0.42, 0.43, 0.45, 0.53, 0.87, 0.88, 0.90, 0.92, 1.17, 1.55 ...)
+4k: abschnitt 0 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: 106 of 600 frames broken (s: 0.03, 0.13, 0.15, 0.17, 0.27, 0.82, 0.83, 0.85, 0.87, 0.88, 1.07, 1.08 ...)
+4k: abschnitt 1 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: 63 of 600 frames broken (s: 0.05, 0.47, 0.60, 0.80, 0.90, 0.92, 0.93, 0.95, 0.97, 0.98, 1.00, 3.55 ...)
+4k: abschnitt 2 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c002.mov: none of 600 frames broken
+GLITCH 043-nur-noch-eine-folge-4K.mp4: none of 1800 frames broken
+4k: fertig in 2034 s (3 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=30.016000|size=10207895 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=30.000000|size=33110417 
+== 043-nur-noch-eine-folge | fertig 2026-12-09T01:50:29Z
