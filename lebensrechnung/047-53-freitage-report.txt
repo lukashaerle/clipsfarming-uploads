@@ -1,0 +1,29 @@
+== 047-53-freitage | start 2026-12-09T21:19:59Z | Linux x86_64, 2 cpus
+  s10 30.06-32.17  Ein Extra-Freitag ist ein Extra-Plan.
+  s11 32.31-33.98  Trag dir den Freitag nach Neujahr ein.
+  s12 34.31-35.74  Wie viele Pläne schaffst du im Jahr?
+  s13 36.06-36.69  Und denk dran:
+ton: fertig in 19 s
+CUTS   13 sentences | loudest sound right outside a cut: -37 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -45 dB
+WORDS  skipped, no recognition model here (LocalEntryNotFoundError)
+LEVEL  sentences between -16.8 and -12.6 dBFS (middle -15.2)
+FLOW   pauses between sentences 0.14 to 0.56 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s02 after 'sind.' 0.26 s, s02 after 'Drei,' 0.25 s, s02 after 'zwei,' 0.33 s
+hoerpruefung: bitte anhoeren
+  - s01: the finished track is not silent at its edge (-45 / -77 dB)
+laenge: 38.0 s (2280 Bilder)
+HOOK-ENDE 3.0 s
+SAFE ZONE  26 stills | all clear
+GLITCH 047-53-freitage-1080p.mp4: none of 2280 frames broken
+full hd: fertig in 744 s
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: none of 600 frames broken
+GLITCH c003.mov: none of 480 frames broken
+4K: zusammenfuegen beim ersten Versuch abgebrochen (ffmpeg Speichermangel beim Ton-Mux), von Hand in zwei Schritten neu kodiert (Video, dann Ton)
+GLITCH 047-53-freitage-4K.mp4: none of 2280 frames broken
+4k: fertig (4 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=38.016000|size=12415910 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=38.000000|size=38187263 
+== 047-53-freitage | fertig 2026-12-09T22:38:19Z
