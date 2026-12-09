@@ -78,6 +78,13 @@
    "begruendung": "037 (zahl) liegt nach rund 32 h bei 847 und 038 (szene) bei 748 Aufrufen, beide klar über dem Median von rund 370, aber unter der Treffer-Schwelle von rund 1.110; 039 (219 TikTok, 145 Instagram) und 040 (187 TikTok, 142 Instagram) sind erst wenige Stunden online, YouTube liefert keine Daten – zu wenig Daten für eine Änderung.",
    "status": "beobachten",
    "art": "beobachten"
+  },
+  {
+   "datum": "2026-12-09",
+   "art": "beobachten",
+   "tipp": "Am Aufbau diese Woche nichts ändern: beim nächsten neuen Skript den Alltags-Hook mit konkreter Uhrzeit im ersten Satz beibehalten (wie 041 „Um 18 Uhr stehst du schon am Herd“ und 037 „15:53 Uhr“) und 041 nach 48 h gegen die Treffer-Schwelle bewerten; bei Treffer folgt „Schätz mal“ mit derselben Formel.",
+   "begruendung": "041 liegt nach rund 9 h bei 950 Aufrufen (TikTok 717, Instagram 233), das 2,6-Fache des Medians von rund 370 (Schwelle rund 1.110), 042 nach rund 2 h bei 523; szene führt mit Ø 495 (10 Videos) vor frage 416, mythos 360 und zahl 355; keine Aufbau-Änderung nötig, YouTube liefert weiter keine Daten.",
+   "status": "beobachten"
   }
  ]
 }
