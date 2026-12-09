@@ -1,0 +1,260 @@
+{
+ "id": "051-440-mal-derselbe-weg",
+ "title": "440 Mal derselbe Weg",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 220 Tage im Jahr",
+ "serie": {
+  "name": "Hochgerechnet",
+  "folge": 7
+ },
+ "hooks": [
+  "Du gehst 440-mal im Jahr denselben Weg.",
+  "Rechne mal: Dein Heimweg wiederholt sich 440-mal.",
+  "Jeden Morgen biegst du links ab."
+ ],
+ "bewertung": {
+  "hook": 5,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Du gehst 440-mal im Jahr denselben Weg.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Du gehst",
+     "*440-mal* im Jahr",
+     "denselben Weg."
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   },
+   "key": "440"
+  },
+  {
+   "vo": "Zweimal am Tag: hin und zurück.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 2,
+    "unit": "Wege am Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Mal 220 Tage im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 220,
+    "unit": "Tage",
+    "top": "TAG"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 440 Mal derselbe Weg.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "*440 Mal*",
+     "derselbe Weg."
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "In 10 Jahren sind es 4400 Mal.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 4400,
+    "unit": "Mal in 10 Jahren"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "stamp": "4400 MAL"
+  },
+  {
+   "vo": "Du kennst jede Ecke und jeden Zaun.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "Ecken",
+      "value": "440-mal"
+     },
+     {
+      "label": "Zäune",
+      "value": "440-mal"
+     },
+     {
+      "label": "Laternen",
+      "value": "440-mal",
+      "hi": true
+     }
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Meistens läuft das im Autopiloten.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Meistens läuft",
+     "das im",
+     "*Autopiloten.*"
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Einmal pro Woche ein anderer Weg.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 52,
+    "hi": 1,
+    "cols": 13,
+    "label": "Wochen im Jahr",
+    "hiLabel": "neuer Weg"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 52 neue Wege im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 52,
+    "unit": "neue Wege im Jahr"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "right"
+   },
+   "stamp": "52 NEU"
+  },
+  {
+   "vo": "52 neue Wege gegen 440 gewohnte.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "440",
+     "label": "gewohnt"
+    },
+    "right": {
+     "value": "52",
+     "label": "neu"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Einmal links statt rechts macht den Weg neu.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Einmal links",
+     "statt rechts macht",
+     "den Weg *neu.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Nimm morgen an der Ecke den anderen Weg.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Nimm morgen",
+     "an der Ecke",
+     "den *anderen Weg.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wem schickst du das für den Heimweg?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wem schickst du",
+     "das für den",
+     "*Heimweg?*"
+    ],
+    "chip": "Schick's der Person"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

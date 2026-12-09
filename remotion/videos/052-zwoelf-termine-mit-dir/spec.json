@@ -1,0 +1,223 @@
+{
+ "id": "052-zwoelf-termine-mit-dir",
+ "title": "Zwölf Termine mit dir",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 2 Stunden im Monat",
+ "serie": {
+  "name": "Schätz mal",
+  "folge": 5
+ },
+ "hooks": [
+  "Trag dir 12 Termine für 2027 ein.",
+  "Du schenkst dir nur 12 Termine im Jahr.",
+  "Schon 24 Stunden im Jahr gehören dir."
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Du schenkst dir nur 12 Termine im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Du schenkst dir",
+     "nur *12 Termine*",
+     "im Jahr."
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   },
+   "key": "12"
+  },
+  {
+   "vo": "Schätz mal, wie viele Stunden. Drei, zwei, eins.",
+   "head": "",
+   "graphic": {
+    "kind": "countdown"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Ein Termin pro Monat, nur für dich im Kalender.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 12,
+    "unit": "Termine im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Jeder dauert 2 Stunden, nicht mehr.",
+   "head": "",
+   "graphic": {
+    "kind": "blocks",
+    "n": 2,
+    "hi": 2,
+    "label": ""
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Mal 12 Monate im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 12,
+    "unit": "Monate",
+    "top": "MONAT"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das sind 24 Stunden im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 24,
+    "unit": "Stunden im Jahr"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   },
+   "stamp": "24 STUNDEN"
+  },
+  {
+   "vo": "Das ist ein ganzer Tag.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das ist",
+     "ein *ganzer*",
+     "*Tag.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Nur 0,27 Prozent von 8760 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "ring",
+    "percent": 0.27,
+    "center": "0,27 %"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Ein Tag von 365 gehört nur dir.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 365,
+    "hi": 1,
+    "cols": 15,
+    "label": "Tage 2027",
+    "hiLabel": "dein Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Zuerst kommen die Termine mit dir.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Zuerst kommen",
+     "die Termine",
+     "*mit dir.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Trag heute den Termin für Januar ein.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Trag heute",
+     "den Termin",
+     "für *Januar* ein."
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wie viele Stunden hattest du geschätzt?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wie viele Stunden",
+     "hattest du",
+     "*geschätzt?*"
+    ],
+    "chip": "Schreib deine Zahl"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
