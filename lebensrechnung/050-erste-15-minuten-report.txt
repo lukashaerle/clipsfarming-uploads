@@ -1,0 +1,25 @@
+== 050-erste-15-minuten | start 2026-12-10T00:47:43Z | Linux x86_64, 2 cpus
+  s10 22.56-24.41  In diesen Minuten muss gar nichts.
+  s11 24.56-26.88  Gönn dir heute nach der Tür 15 Minuten Ruhe.
+  s12 27.06-28.53  Wie viele Stunden hattest du geschätzt?
+  s13 28.81-29.42  Und denk dran:
+ton: fertig in 17 s
+CUTS   13 sentences | loudest sound right outside a cut: -43 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -78 dB
+WORDS  skipped, no recognition model here (LocalEntryNotFoundError)
+LEVEL  sentences between -17.0 and -13.1 dBFS (middle -15.3)
+FLOW   pauses between sentences 0.11 to 0.44 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s02 after 'Stunden.' 0.27 s, s02 after 'Drei,' 0.27 s, s02 after 'zwei,' 0.30 s
+hoerpruefung: ok
+laenge: 30.0 s (1800 Bilder)
+HOOK-ENDE 2.3 s
+SAFE ZONE  26 stills | all clear
+GLITCH 050-erste-15-minuten-1080p.mp4: none of 1800 frames broken
+full hd: fertig in 563 s
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: none of 600 frames broken
+GLITCH 050-erste-15-minuten-4K.mp4: none of 1800 frames broken
+4k: fertig in 1751 s (3 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=30.016000|size=10696531 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=30.000000|size=32705739 
+== 050-erste-15-minuten | fertig 2026-12-10T01:27:01Z
