@@ -1,0 +1,37 @@
+== 046-30-stunden-suchen | start 2026-12-10T02:04:19Z | Linux x86_64, 4 cpus
+  s11 23.06-24.97  Jedes Ding braucht einen festen Platz.
+  s12 25.31-26.98  Leg heute Schlüssel und Handy dorthin.
+  s13 27.31-28.55  Wer sucht bei dir am meisten?
+  s14 28.81-29.42  Und denk dran:
+ton: fertig in 29 s
+CUTS   14 sentences | loudest sound right outside a cut: -20 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -75 dB
+WORDS  80 of 84 script words heard, each sentence listened to on its own | words the recognition was unsure about: none
+LEVEL  sentences between -16.9 and -13.7 dBFS (middle -15.3)
+FLOW   pauses between sentences 0.11 to 0.34 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: none
+hoerpruefung: bitte anhoeren
+  - s01: script 'Um 7:55 Uhr fehlt dein Schlüssel schon wieder.' | heard 'Um 7 Uhr 55 fehlt ein Schlüssel schon wieder.'
+  - s05: script 'Das sind 1825 Minuten im Jahr.' | heard 'Das sind 1 .825 Minuten im Jahr.'
+  - s14: script 'Und denk dran:' | heard 'und denkt dran.'
+laenge: 30.0 s (1800 Bilder)
+HOOK-ENDE 2.8 s
+SAFE ZONE  28 stills | all clear
+GLITCH 046-30-stunden-suchen-1080p.mp4: 1 of 1800 frames broken (s: 28.65)
+full hd: kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH 046-30-stunden-suchen-1080p.mp4: none of 1800 frames broken
+full hd: fertig in 560 s
+GLITCH c000.mov: 156 of 600 frames broken (s: 0.58, 0.85, 0.87, 0.88, 0.90, 0.92, 0.93, 1.12, 1.13, 1.15, 1.30, 1.32 ...)
+4k: abschnitt 0 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: 136 of 600 frames broken (s: 0.03, 0.05, 0.07, 0.08, 0.10, 0.23, 0.25, 0.27, 0.33, 0.63, 0.82, 1.12 ...)
+4k: abschnitt 1 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: 133 of 600 frames broken (s: 0.15, 0.22, 0.23, 0.25, 0.27, 0.38, 0.40, 0.42, 0.43, 0.45, 0.47, 0.48 ...)
+4k: abschnitt 2 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c002.mov: none of 600 frames broken
+GLITCH 046-30-stunden-suchen-4K.mp4: none of 1800 frames broken
+4k: fertig in 2295 s (3 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=30.016000|size=10453945 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=30.000000|size=33714918 
+== 046-30-stunden-suchen | fertig 2026-12-10T02:53:01Z
