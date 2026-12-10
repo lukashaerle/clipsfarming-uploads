@@ -1,0 +1,43 @@
+== 045-38-stunden-wochenende | start 2026-12-10T01:12:24Z | Linux x86_64, 4 cpus
+  s10 24.06-25.59  Zu kurz? Von wegen.
+  s11 25.81-28.65  Plane heute einen Block von 4 Stunden, nur für dich.
+  s12 28.81-30.36  Wie viele Stunden planst du für dich?
+  s13 30.56-31.18  Und denk dran:
+ton: fertig in 31 s
+CUTS   13 sentences | loudest sound right outside a cut: -32 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -80 dB
+WORDS  83 of 89 script words heard, each sentence listened to on its own | words the recognition was unsure about: s05 'Dir' (0.27), s11 'Block' (0.46)
+LEVEL  sentences between -16.0 and -14.0 dBFS (middle -15.4)
+FLOW   pauses between sentences 0.12 to 0.36 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s02 after 'Uhr.' 0.26 s, s10 after 'kurz?' 0.20 s, s11 after 'Stunden.' 0.18 s
+hoerpruefung: bitte anhoeren
+  - s02: script 'Bis Montag um 7 Uhr. Schätz mal, wie viele davon du wach bist.' | heard 'Bis Montag um 7 Uhr. Schätzt mal, wie viele davon du wach bist.'
+  - s04: script '62 minus 24 Stunden Schlaf.' | heard '62 -24 Stunden Schlaf.'
+  - s06: script 'Das sind 2280 Minuten.' | heard 'Das sind 2 .280 Minuten.'
+  - s07: script '10 Prozent davon sind 3,8 Stunden.' | heard 'Zehn Prozent davon sind 3 ,8 Stunden.'
+  - s09: script 'Das sind 1,6 Tage am Stück.' | heard 'Das sind 1 ,6 Tage am Stück.'
+  - s13: script 'Und denk dran:' | heard 'und denkt dran.'
+laenge: 32.0 s (1920 Bilder)
+HOOK-ENDE 3.0 s
+SAFE ZONE  26 stills | all clear
+GLITCH 045-38-stunden-wochenende-1080p.mp4: 1 of 1920 frames broken (s: 30.35)
+full hd: kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH 045-38-stunden-wochenende-1080p.mp4: none of 1920 frames broken
+full hd: fertig in 622 s
+GLITCH c000.mov: 110 of 600 frames broken (s: 0.10, 0.17, 0.35, 0.37, 0.48, 0.50, 0.52, 0.53, 0.75, 0.77, 1.30, 1.57 ...)
+4k: abschnitt 0 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: 140 of 600 frames broken (s: 0.17, 0.18, 0.30, 0.32, 0.33, 0.35, 0.37, 0.38, 0.40, 0.42, 0.55, 0.87 ...)
+4k: abschnitt 1 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: 91 of 600 frames broken (s: 0.20, 0.37, 0.38, 0.65, 0.67, 0.68, 0.80, 0.82, 0.83, 0.85, 0.87, 1.10 ...)
+4k: abschnitt 2 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c002.mov: none of 600 frames broken
+GLITCH c003.mov: 11 of 120 frames broken (s: 0.52, 0.77, 0.78, 0.88, 1.08, 1.70, 1.72, 1.73, 1.75, 1.77, 1.88)
+4k: abschnitt 3 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c003.mov: none of 120 frames broken
+GLITCH 045-38-stunden-wochenende-4K.mp4: none of 1920 frames broken
+4k: fertig in 2386 s (4 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=32.000000|size=10968236 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=32.000000|size=35572322 
+== 045-38-stunden-wochenende | fertig 2026-12-10T02:03:52Z
