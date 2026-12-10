@@ -1,0 +1,223 @@
+{
+ "id": "054-520-sonnenuntergaenge",
+ "title": "520 Sonnenuntergänge",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 1 pro Woche",
+ "serie": {
+  "name": "Schätz mal",
+  "folge": 6
+ },
+ "hooks": [
+  "Du siehst 520 Sonnenuntergänge in 10 Jahren.",
+  "Schon 520 Sonnenuntergänge in 10 Jahren.",
+  "Rechne mal: 52 Sonnenuntergänge im Jahr."
+ ],
+ "hookText": [
+  "*520* Sonnen-",
+  "untergänge"
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Du siehst 520 Sonnenuntergänge in 10 Jahren.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 520,
+    "unit": "Sonnenuntergänge"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   },
+   "key": "520"
+  },
+  {
+   "vo": "Wenn du jede Woche einen bewusst anschaust.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 52,
+    "hi": 52,
+    "cols": 13,
+    "label": "Wochen im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Schätz mal, wie viele Stunden. Drei, zwei, eins.",
+   "head": "",
+   "graphic": {
+    "kind": "countdown"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Du nimmst dir 5 Minuten dafür.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 5,
+    "unit": "Minuten"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Mal 52 Wochen im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 52,
+    "unit": "Wochen",
+    "top": "WOCHE"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 260 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 260,
+    "unit": "Minuten im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Also nur 4 Stunden 20 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Also nur",
+     "*4 Stunden*",
+     "*20 Minuten.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "An 14 Prozent aller Abende im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "ring",
+    "percent": 14,
+    "center": "14 %"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "In 10 Jahren sind es 520 Sonnenuntergänge.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "from": 52,
+    "to": 520,
+    "unit": "in 10 Jahren"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   },
+   "stamp": "520"
+  },
+  {
+   "vo": "Im Winter geht die Sonne früh unter.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Im Winter geht",
+     "die Sonne",
+     "*früh* unter."
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Schau heute hin: 5 Minuten reichen.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Schau heute hin:",
+     "*5 Minuten*",
+     "reichen."
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wie viele Stunden hattest du geschätzt?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wie viele",
+     "Stunden hattest",
+     "du *geschätzt?*"
+    ],
+    "chip": "Schreib deine Zahl"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und merk dir:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *merk dir:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "id": "053-vier-tage-abwasch",
+ "title": "Vier Tage Abwasch",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 15 Min. am Tag",
+ "serie": {
+  "name": "Hochgerechnet",
+  "folge": 8
+ },
+ "hooks": [
+  "Rechne mal: Spülen kostet dich fast 4 Tage.",
+  "Um 20:15 Uhr stehst du am Spülbecken.",
+  "Fast 4 Tage im Jahr stehst du am Spülbecken."
+ ],
+ "hookText": [
+  "Spülen kostet",
+  "fast *4 Tage*"
+ ],
+ "bewertung": {
+  "hook": 5,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Rechne mal: Spülen kostet dich fast 4 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 0,
+    "to": 4,
+    "unit": "Tage im Jahr",
+    "top": "SPÜLEN"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   },
+   "key": "4"
+  },
+  {
+   "vo": "Teller, Gläser, Töpfe, Besteck, jeden Tag.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Teller, Gläser,",
+     "*Töpfe, Besteck,*",
+     "jeden Tag."
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wenn du dafür 15 Minuten am Tag brauchst.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 15,
+    "unit": "Minuten am Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Mal 365 Tage im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 365,
+    "unit": "Tage",
+    "top": "TAG"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 5475 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 5475,
+    "unit": "Minuten im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Also gut 91 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "5475",
+     "label": "Minuten"
+    },
+    "right": {
+     "value": "91",
+     "label": "Stunden"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   },
+   "stamp": "WEG"
+  },
+  {
+   "vo": "Das sind fast 4 Tage am Stück.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "fast *4 Tage*",
+     "am Stück."
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "In 10 Jahren sind es schon 38 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 38,
+    "unit": "Tage in 10 Jahren"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "stamp": "38 TAGE"
+  },
+  {
+   "vo": "Mehr als ein ganzer Monat am Spülbecken.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 38,
+    "hi": 30,
+    "cols": 10,
+    "label": "Tage",
+    "hiLabel": "Monat"
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Klar: Die 15 Minuten sind nur eine Annahme.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "15 Min.",
+     "label": "Annahme am Tag"
+    },
+    "right": {
+     "value": "38 Tage",
+     "label": "in 10 Jahren"
+    },
+    "hi": "left"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Der Trick: Dreh beim Spülen die Musik auf.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Der Trick:",
+     "Dreh beim Spülen",
+     "die *Musik* auf."
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Schick das der Person, die heute spült.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Schick das der",
+     "Person, die",
+     "heute *spült.*"
+    ],
+    "chip": "Schick's weiter"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und merk dir:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *merk dir:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
