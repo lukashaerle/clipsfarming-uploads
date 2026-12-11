@@ -1,0 +1,265 @@
+{
+ "id": "055-sechs-tage-fruehstueck",
+ "title": "Sechs Tage Frühstück",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 25 Minuten",
+ "serie": {
+  "name": "Hochgerechnet",
+  "folge": 9
+ },
+ "hooks": [
+  "Rechne mal: Frühstück kostet dich 6 Tage.",
+  "Um 7:10 Uhr kostet Kaffee dich 6 Tage.",
+  "Du sitzt jedes Jahr 6 Tage beim Frühstück."
+ ],
+ "hookText": [
+  "Frühstück kostet",
+  "dich *6 Tage*"
+ ],
+ "bewertung": {
+  "hook": 5,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Rechne mal: Frühstück kostet dich 6 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 0,
+    "to": 6,
+    "unit": "Tage im Jahr",
+    "top": "FRÜHSTÜCK"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   },
+   "key": "6"
+  },
+  {
+   "vo": "Kaffee, Brot, Müsli, jeden Morgen.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "*Kaffee, Brot,*",
+     "Müsli, jeden",
+     "*Morgen.*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wenn dein Frühstück 25 Minuten dauert.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 25,
+    "unit": "Minuten am Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Mal 365 Tage im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 365,
+    "unit": "Tage",
+    "top": "TAG"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 9125 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 9125,
+    "unit": "Minuten im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Also gut 152 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "9125",
+     "label": "Minuten"
+    },
+    "right": {
+     "value": "152",
+     "label": "Stunden"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   },
+   "stamp": "152 STUNDEN"
+  },
+  {
+   "vo": "Das sind über 6 Tage am Stück.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "über *6 Tage*",
+     "am Stück."
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Mit 10 Minuten mehr sind es 61 Stunden mehr.",
+   "head": "",
+   "graphic": {
+    "kind": "bars",
+    "bars": [
+     {
+      "label": "25 Min.",
+      "value": 152
+     },
+     {
+      "label": "35 Min.",
+      "value": 213,
+      "hi": true
+     }
+    ],
+    "unit": "h"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "In 10 Jahren sind es 63 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 63,
+    "unit": "Tage in 10 Jahren"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   },
+   "stamp": "63 TAGE"
+  },
+  {
+   "vo": "Das sind 9 Wochen mit der Tasse in der Hand.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 63,
+    "hi": 63,
+    "cols": 9,
+    "label": "Tage"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Klar: Die 25 Minuten sind nur eine Annahme.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "Annahme",
+      "value": "25 Min. am Tag",
+      "hi": true
+     },
+     {
+      "label": "in 10 Jahren",
+      "value": "63 Tage"
+     }
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Setz dich morgen 5 Minuten länger hin.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Setz dich morgen",
+     "*5 Minuten*",
+     "länger hin."
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wer frühstückt bei dir am längsten?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wer frühstückt",
+     "bei dir am",
+     "*längsten?*"
+    ],
+    "chip": "Schick's der Person"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und merk dir:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *merk dir:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

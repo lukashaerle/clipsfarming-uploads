@@ -1,0 +1,236 @@
+{
+ "id": "056-16000-woerter",
+ "title": "16.000 Wörter am Tag",
+ "style": "punch",
+ "regeln": 2,
+ "note": "Durchschnitt, Studie 2007",
+ "serie": {
+  "name": "Schätz mal",
+  "folge": 7
+ },
+ "hooks": [
+  "Du sprichst sechzehntausend Wörter am Tag.",
+  "Schon sechzehntausend Wörter sprichst du.",
+  "Sechzehntausend Wörter, schon heute."
+ ],
+ "hookText": [
+  "*16.000* Wörter",
+  "am Tag"
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 5,
+  "klar": 4,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Du sprichst sechzehntausend Wörter am Tag.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 16000,
+    "unit": "Wörter am Tag"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   },
+   "key": "sechzehn",
+   "cap": "Du sprichst 16.000 Wörter am Tag."
+  },
+  {
+   "vo": "Mal 365 Tage im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 365,
+    "unit": "Tage",
+    "top": "TAG"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Schätz mal, wie viele Bücher. Drei, zwei, eins.",
+   "head": "",
+   "graphic": {
+    "kind": "countdown"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Das sind 5,8 Millionen Wörter im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 5.8,
+    "decimals": 1,
+    "unit": "Millionen Wörter"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Wenn ein Buch achtzigtausend Wörter hat.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "ein Buch",
+      "value": "80.000 Wörter",
+      "hi": true
+     },
+     {
+      "label": "im Jahr",
+      "value": "5,8 Mio. Wörter"
+     }
+    ]
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   },
+   "key": "achtzig",
+   "cap": "Wenn ein Buch 80.000 Wörter hat."
+  },
+  {
+   "vo": "Das sind 73 Bücher im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "*73 Bücher*",
+     "im Jahr."
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "In 10 Jahren sind es 730 Bücher.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "from": 73,
+    "to": 730,
+    "unit": "Bücher in 10 Jahren"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "stamp": "730 BÜCHER"
+  },
+  {
+   "vo": "Die Spanne: fünfhundert bis siebenundvierzigtausend.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "500",
+     "label": "ruhigste Person"
+    },
+    "right": {
+     "value": "47.000",
+     "label": "redseligste Person"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "left"
+   },
+   "key": "siebenund",
+   "cap": "Die Spanne: 500 bis 47.000."
+  },
+  {
+   "vo": "Im Schnitt, gemessen bei 396 Studierenden.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "gemessen bei",
+      "value": "396 Studierenden",
+      "hi": true
+     },
+     {
+      "label": "in den USA",
+      "value": "und Mexiko"
+     }
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Sag heute einem Menschen etwas Nettes.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Sag heute einem",
+     "Menschen etwas",
+     "*Nettes.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wie viele Bücher hattest du geschätzt?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wie viele Bücher",
+     "hattest du",
+     "*geschätzt?*"
+    ],
+    "chip": "Schreib deine Zahl"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und merk dir:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *merk dir:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
