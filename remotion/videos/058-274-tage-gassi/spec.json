@@ -1,0 +1,218 @@
+{
+ "id": "058-274-tage-gassi",
+ "title": "274 Tage Gassi",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 12 Jahre Hund",
+ "serie": {
+  "name": "Schätz mal",
+  "folge": 8
+ },
+ "hooks": [
+  "Dreimal am Tag Gassi kostet dich Monate.",
+  "Um 6:30 Uhr steht dein Hund an der Tür.",
+  "Du gehst dreimal am Tag mit deinem Hund."
+ ],
+ "hookText": [
+  "Dreimal Gassi",
+  "kostet *Monate*"
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 4,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Dreimal am Tag Gassi kostet dich Monate.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 3,
+    "unit": "Runden am Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Schätz mal, wie viele Tage. Drei, zwei, eins.",
+   "head": "",
+   "graphic": {
+    "kind": "countdown"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Wenn du dreimal 30 Minuten gehst, sind das 90 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 90,
+    "unit": "Minuten am Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Mal 365 Tage im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 365,
+    "unit": "Tage",
+    "top": "TAG"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 548 Stunden im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 548,
+    "unit": "Stunden im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das sind fast 23 Tage im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "ring",
+    "percent": 6,
+    "center": "23 Tage"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Wenn dein Hund 12 Jahre alt wird.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 12,
+    "hi": 12,
+    "cols": 6,
+    "label": "Jahre"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Dann sind es 6570 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "from": 548,
+    "to": 6570,
+    "unit": "Stunden in 12 Jahren"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 274 Tage am Stück.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "*274 Tage*",
+     "am Stück."
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Rund neun Monate draußen, nur mit ihm unterwegs.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 9,
+    "unit": "Monate draußen"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Lass heute auf der Runde das Handy in der Tasche.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Lass heute auf der",
+     "Runde das Handy",
+     "in der *Tasche.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wie viele Tage hattest du geschätzt?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wie viele Tage",
+     "hattest du",
+     "*geschätzt?*"
+    ],
+    "chip": "Schreib deine Zahl"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und merk dir:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *merk dir:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

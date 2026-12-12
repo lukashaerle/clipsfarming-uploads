@@ -1,0 +1,240 @@
+{
+ "id": "057-sieben-wochen-meetings",
+ "title": "Sieben Wochen Meetings",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 6 Std. pro Woche",
+ "serie": {
+  "name": "Hochgerechnet",
+  "folge": 10
+ },
+ "hooks": [
+  "Meetings kosten dich 7 Arbeitswochen.",
+  "Rechne mal: Meetings kosten dich 7 Wochen.",
+  "Du verlierst 7 Arbeitswochen an Meetings."
+ ],
+ "hookText": [
+  "*7 Arbeitswochen*",
+  "im Jahr"
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Meetings kosten dich 7 Arbeitswochen.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 0,
+    "to": 7,
+    "unit": "Arbeitswochen",
+    "top": "MEETINGS"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   },
+   "key": "7"
+  },
+  {
+   "vo": "Nimm 6 Stunden Meetings pro Woche.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 6,
+    "unit": "Stunden pro Woche"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Mal 46 Arbeitswochen im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 46,
+    "unit": "Wochen",
+    "top": "WOCHE"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 276 Stunden im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 46,
+    "hi": 46,
+    "cols": 10,
+    "label": "Wochen mit je 6 Stunden"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das sind 11,5 Tage rund um die Uhr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 11.5,
+    "decimals": 1,
+    "unit": "Tage rund um die Uhr"
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "left"
+   },
+   "stamp": "11,5 TAGE"
+  },
+  {
+   "vo": "Eine Arbeitswoche hat 40 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "40 h",
+     "label": "eine Arbeitswoche"
+    },
+    "right": {
+     "value": "276 h",
+     "label": "deine Meetings"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind fast 7 Arbeitswochen im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind fast",
+     "*7 Arbeitswochen*",
+     "im Jahr."
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Eine Stunde weniger pro Woche spart 46 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 46,
+    "unit": "Stunden gespart"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das ist mehr als eine ganze Arbeitswoche.",
+   "head": "",
+   "graphic": {
+    "kind": "bars",
+    "bars": [
+     {
+      "label": "Arbeitswoche",
+      "value": 40
+     },
+     {
+      "label": "gespart",
+      "value": 46,
+      "hi": true
+     }
+    ],
+    "unit": "h"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Klar, das ist eine Annahme: 6 Stunden pro Woche.",
+   "head": "",
+   "graphic": {
+    "kind": "ring",
+    "percent": 15,
+    "center": "6 von 40 h"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Streich heute ein Meeting oder kürze eins.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Streich heute",
+     "ein *Meeting*",
+     "oder kürze eins."
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wer sitzt bei dir in den meisten Meetings?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wer sitzt bei dir",
+     "in den meisten",
+     "*Meetings?*"
+    ],
+    "chip": "Schick's der Person"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und merk dir:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *merk dir:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
