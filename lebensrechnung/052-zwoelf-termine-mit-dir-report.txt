@@ -1,0 +1,37 @@
+== 052-zwoelf-termine-mit-dir | start 2026-12-13T02:45:55Z | Linux x86_64, 4 cpus
+  s10 23.31-24.84  Zuerst kommen die Termine mit dir.
+  s11 25.06-26.76  Trag heute den Termin für Januar ein.
+  s12 27.06-28.53  Wie viele Stunden hattest du geschätzt?
+  s13 28.81-29.41  Und denk dran:
+ton: fertig in 25 s
+CUTS   13 sentences | loudest sound right outside a cut: -72 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -77 dB
+WORDS  76 of 82 script words heard, each sentence listened to on its own | words the recognition was unsure about: s13 'Und' (0.46), s08 '%' (0.48)
+LEVEL  sentences between -16.3 and -13.9 dBFS (middle -15.1)
+FLOW   pauses between sentences 0.10 to 0.46 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s02 after 'Stunden.' 0.30 s, s02 after 'Drei,' 0.26 s, s02 after 'zwei,' 0.34 s
+hoerpruefung: bitte anhoeren
+  - s08: script 'Nur 0,27 Prozent von 8760 Stunden.' | heard 'Nur 0 ,27 % von 8 .760 Stunden.'
+  - s09: script 'Ein Tag von 365 gehört nur dir.' | heard 'Eintag von 365 gehört nur dir.'
+  - s13: script 'Und denk dran:' | heard 'Und denkt dran!'
+laenge: 30.0 s (1800 Bilder)
+HOOK-ENDE 2.1 s
+SAFE ZONE  26 stills | all clear
+GLITCH 052-zwoelf-termine-mit-dir-1080p.mp4: 14 of 1800 frames broken (s: 12.95, 18.23, 27.47, 27.97, 28.12, 28.13, 28.22, 28.37, 28.38, 28.40, 28.50, 28.60 ...)
+full hd: kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH 052-zwoelf-termine-mit-dir-1080p.mp4: none of 1800 frames broken
+full hd: fertig in 739 s
+GLITCH c000.mov: 210 of 600 frames broken (s: 0.07, 0.22, 0.30, 0.32, 0.33, 0.35, 0.37, 0.38, 0.40, 0.47, 0.48, 0.50 ...)
+4k: abschnitt 0 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: 292 of 600 frames broken (s: 0.15, 0.17, 0.18, 0.20, 0.22, 0.40, 0.42, 0.43, 0.45, 0.47, 0.48, 0.50 ...)
+4k: abschnitt 1 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: 161 of 600 frames broken (s: 0.03, 0.05, 0.07, 0.13, 0.15, 0.17, 0.25, 0.55, 0.57, 0.58, 0.60, 0.67 ...)
+4k: abschnitt 2 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c002.mov: none of 600 frames broken
+GLITCH 052-zwoelf-termine-mit-dir-4K.mp4: none of 1800 frames broken
+4k: fertig in 2799 s (3 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=30.016000|size=9864081 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=30.000000|size=31838804 
+== 052-zwoelf-termine-mit-dir | fertig 2026-12-13T03:46:03Z
