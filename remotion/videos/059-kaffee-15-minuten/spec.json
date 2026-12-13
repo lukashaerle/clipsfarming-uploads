@@ -1,0 +1,241 @@
+{
+ "id": "059-kaffee-15-minuten",
+ "title": "Ein Kaffee, 15 Minuten",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 16 € netto/Stunde",
+ "serie": {
+  "name": "Preis in Stunden",
+  "folge": 1
+ },
+ "hooks": [
+  "Dein Kaffee kostet dich 15 Minuten Arbeit.",
+  "Rechne mal: 4 Euro Kaffee sind 15 Minuten.",
+  "Du zahlst 4 Euro und arbeitest 15 Minuten."
+ ],
+ "hookText": [
+  "1 Kaffee kostet",
+  "*15 Minuten*"
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 3,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Dein Kaffee kostet dich 15 Minuten Arbeit.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 15,
+    "unit": "Minuten Arbeit"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "center"
+   },
+   "key": "15"
+  },
+  {
+   "vo": "Wenn du netto 16 Euro pro Stunde bekommst.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wenn du netto",
+     "*16 Euro* pro",
+     "Stunde bekommst."
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Der Kaffee kostet 4 Euro.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 4,
+    "unit": "Euro"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das ist ein Viertel deiner Stunde.",
+   "head": "",
+   "graphic": {
+    "kind": "ring",
+    "percent": 25,
+    "center": "15 Min"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Dreimal pro Woche, 52 Wochen im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 52,
+    "unit": "Wochen",
+    "top": "WOCHE"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das sind 156 Kaffee.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 156,
+    "hi": 156,
+    "cols": 13,
+    "label": "Kaffee"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Mal 4 Euro sind 624 Euro.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 624,
+    "unit": "Euro im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Geteilt durch 16 Euro sind das 39 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 39,
+    "unit": "Stunden"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "left"
+   },
+   "stamp": "39 STUNDEN"
+  },
+  {
+   "vo": "Das sind rund 5 Arbeitstage.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind rund",
+     "*5 Arbeitstage.*"
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Beim Mindestlohn 2027 sind es brutto 16 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 16,
+    "unit": "Minuten brutto"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Ob er das wert ist, entscheidest du.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "4 €",
+     "label": "Kaffee"
+    },
+    "right": {
+     "value": "15 Min",
+     "label": "Arbeit"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Rechne heute bei einer Ausgabe die Minuten nach.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Rechne heute bei",
+     "einer Ausgabe die",
+     "*Minuten nach.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wär's dir das wert?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wär's dir",
+     "das *wert?*"
+    ],
+    "chip": "Ja oder Nein?"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

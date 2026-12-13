@@ -1,0 +1,229 @@
+{
+ "id": "060-fuenf-minuten-zuhoeren",
+ "title": "Fünf Minuten Zuhören",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 5 Minuten pro Tag",
+ "serie": {
+  "name": "Schätz mal",
+  "folge": 9
+ },
+ "hooks": [
+  "Du schenkst jeden Tag 5 Minuten zum Zuhören.",
+  "Rechne mal: 5 Minuten Zuhören am Tag.",
+  "Schätz mal: 5 Minuten Zuhören am Tag."
+ ],
+ "hookText": [
+  "5 Minuten",
+  "nur *zuhören*"
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Du schenkst jeden Tag 5 Minuten zum Zuhören.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 5,
+    "unit": "Minuten am Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "center"
+   },
+   "key": "5"
+  },
+  {
+   "vo": "Schätz mal, wie viele Stunden im Jahr. Drei, zwei, eins.",
+   "head": "",
+   "graphic": {
+    "kind": "countdown"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Handy weg, nichts nebenbei, nur zuhören.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Handy weg,",
+     "nichts nebenbei,",
+     "nur *zuhören.*"
+    ]
+   },
+   "figure": {
+    "pose": "phone",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Das sind 35 Minuten pro Woche.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 35,
+    "unit": "Minuten pro Woche"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Mal 365 Tage im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 365,
+    "unit": "Tage",
+    "top": "TAG"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 1825 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "5 Min",
+     "label": "pro Tag"
+    },
+    "right": {
+     "value": "1.825 Min",
+     "label": "pro Jahr"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Also gut 30 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 30,
+    "unit": "Stunden"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "left"
+   },
+   "stamp": "GESCHENKT"
+  },
+  {
+   "vo": "Das sind 30 Stunden für einen Menschen.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "*30 Stunden* für",
+     "einen Menschen."
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "In 10 Jahren sind es schon 304 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "from": 30,
+    "to": 304,
+    "unit": "Stunden in 10 Jahren"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Fast 13 Tage am Stück, in denen du nur zuhörst.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 13,
+    "hi": 13,
+    "cols": 7,
+    "label": "Tage"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Hör heute 5 Minuten zu, ohne Handy.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Hör heute 5 Minuten",
+     "zu, ohne *Handy.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wie viele Stunden hattest du geschätzt?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wie viele Stunden",
+     "hattest du",
+     "*geschätzt?*"
+    ],
+    "chip": "Schreib deine Zahl"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und merk dir:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *merk dir:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
