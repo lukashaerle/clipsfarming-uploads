@@ -106,6 +106,13 @@
    "tipp": "Am Aufbau diese Woche nichts ändern: beim nächsten neuen Skript den Hook mit Uhrzeit im ersten Satz beibehalten (wie 041 „Um 18 Uhr stehst du schon am Herd“ und 046 „Um 7:55 Uhr fehlt dein Schlüssel schon wieder“) und 047 und 048 erst nach 48 h (ab 14.12.) bewerten.",
    "begruendung": "Drei der vier Uhrzeit-Hooks liegen deutlich über dem Median von 390 (041: 1.002, 037: 849, 046: 750; 040 mit „6:40 Uhr“ nur 410), keiner erreicht die Treffer-Schwelle von rund 1.170; 047 (315) und 048 (272) sind erst 1–9 h online, YouTube liefert weiter keine Daten, daher nur beobachten.",
    "status": "beobachten"
+  },
+  {
+   "datum": "2026-12-13",
+   "art": "beobachten",
+   "tipp": "Am Aufbau diese Woche nichts ändern: beim nächsten neuen Skript den Hook mit Uhrzeit oder Rhythmus im ersten Satz beibehalten (wie 041 „Um 18 Uhr stehst du schon am Herd“ und 046 „Um 7:55 Uhr fehlt dein Schlüssel schon wieder“) und 050 erst nach 48 h (ab 15.12., 19:00) bewerten.",
+   "begruendung": "047 (317) und 048 (399) liegen nach 48 h beim Median von rund 390 und damit weit unter der Treffer-Schwelle von rund 1.170, während 041 (1.002) und 046 (752) mit Uhrzeit-Hook darüber lagen; 050 ist erst 2 h online (414), 045 und 049 sind verpasst, YouTube liefert weiter keine Daten – zu wenig Daten für eine Änderung.",
+   "status": "beobachten"
   }
  ]
 }
