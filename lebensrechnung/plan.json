@@ -1,122 +1,126 @@
 {
- "_info": "Sendeplan Lebensrechnung (Zeiten Europe/Berlin). Die Nacht-Routine produziert fuer das heutige Datum jedes Video, dessen Spec unter remotion/videos/<id>/spec.json liegt und das unter lebensrechnung/ noch fehlt. Gepostet wird erst nach Freigabe in der App.",
- "2026-11-19": {
-  "12:30": "002-schlummertaste"
- },
- "2026-11-20": {
-  "12:30": "003-eltern"
- },
- "2026-11-21": {
-  "12:30": "004-ein-prozent",
-  "19:00": "005-47-sekunden"
- },
- "2026-11-22": {
-  "12:30": "006-mit-19",
-  "19:00": "007-aufschieben",
-  "21:00": "016-39-tage"
- },
- "2026-11-23": {
-  "12:30": "008-17-stunden-wach",
-  "19:00": "009-freundschaft"
- },
- "2026-11-24": {
-  "12:30": "010-bewegung",
-  "19:00": "011-66-tage"
- },
- "2026-11-25": {
-  "12:30": "012-720-buecher",
-  "19:00": "013-zeit-schlaegt-betrag"
- },
- "2026-11-26": {
-  "12:30": "014-handy-griffe",
-  "19:00": "015-20-minuten"
- },
- "2026-11-27": {
-  "12:30": "017-preis-in-stunden",
-  "19:00": "018-dein-tag-in-zahlen"
- },
- "2026-11-28": {
-  "12:30": "019-laenger-als-gedacht",
-  "19:00": "020-vorsaetze"
- },
- "2026-11-29": {
-  "12:30": "021-mit-25",
-  "19:00": "022-abfragen"
- },
- "2026-11-30": {
-  "12:30": "023-24-tuerchen",
-  "19:00": "024-100000-schlaege"
- },
- "2026-12-01": {
-  "12:30": "025-licht-arbeit",
-  "19:00": "026-dankesbrief"
- },
- "2026-12-02": {
-  "12:30": "027-arbeitsweg",
-  "19:00": "028-730-stunden-vorlesen"
- },
- "2026-12-03": {
-  "12:30": "029-eine-stunde",
-  "19:00": "030-7000-schritte"
- },
- "2026-12-04": {
-  "12:30": "031-zweieinhalb-tage-warten",
-  "19:00": "032-81-tage-zaehneputzen"
- },
- "2026-12-05": {
-  "12:30": "033-zeit-statt-zeug",
-  "19:00": "034-brueckentage-2027"
- },
- "2026-12-06": {
-  "12:30": "035-ein-satz-am-tag",
-  "19:00": "036-23-leute-ein-geburtstag"
- },
- "2026-12-07": {
-  "12:30": "037-ab-dem-21-heller",
-  "19:00": "038-zehn-jahre-drei-wochen"
- },
- "2026-12-08": {
-  "12:30": "039-eine-million-sekunden",
-  "19:00": "040-zwei-tage-unter-der-dusche"
- },
- "2026-12-09": {
-  "12:30": "041-15-tage-am-herd",
-  "19:00": "042-52-premieren"
- },
- "2026-12-10": {
-  "12:30": "043-nur-noch-eine-folge",
-  "19:00": "044-61-stunden-ordnung"
- },
- "2026-12-11": {
-  "12:30": "045-38-stunden-wochenende",
-  "19:00": "046-30-stunden-suchen"
- },
- "2026-12-12": {
-  "12:30": "047-53-freitage",
-  "19:00": "048-10000-stunden"
- },
- "2026-12-13": {
-  "12:30": "049-drei-stunden-pro-woche",
-  "19:00": "050-erste-15-minuten"
- },
- "2026-12-14": {
-  "12:30": "051-440-mal-derselbe-weg",
-  "19:00": "052-zwoelf-termine-mit-dir"
- },
- "2026-12-15": {
-  "12:30": "053-vier-tage-abwasch",
-  "19:00": "054-520-sonnenuntergaenge"
- },
- "2026-12-16": {
-  "12:30": "055-sechs-tage-fruehstueck",
-  "19:00": "056-16000-woerter"
- },
- "2026-12-17": {
-  "12:30": "057-sieben-wochen-meetings",
-  "19:00": "058-274-tage-gassi"
- },
- "2026-12-18": {
-  "12:30": "059-kaffee-15-minuten",
-  "19:00": "060-fuenf-minuten-zuhoeren"
- }
+  "_info": "Sendeplan Lebensrechnung (Zeiten Europe/Berlin). Die Nacht-Routine produziert fuer das heutige Datum jedes Video, dessen Spec unter remotion/videos/<id>/spec.json liegt und das unter lebensrechnung/ noch fehlt. Gepostet wird erst nach Freigabe in der App.",
+  "2026-11-19": {
+    "12:30": "002-schlummertaste"
+  },
+  "2026-11-20": {
+    "12:30": "003-eltern"
+  },
+  "2026-11-21": {
+    "12:30": "004-ein-prozent",
+    "19:00": "005-47-sekunden"
+  },
+  "2026-11-22": {
+    "12:30": "006-mit-19",
+    "19:00": "007-aufschieben",
+    "21:00": "016-39-tage"
+  },
+  "2026-11-23": {
+    "12:30": "008-17-stunden-wach",
+    "19:00": "009-freundschaft"
+  },
+  "2026-11-24": {
+    "12:30": "010-bewegung",
+    "19:00": "011-66-tage"
+  },
+  "2026-11-25": {
+    "12:30": "012-720-buecher",
+    "19:00": "013-zeit-schlaegt-betrag"
+  },
+  "2026-11-26": {
+    "12:30": "014-handy-griffe",
+    "19:00": "015-20-minuten"
+  },
+  "2026-11-27": {
+    "12:30": "017-preis-in-stunden",
+    "19:00": "018-dein-tag-in-zahlen"
+  },
+  "2026-11-28": {
+    "12:30": "019-laenger-als-gedacht",
+    "19:00": "020-vorsaetze"
+  },
+  "2026-11-29": {
+    "12:30": "021-mit-25",
+    "19:00": "022-abfragen"
+  },
+  "2026-11-30": {
+    "12:30": "023-24-tuerchen",
+    "19:00": "024-100000-schlaege"
+  },
+  "2026-12-01": {
+    "12:30": "025-licht-arbeit",
+    "19:00": "026-dankesbrief"
+  },
+  "2026-12-02": {
+    "12:30": "027-arbeitsweg",
+    "19:00": "028-730-stunden-vorlesen"
+  },
+  "2026-12-03": {
+    "12:30": "029-eine-stunde",
+    "19:00": "030-7000-schritte"
+  },
+  "2026-12-04": {
+    "12:30": "031-zweieinhalb-tage-warten",
+    "19:00": "032-81-tage-zaehneputzen"
+  },
+  "2026-12-05": {
+    "12:30": "033-zeit-statt-zeug",
+    "19:00": "034-brueckentage-2027"
+  },
+  "2026-12-06": {
+    "12:30": "035-ein-satz-am-tag",
+    "19:00": "036-23-leute-ein-geburtstag"
+  },
+  "2026-12-07": {
+    "12:30": "037-ab-dem-21-heller",
+    "19:00": "038-zehn-jahre-drei-wochen"
+  },
+  "2026-12-08": {
+    "12:30": "039-eine-million-sekunden",
+    "19:00": "040-zwei-tage-unter-der-dusche"
+  },
+  "2026-12-09": {
+    "12:30": "041-15-tage-am-herd",
+    "19:00": "042-52-premieren"
+  },
+  "2026-12-10": {
+    "12:30": "043-nur-noch-eine-folge",
+    "19:00": "044-61-stunden-ordnung"
+  },
+  "2026-12-11": {
+    "12:30": "045-38-stunden-wochenende",
+    "19:00": "046-30-stunden-suchen"
+  },
+  "2026-12-12": {
+    "12:30": "047-53-freitage",
+    "19:00": "048-10000-stunden"
+  },
+  "2026-12-13": {
+    "12:30": "049-drei-stunden-pro-woche",
+    "19:00": "050-erste-15-minuten"
+  },
+  "2026-12-14": {
+    "12:30": "045-38-stunden-wochenende",
+    "19:00": "049-drei-stunden-pro-woche"
+  },
+  "2026-12-15": {
+    "12:30": "053-vier-tage-abwasch",
+    "19:00": "054-520-sonnenuntergaenge"
+  },
+  "2026-12-16": {
+    "12:30": "055-sechs-tage-fruehstueck",
+    "19:00": "056-16000-woerter"
+  },
+  "2026-12-17": {
+    "12:30": "057-sieben-wochen-meetings",
+    "19:00": "058-274-tage-gassi"
+  },
+  "2026-12-18": {
+    "12:30": "059-kaffee-15-minuten",
+    "19:00": "060-fuenf-minuten-zuhoeren"
+  },
+  "2026-12-19": {
+    "12:30": "051-440-mal-derselbe-weg",
+    "19:00": "052-zwoelf-termine-mit-dir"
+  }
 }
