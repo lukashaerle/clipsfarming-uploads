@@ -1,0 +1,35 @@
+== 053-vier-tage-abwasch | start 2026-12-14T01:11:30Z | Linux x86_64, 4 cpus
+  s10 22.06-24.52  Klar: Die 15 Minuten sind nur eine Annahme.
+  s11 24.81-27.09  Der Trick: Dreh beim Spülen die Musik auf.
+  s12 27.31-29.04  Schick das der Person, die heute spült.
+  s13 29.31-29.93  Und merk dir:
+ton: fertig in 19 s
+CUTS   13 sentences | loudest sound right outside a cut: -71 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -82 dB
+WORDS  skipped, no recognition model here (LocalEntryNotFoundError)
+LEVEL  sentences between -16.2 and -14.2 dBFS (middle -15.2)
+FLOW   pauses between sentences 0.10 to 0.32 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s10 after 'Klar:' 0.21 s, s11 after 'Trick:' 0.33 s
+hoerpruefung: ok
+laenge: 32.0 s (1920 Bilder)
+HOOK-ENDE 2.9 s
+SAFE ZONE  26 stills | all clear
+GLITCH 053-vier-tage-abwasch-1080p.mp4: none of 1920 frames broken
+full hd: fertig in 240 s
+GLITCH c000.mov: 128 of 600 frames broken (s: 0.03, 0.70, 0.72, 0.73, 0.75, 0.82, 0.83, 1.30, 1.32, 1.33, 1.35, 1.37 ...)
+4k: abschnitt 0 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: 138 of 600 frames broken (s: 0.15, 0.23, 0.30, 0.32, 0.33, 0.35, 0.47, 0.48, 0.50, 0.52, 0.73, 0.75 ...)
+4k: abschnitt 1 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: 133 of 600 frames broken (s: 0.15, 0.17, 0.18, 0.20, 0.22, 0.23, 0.30, 0.42, 0.43, 0.52, 0.75, 0.77 ...)
+4k: abschnitt 2 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c002.mov: none of 600 frames broken
+GLITCH c003.mov: 18 of 120 frames broken (s: 0.02, 0.35, 0.80, 0.97, 0.98, 1.00, 1.02, 1.10, 1.12, 1.13, 1.15, 1.17 ...)
+4k: abschnitt 3 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c003.mov: none of 120 frames broken
+GLITCH 053-vier-tage-abwasch-4K.mp4: none of 1920 frames broken
+4k: fertig in 2246 s (4 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=32.000000|size=10746670 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=32.000000|size=34512887 
+== 053-vier-tage-abwasch | fertig 2026-12-14T01:53:38Z
