@@ -1,0 +1,239 @@
+{
+ "id": "062-130-stunden-am-tisch",
+ "title": "130 Stunden am Tisch",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 30 Minuten",
+ "serie": {
+  "name": "Schätz mal",
+  "folge": 10
+ },
+ "hooks": [
+  "Du sitzt 5 Abende pro Woche am Tisch.",
+  "Um 19 Uhr sitzt du 130 Stunden am Tisch.",
+  "Um 19 Uhr sitzt du schon am Tisch."
+ ],
+ "hookText": [
+  "Um *19 Uhr*",
+  "am Tisch"
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Um 19 Uhr sitzt du schon am Tisch.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 7,
+    "hi": 5,
+    "cols": 7,
+    "label": "Tage einer Woche",
+    "hiLabel": "Abende am Tisch"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "center"
+   },
+   "key": "19"
+  },
+  {
+   "vo": "Schätz mal, wie viele Tage im Jahr. Drei, zwei, eins.",
+   "head": "",
+   "graphic": {
+    "kind": "countdown"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Jeder Abend dauert nur 30 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "ring",
+    "percent": 50,
+    "center": "30 Min"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das sind 150 Minuten pro Woche.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "30 Min",
+     "label": "pro Abend"
+    },
+    "right": {
+     "value": "150 Min",
+     "label": "pro Woche"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Mal 52 Wochen im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 52,
+    "unit": "Wochen",
+    "top": "WOCHE"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das sind 7800 Minuten, also 130 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 130,
+    "unit": "Stunden im Jahr"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "left"
+   },
+   "stamp": "130 STUNDEN"
+  },
+  {
+   "vo": "Das sind gut 5 Tage am Tisch.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind gut",
+     "*5 Tage*",
+     "am Tisch."
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "In 10 Jahren sind es schon 1300 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "from": 130,
+    "to": 1300,
+    "unit": "Stunden in 10 Jahren"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das sind 54 Tage, fast zwei Monate.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 54,
+    "hi": 54,
+    "cols": 9,
+    "label": "Tage"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Ein Abend mehr pro Woche bringt 26 Stunden dazu.",
+   "head": "",
+   "graphic": {
+    "kind": "bars",
+    "bars": [
+     {
+      "label": "jetzt",
+      "value": 130
+     },
+     {
+      "label": "+1 Abend",
+      "value": 156,
+      "hi": true
+     }
+    ],
+    "unit": "h"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Deck heute den Tisch richtig.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Deck heute den",
+     "Tisch *richtig.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wie viele Tage hattest du geschätzt?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wie viele Tage",
+     "hattest du",
+     "*geschätzt?*"
+    ],
+    "chip": "Schreib deine Zahl"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und merk dir:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *merk dir:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

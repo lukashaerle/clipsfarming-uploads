@@ -1,0 +1,241 @@
+{
+ "id": "061-78-stunden-supermarkt",
+ "title": "78 Stunden Supermarkt",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 45 Minuten",
+ "serie": {
+  "name": "Hochgerechnet",
+  "folge": 11
+ },
+ "hooks": [
+  "Im Supermarkt verlierst du 78 Stunden.",
+  "Rechne mal: 2 Einkäufe kosten dich 78 Stunden.",
+  "Du verlierst 78 Stunden im Supermarkt."
+ ],
+ "hookText": [
+  "*78 Stunden*",
+  "im Supermarkt"
+ ],
+ "bewertung": {
+  "hook": 5,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Im Supermarkt verlierst du 78 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 0,
+    "to": 78,
+    "unit": "Stunden im Jahr",
+    "top": "EINKAUF"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   },
+   "key": "78"
+  },
+  {
+   "vo": "Nimm 2 Einkäufe pro Woche, ganz normal.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 7,
+    "hi": 2,
+    "cols": 7,
+    "label": "Tage einer Woche",
+    "hiLabel": "Einkaufstage"
+   },
+   "figure": {
+    "pose": "phone",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Je 45 Minuten, vom Eingang bis zur Kasse.",
+   "head": "",
+   "graphic": {
+    "kind": "ring",
+    "percent": 75,
+    "center": "45 Min"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 90 Minuten pro Woche.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "45 Min",
+     "label": "pro Einkauf"
+    },
+    "right": {
+     "value": "90 Min",
+     "label": "pro Woche"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Mal 52 Wochen im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 52,
+    "unit": "Wochen",
+    "top": "WOCHE"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 4680 Minuten, also 78 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 78,
+    "unit": "Stunden im Jahr"
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "right"
+   },
+   "stamp": "78 STUNDEN"
+  },
+  {
+   "vo": "Das sind 3 Tage und 6 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "*3 Tage*",
+     "und 6 Stunden."
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "In 10 Jahren sind es schon 780 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "from": 78,
+    "to": 780,
+    "unit": "Stunden in 10 Jahren"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Über 32 Tage, mehr als ein ganzer Monat.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 32,
+    "hi": 32,
+    "cols": 8,
+    "label": "Tage"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Ein Einkauf weniger spart dir 39 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "bars",
+    "bars": [
+     {
+      "label": "2 Einkäufe",
+      "value": 78
+     },
+     {
+      "label": "1 Einkauf",
+      "value": 39,
+      "hi": true
+     }
+    ],
+    "unit": "h"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Ein Zettel spart dir einen Gang.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Ein Zettel spart",
+     "dir *einen Gang.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wer kauft bei dir am meisten ein?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wer kauft bei dir",
+     "am meisten *ein?*"
+    ],
+    "chip": "Schick's der Person"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und merk dir:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *merk dir:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
