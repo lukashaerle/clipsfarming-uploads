@@ -1,0 +1,37 @@
+== 058-274-tage-gassi | start 2026-12-16T02:03:27Z | Linux x86_64, 4 cpus
+  s10 24.31-27.07  Rund neun Monate draußen, nur mit ihm unterwegs.
+  s11 27.31-29.32  Lass heute auf der Runde das Handy in der Tasche.
+  s12 29.56-31.00  Wie viele Tage hattest du geschätzt?
+  s13 31.31-32.00  Und merk dir:
+ton: fertig in 34 s
+CUTS   13 sentences | loudest sound right outside a cut: -71 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -63 dB
+WORDS  85 of 88 script words heard, each sentence listened to on its own | words the recognition was unsure about: s13 'Und' (0.44), s07 'wenn' (0.47)
+LEVEL  sentences between -16.1 and -13.8 dBFS (middle -15.2)
+FLOW   pauses between sentences 0.10 to 0.46 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s02 after 'Tage?' 0.31 s, s02 after '3,' 0.26 s, s02 after '2,' 0.35 s
+hoerpruefung: bitte anhoeren
+  - s08: script 'Dann sind es 6570 Stunden.' | heard 'Dann sind es 6 .570 Stunden.'
+  - s13: script 'Und merk dir:' | heard 'Und merkt ihr?'
+laenge: 34.0 s (2040 Bilder)
+HOOK-ENDE 2.5 s
+SAFE ZONE  26 stills | all clear
+GLITCH 058-274-tage-gassi-1080p.mp4: none of 2040 frames broken
+full hd: fertig in 295 s
+GLITCH c000.mov: 172 of 600 frames broken (s: 0.28, 0.30, 0.37, 0.38, 0.45, 0.60, 0.70, 0.87, 0.88, 1.02, 1.03, 1.05 ...)
+4k: abschnitt 0 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: 174 of 600 frames broken (s: 0.13, 0.15, 0.17, 0.18, 0.20, 0.37, 0.45, 0.67, 0.68, 0.70, 0.72, 0.73 ...)
+4k: abschnitt 1 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: 149 of 600 frames broken (s: 0.03, 0.10, 0.12, 0.13, 0.15, 0.30, 0.32, 0.38, 0.40, 0.63, 0.95, 0.97 ...)
+4k: abschnitt 2 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c002.mov: none of 600 frames broken
+GLITCH c003.mov: 42 of 240 frames broken (s: 0.13, 0.55, 0.57, 0.58, 0.60, 0.62, 0.75, 0.77, 0.98, 1.13, 1.15, 1.17 ...)
+4k: abschnitt 3 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c003.mov: none of 240 frames broken
+GLITCH 058-274-tage-gassi-4K.mp4: none of 2040 frames broken
+4k: fertig in 2656 s (4 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=34.005000|size=11194183 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=34.000000|size=36437067 
+== 058-274-tage-gassi | fertig 2026-12-16T02:53:49Z
