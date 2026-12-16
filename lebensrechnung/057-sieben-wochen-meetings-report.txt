@@ -1,0 +1,36 @@
+== 057-sieben-wochen-meetings | start 2026-12-16T01:13:11Z | Linux x86_64, 4 cpus
+  s10 20.31-23.18  Klar, das ist eine Annahme: 6 Stunden pro Woche.
+  s11 23.31-25.41  Streich heute ein Meeting oder kürze eins.
+  s12 25.56-27.43  Wer sitzt bei dir in den meisten Meetings?
+  s13 27.56-28.20  Und merk dir:
+ton: fertig in 34 s
+CUTS   13 sentences | loudest sound right outside a cut: -73 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -59 dB
+WORDS  81 of 84 script words heard, each sentence listened to on its own | words the recognition was unsure about: s10 '6' (0.49)
+LEVEL  sentences between -16.0 and -13.7 dBFS (middle -15.2)
+FLOW   pauses between sentences 0.11 to 0.23 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s10 after 'Annahme.' 0.21 s
+hoerpruefung: bitte anhoeren
+  - s05: script 'Das sind 11,5 Tage rund um die Uhr.' | heard 'Das sind 11 ,5 Tage rund um die Uhr.'
+  - s13: script 'Und merk dir:' | heard 'und merkt ihr.'
+laenge: 30.0 s (1800 Bilder)
+HOOK-ENDE 2.2 s
+SAFE ZONE  26 stills | all clear
+GLITCH 057-sieben-wochen-meetings-1080p.mp4: 4 of 1800 frames broken (s: 26.78, 27.03, 27.13, 27.23)
+full hd: kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH 057-sieben-wochen-meetings-1080p.mp4: none of 1800 frames broken
+full hd: fertig in 612 s
+GLITCH c000.mov: 156 of 600 frames broken (s: 0.08, 0.10, 0.12, 0.13, 0.20, 0.22, 0.23, 0.48, 0.50, 0.52, 0.78, 0.88 ...)
+4k: abschnitt 0 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: 222 of 600 frames broken (s: 0.13, 0.15, 0.17, 0.18, 0.37, 0.38, 0.47, 0.58, 0.60, 0.62, 0.63, 0.80 ...)
+4k: abschnitt 1 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: 135 of 600 frames broken (s: 0.25, 0.27, 0.45, 0.72, 0.73, 0.75, 0.77, 0.78, 0.87, 0.88, 0.90, 0.92 ...)
+4k: abschnitt 2 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c002.mov: none of 600 frames broken
+GLITCH 057-sieben-wochen-meetings-4K.mp4: none of 1800 frames broken
+4k: fertig in 2321 s (3 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=30.016000|size=10416837 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=30.000000|size=33856807 
+== 057-sieben-wochen-meetings | fertig 2026-12-16T02:03:27Z
