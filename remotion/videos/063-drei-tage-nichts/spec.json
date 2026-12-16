@@ -1,0 +1,242 @@
+{
+ "id": "063-drei-tage-nichts",
+ "title": "Drei Tage Nichts",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 12 Minuten am Tag",
+ "serie": {
+  "name": "Hochgerechnet",
+  "folge": 12
+ },
+ "hooks": [
+  "Um 16 Uhr tust du schon 12 Minuten nichts.",
+  "Du schenkst dir jeden Tag 12 Minuten Nichts.",
+  "Um 16 Uhr gönnst du dir nur 12 Minuten Nichts."
+ ],
+ "bewertung": {
+  "hook": 5,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Um 16 Uhr tust du schon 12 Minuten nichts.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Um 16 Uhr tust",
+     "du schon *12 Minuten*",
+     "nichts."
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Kein Handy, kein Buch, kein Podcast.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "Handy",
+      "value": "aus"
+     },
+     {
+      "label": "Buch",
+      "value": "zu",
+      "hi": false
+     },
+     {
+      "label": "Podcast",
+      "value": "aus"
+     }
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Nur du am Fenster, jeden Tag 12 Minuten lang.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 12,
+    "unit": "Minuten am Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Mal 365 Tage im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 365,
+    "unit": "Tage",
+    "top": "TAG"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 4380 Minuten im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 4380,
+    "unit": "Minuten im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Geteilt durch 60 Minuten pro Stunde.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "Minuten im Jahr",
+      "value": "4380"
+     },
+     {
+      "label": "Minuten pro Stunde",
+      "value": "60",
+      "hi": true
+     }
+    ]
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 73 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 73,
+    "unit": "Stunden im Jahr"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "right"
+   },
+   "stamp": "73 STUNDEN"
+  },
+  {
+   "vo": "Das sind 3 volle Tage am Stück.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "*3 volle Tage*",
+     "am Stück."
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "In 10 Jahren sind es schon 730 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 730,
+    "unit": "Stunden in 10 Jahren"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   },
+   "stamp": "30 TAGE"
+  },
+  {
+   "vo": "Das ist keine Verschwendung, das ist deine Zeit.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das ist keine",
+     "Verschwendung,",
+     "das ist *deine Zeit.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Setz dich heute 12 Minuten ans Fenster.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Setz dich heute",
+     "12 Minuten",
+     "*ans Fenster.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wer braucht heute 12 Minuten Ruhe?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wer braucht",
+     "heute 12 Minuten",
+     "*Ruhe?*"
+    ],
+    "chip": "Schick's der Person"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

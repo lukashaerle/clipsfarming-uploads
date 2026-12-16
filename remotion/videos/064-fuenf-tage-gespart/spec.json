@@ -1,0 +1,235 @@
+{
+ "id": "064-fuenf-tage-gespart",
+ "title": "Fünf Tage gespart",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 1 Stunde, 1,5-fach",
+ "serie": {
+  "name": "Schätz mal",
+  "folge": 11
+ },
+ "hooks": [
+  "Schon 20 Minuten im Zug-Podcast gehören dir.",
+  "Du hörst 1 Stunde Podcast und sparst 20 Minuten.",
+  "Schon 20 Minuten pro Podcast-Stunde gehören dir."
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 4,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Schon 20 Minuten im Zug-Podcast gehören dir.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Schon *20 Minuten*",
+     "im Zug-Podcast",
+     "gehören dir."
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Schätz mal, wie viele Tage. Drei, zwei, eins.",
+   "head": "",
+   "graphic": {
+    "kind": "countdown"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Eine Stunde dauert 1,5-fach nur 40 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "60",
+     "label": "Minuten"
+    },
+    "right": {
+     "value": "40",
+     "label": "Minuten 1,5-fach"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Du sparst jeden Tag 20 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 20,
+    "unit": "Minuten am Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Mal 365 Tage im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 365,
+    "unit": "Tage",
+    "top": "TAG"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 7300 Minuten im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 7300,
+    "unit": "Minuten im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Geteilt durch 60 sind das 122 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "Minuten im Jahr",
+      "value": "7300"
+     },
+     {
+      "label": "Minuten pro Stunde",
+      "value": "60",
+      "hi": true
+     }
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   },
+   "stamp": "122 STUNDEN"
+  },
+  {
+   "vo": "Das sind gut 5 Tage am Stück.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "gut *5 Tage*",
+     "am Stück."
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "In 10 Jahren sind es schon 51 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 51,
+    "unit": "Tage in 10 Jahren"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "stamp": "51 TAGE"
+  },
+  {
+   "vo": "Ob dein Ohr mitkommt, entscheidest du.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Ob dein Ohr",
+     "mitkommt,",
+     "*entscheidest du.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Probier heute 1,25-faches Tempo.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Probier heute",
+     "*1,25-faches*",
+     "Tempo."
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wie viele Tage hattest du geschätzt?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wie viele Tage",
+     "hattest du",
+     "*geschätzt?*"
+    ],
+    "chip": "Schreib deine Zahl"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
