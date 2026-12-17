@@ -1,0 +1,233 @@
+{
+ "id": "065-43-stunden-waesche",
+ "title": "43 Stunden Wäsche",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 2 × 25 Minuten",
+ "serie": {
+  "name": "Hochgerechnet",
+  "folge": 13
+ },
+ "hooks": [
+  "Der Wäscheständer ist schon wieder voll.",
+  "Wäsche kostet dich 43 Stunden im Jahr.",
+  "Du verlierst 43 Stunden im Jahr an Wäsche."
+ ],
+ "hookText": [
+  "43 Stunden",
+  "nur *Wäsche*"
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Du verlierst 43 Stunden im Jahr an Wäsche.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 0,
+    "to": 43,
+    "unit": "Stunden im Jahr",
+    "top": "WÄSCHE"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   },
+   "key": "43"
+  },
+  {
+   "vo": "Nicht die Maschine, sondern alles drumherum.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Nicht die",
+     "Maschine, sondern",
+     "*alles drumherum.*"
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Zweimal pro Woche, je 25 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 25,
+    "unit": "Minuten je Mal"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das sind 50 Minuten pro Woche.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 50,
+    "unit": "Minuten pro Woche"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Mal 52 Wochen im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 52,
+    "unit": "Wochen",
+    "top": "WOCHE"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 2600 Minuten im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 2600,
+    "unit": "Minuten im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Geteilt durch 60 sind das 43 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "2600",
+     "label": "Minuten"
+    },
+    "right": {
+     "value": "43",
+     "label": "Stunden"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind fast 2 Tage am Stück.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "fast *2 Tage*",
+     "am Stück."
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "In 10 Jahren sind es schon 18 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 18,
+    "unit": "Tage in 10 Jahren"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "stamp": "18 TAGE"
+  },
+  {
+   "vo": "Die Maschine läuft allein, du nicht.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Die Maschine",
+     "läuft allein,",
+     "*du nicht.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Leg die Wäsche beim Abnehmen gleich zusammen.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Leg die Wäsche",
+     "beim Abnehmen",
+     "gleich *zusammen.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wer hat gerade einen Wäscheberg?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wer hat",
+     "gerade einen",
+     "*Wäscheberg?*"
+    ],
+    "chip": "Schick's der Person"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

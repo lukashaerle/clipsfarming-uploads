@@ -1,0 +1,227 @@
+{
+ "id": "066-acht-tage-musik",
+ "title": "Acht Tage Musik",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 30 Min, 3,5 Min pro Lied",
+ "serie": {
+  "name": "Schätz mal",
+  "folge": 12
+ },
+ "hooks": [
+  "Schon 8 Lieder gehören dir heute.",
+  "Du hörst jedes Jahr 3129 Lieder.",
+  "Schätz mal: Wie viele Tage Musik hörst du?"
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 4,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Schon 8 Lieder gehören dir heute.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Schon *8 Lieder*",
+     "gehören",
+     "dir heute."
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Schätz mal, wie viele Tage im Jahr. Drei, zwei, eins.",
+   "head": "",
+   "graphic": {
+    "kind": "countdown"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Du hörst täglich 30 Minuten Musik, ganz nebenbei.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 30,
+    "unit": "Minuten am Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Mal 365 Tage im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 365,
+    "unit": "Tage",
+    "top": "TAG"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind gut 182 Stunden im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 182,
+    "unit": "Stunden im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "stamp": "182 STUNDEN"
+  },
+  {
+   "vo": "Das sind fast 8 Tage Musik am Stück.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "fast *8 Tage*",
+     "Musik am Stück."
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Ein Lied dauert etwa 3,5 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 3.5,
+    "decimals": 1,
+    "unit": "Minuten pro Lied"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Im Jahr sind es 3129 Lieder.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 3129,
+    "unit": "Lieder im Jahr",
+    "top": "LIED"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "In 10 Jahren sind es schon 76 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "8",
+     "label": "Tage in 1 Jahr"
+    },
+    "right": {
+     "value": "76",
+     "label": "Tage in 10 Jahren"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Eines davon bleibt bei dir.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Eines davon",
+     "bleibt *bei dir.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Schick heute ein Lied an einen Menschen.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Schick heute",
+     "ein Lied an",
+     "*einen Menschen.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wie viele Tage hattest du geschätzt?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wie viele Tage",
+     "hattest du",
+     "*geschätzt?*"
+    ],
+    "chip": "Schreib deine Zahl"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
