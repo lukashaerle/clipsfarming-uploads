@@ -1,0 +1,39 @@
+== 060-fuenf-minuten-zuhoeren | start 2026-12-17T02:21:08Z | Linux x86_64, 4 cpus
+  s10 24.06-26.97  Fast 13 Tage am Stück, in denen du nur zuhörst.
+  s11 27.31-29.52  Hör heute 5 Minuten zu, ohne Handy.
+  s12 29.81-31.34  Wie viele Stunden hattest du geschätzt?
+  s13 31.56-32.23  Und merk dir:
+ton: fertig in 36 s
+CUTS   13 sentences | loudest sound right outside a cut: -44 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -53 dB
+WORDS  81 of 84 script words heard, each sentence listened to on its own | words the recognition was unsure about: none
+LEVEL  sentences between -16.1 and -13.9 dBFS (middle -15.5)
+FLOW   pauses between sentences 0.19 to 0.45 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s02 after 'Jahr.' 0.38 s, s02 after 'Drei,' 0.29 s, s02 after 'zwei,' 0.33 s, s11 after 'zu,' 0.22 s
+hoerpruefung: bitte anhoeren
+  - s06: script 'Das sind 1825 Minuten.' | heard 'Das sind 1 .825 Minuten.'
+  - s13: script 'Und merk dir:' | heard 'und merkt ihr.'
+laenge: 34.0 s (2040 Bilder)
+HOOK-ENDE 2.6 s
+SAFE ZONE  26 stills | all clear
+GLITCH 060-fuenf-minuten-zuhoeren-1080p.mp4: 6 of 2040 frames broken (s: 22.32, 30.98, 31.08, 31.22, 31.35, 31.43)
+full hd: kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH 060-fuenf-minuten-zuhoeren-1080p.mp4: none of 2040 frames broken
+full hd: fertig in 800 s
+GLITCH c000.mov: 191 of 600 frames broken (s: 0.17, 0.18, 0.20, 0.27, 0.28, 0.42, 0.82, 0.83, 0.92, 0.93, 0.95, 0.97 ...)
+4k: abschnitt 0 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: 275 of 600 frames broken (s: 0.17, 0.32, 0.33, 0.47, 0.48, 0.50, 0.52, 0.53, 0.55, 0.80, 0.82, 0.83 ...)
+4k: abschnitt 1 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: 197 of 600 frames broken (s: 0.28, 0.47, 0.48, 0.50, 0.57, 0.58, 0.60, 0.62, 0.80, 0.82, 0.83, 0.85 ...)
+4k: abschnitt 2 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c002.mov: none of 600 frames broken
+GLITCH c003.mov: 38 of 240 frames broken (s: 0.03, 0.33, 1.12, 1.13, 1.25, 1.27, 1.28, 1.30, 1.32, 1.33, 1.35, 1.43 ...)
+4k: abschnitt 3 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c003.mov: none of 240 frames broken
+GLITCH 060-fuenf-minuten-zuhoeren-4K.mp4: none of 2040 frames broken
+4k: fertig in 3002 s (4 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=34.005000|size=10968077 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=34.000000|size=35721459 
+== 060-fuenf-minuten-zuhoeren | fertig 2026-12-17T03:25:47Z
