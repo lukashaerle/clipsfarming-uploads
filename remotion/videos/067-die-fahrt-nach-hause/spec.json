@@ -1,0 +1,254 @@
+{
+ "id": "067-die-fahrt-nach-hause",
+ "title": "Die Fahrt nach Hause",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 3 h Weg, 2 Tage",
+ "serie": {
+  "name": "Hochgerechnet",
+  "folge": 14
+ },
+ "hooks": [
+  "Dein Weg nach Hause kostet 24 Stunden.",
+  "Du sitzt 24 Stunden im Zug nach Hause.",
+  "Rechne mal: 24 Stunden Zug für 8 Tage."
+ ],
+ "hookText": [
+  "24 Stunden Zug",
+  "für *8 Tage*"
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 5
+ },
+ "scenes": [
+  {
+   "vo": "Dein Weg nach Hause kostet 24 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 0,
+    "to": 24,
+    "unit": "Stunden im Zug",
+    "top": "ZUG"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   },
+   "key": "24"
+  },
+  {
+   "vo": "Viermal im Jahr, zu deinen Liebsten.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "Besuche im Jahr",
+      "value": "4",
+      "hi": true
+     },
+     {
+      "label": "Stunden pro Strecke",
+      "value": "3"
+     },
+     {
+      "label": "Tage je Besuch",
+      "value": "2"
+     }
+    ]
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Drei Stunden hin, drei Stunden zurück.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 6,
+    "unit": "Stunden je Besuch"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das Ganze viermal im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 4,
+    "unit": "Besuche",
+    "top": "JAHR"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   },
+   "key": "viermal"
+  },
+  {
+   "vo": "Sechs mal vier sind 24 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 24,
+    "unit": "Stunden im Zug"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "stamp": "EIN TAG"
+  },
+  {
+   "vo": "Du bleibst je 2 Tage, also 8 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 0,
+    "to": 8,
+    "unit": "Tage zusammen",
+    "top": "TAG"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "24 Stunden geteilt durch 8 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "24",
+     "label": "Stunden Zug"
+    },
+    "right": {
+     "value": "8",
+     "label": "Tage da"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Jeder Tag zu Hause kostet 3 Stunden Fahrt.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Jeder Tag zu",
+     "Hause kostet",
+     "*3 Stunden Fahrt.*"
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Mit fünf Besuchen sind es 30 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "24",
+     "label": "Stunden, 4 Besuche"
+    },
+    "right": {
+     "value": "30",
+     "label": "Stunden, 5 Besuche"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "key": "30"
+  },
+  {
+   "vo": "Die Fahrt ist schon das Wiedersehen.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Die Fahrt ist",
+     "schon das",
+     "*Wiedersehen.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Handy die erste halbe Stunde in die Tasche.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Handy die erste",
+     "halbe Stunde",
+     "in die *Tasche.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wer wartet auf dich zu Hause?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wer wartet",
+     "auf dich",
+     "zu *Hause?*"
+    ],
+    "chip": "Schick's der Person"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

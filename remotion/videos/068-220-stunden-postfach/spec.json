@@ -1,0 +1,247 @@
+{
+ "id": "068-220-stunden-postfach",
+ "title": "220 Stunden Postfach",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 40 Mails à 1,5 min",
+ "serie": {
+  "name": "Hochgerechnet",
+  "folge": 15
+ },
+ "hooks": [
+  "9 Uhr, 40 neue Mails. Du verlierst 1 Stunde.",
+  "Du verlierst 220 Stunden im Jahr an Mails.",
+  "Es ist 9 Uhr, 40 neue Mails warten."
+ ],
+ "hookText": [
+  "*40 Mails*",
+  "1 *Stunde* weg"
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "9 Uhr, 40 neue Mails. Du verlierst 1 Stunde.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 40,
+    "unit": "neue Mails"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   },
+   "key": "40"
+  },
+  {
+   "vo": "Jede Mail braucht 1,5 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "Mails am Tag",
+      "value": "40"
+     },
+     {
+      "label": "Minuten pro Mail",
+      "value": "1,5",
+      "hi": true
+     },
+     {
+      "label": "Zeit pro Tag",
+      "value": "?"
+     }
+    ]
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "40 Mails mal 1,5 Minuten sind 60 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 60,
+    "unit": "Minuten am Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das ist jeden Arbeitstag eine ganze Stunde.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 40,
+    "unit": "Mails = 1 Stunde"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   },
+   "key": "Stunde"
+  },
+  {
+   "vo": "Jeden Arbeitstag, 220 Tage im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 220,
+    "unit": "Arbeitstage",
+    "top": "TAG"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 220 Stunden im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 220,
+    "unit": "Stunden im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "stamp": "WEG"
+  },
+  {
+   "vo": "Geteilt durch 24 sind das 9,2 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "220",
+     "label": "Stunden"
+    },
+    "right": {
+     "value": "9,2",
+     "label": "Tage"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Über 5 Arbeitswochen nur Mails.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Über *5 Arbeitswochen*",
+     "nur *Mails.*"
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Brauchen nur 20 Mails Zeit: 110 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "220",
+     "label": "Stunden jetzt"
+    },
+    "right": {
+     "value": "110",
+     "label": "Stunden"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "key": "110"
+  },
+  {
+   "vo": "Das sind 2,75 Arbeitswochen mehr für dich.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 2.75,
+    "decimals": 2,
+    "unit": "Wochen zurück"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Lies Mails nur zu zwei festen Zeiten.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Lies Mails nur",
+     "zu *zwei festen*",
+     "*Zeiten.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wer hat gerade 40 Mails offen?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wer hat gerade",
+     "40 Mails",
+     "*offen?*"
+    ],
+    "chip": "Schick's der Person"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
