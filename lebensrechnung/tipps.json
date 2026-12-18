@@ -135,6 +135,13 @@
    "tipp": "Am Aufbau diese Woche nichts ändern: beim nächsten neuen Skript den Szene-Hook beibehalten (Alltagsmoment oder Uhrzeit im ersten Satz) und 056 „16.000 Wörter am Tag“ erst nach 48 h (ab 18.12., 19:00) bewerten.",
    "begruendung": "szene führt weiter mit Ø 572 über 16 Videos (ohne den Instagram-Ausreißer 050: Ø 491) vor frage 417 (7), mythos 360 (5) und zahl 326 (16); 057 liegt nach 8 h bei 361 und 058 nach 1,5 h bei 130, beide weit unter der Treffer-Schwelle von rund 1.060, YouTube liefert weiter keine Daten.",
    "status": "beobachten"
+  },
+  {
+   "datum": "2026-12-18",
+   "art": "beobachten",
+   "tipp": "Am Aufbau diese Woche nichts ändern: beim nächsten neuen Skript den Szene-Hook beibehalten (Alltagsmoment oder Uhrzeit im ersten Satz) und neue Zahlen abwarten, bevor etwas geändert wird.",
+   "begruendung": "Heute konnten keine neuen Zahlen abgerufen werden (Apify-Monatslimit erreicht); mit den Werten vom 17.12. führt szene weiter mit Ø 572 (16 Videos) vor frage 417 (7), mythos 360 (5) und zahl 326 (16), 056 liegt nach 48 h bei 216 und damit nicht unter der Hälfte des Medians.",
+   "status": "beobachten"
   }
  ]
 }
