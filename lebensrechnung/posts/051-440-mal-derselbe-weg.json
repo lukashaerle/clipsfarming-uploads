@@ -15,6 +15,8 @@
     "hochgerechnet",
     "lebensrechnung"
   ],
-  "status": "freigabe-angefragt",
-  "style": "punch"
+  "status": "eingeplant",
+  "style": "punch",
+  "postId": "48e97e25-8f63-4889-9408-26324a628bb3",
+  "youtube": "https://www.youtube.com/watch?v=jx7IhjeK9Ow"
 }
