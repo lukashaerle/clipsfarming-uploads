@@ -1,0 +1,38 @@
+== 062-130-stunden-am-tisch | start 2026-12-19T01:58:53Z | Linux x86_64, 4 cpus
+  s10 24.06-26.80  Ein Abend mehr pro Woche bringt 26 Stunden dazu.
+  s11 27.06-28.39  Deck heute den Tisch richtig.
+  s12 28.56-29.98  Wie viele Tage hattest du geschätzt?
+  s13 30.31-30.98  Und merk dir:
+ton: fertig in 28 s
+CUTS   13 sentences | loudest sound right outside a cut: -72 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -78 dB
+WORDS  83 of 87 script words heard, each sentence listened to on its own | words the recognition was unsure about: s08 '1' (0.35), s13 'Und' (0.46)
+LEVEL  sentences between -16.1 and -13.9 dBFS (middle -15.2)
+FLOW   pauses between sentences 0.14 to 0.51 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s02 after 'Jahr?' 0.27 s, s02 after '3,' 0.29 s, s02 after '2,' 0.29 s
+hoerpruefung: bitte anhoeren
+  - s02: script 'Schätz mal, wie viele Tage im Jahr. Drei, zwei, eins.' | heard 'Schätzt mal, wie viele Tage im Jahr. 3, 2, 1.'
+  - s08: script 'In 10 Jahren sind es schon 1300 Stunden.' | heard 'In zehn Jahren sind es schon 1 .300 Stunden.'
+  - s13: script 'Und merk dir:' | heard 'Und merkt ihr?'
+laenge: 32.0 s (1920 Bilder)
+HOOK-ENDE 1.8 s
+SAFE ZONE  26 stills | all clear
+GLITCH 062-130-stunden-am-tisch-1080p.mp4: none of 1920 frames broken
+full hd: fertig in 233 s
+GLITCH c000.mov: 109 of 600 frames broken (s: 0.20, 0.28, 0.43, 0.52, 0.53, 0.55, 0.65, 0.67, 0.68, 0.70, 0.72, 0.73 ...)
+4k: abschnitt 0 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: 142 of 600 frames broken (s: 0.05, 0.27, 0.43, 0.55, 0.57, 0.58, 0.60, 0.62, 0.63, 0.65, 0.67, 0.68 ...)
+4k: abschnitt 1 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: 114 of 600 frames broken (s: 0.25, 0.32, 0.58, 0.68, 0.70, 0.82, 0.83, 0.85, 0.87, 0.88, 1.13, 1.15 ...)
+4k: abschnitt 2 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c002.mov: none of 600 frames broken
+GLITCH c003.mov: 12 of 120 frames broken (s: 0.33, 0.43, 0.83, 0.85, 0.87, 0.88, 0.90, 0.92, 1.37, 1.47, 1.55, 1.82)
+4k: abschnitt 3 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c003.mov: none of 120 frames broken
+GLITCH 062-130-stunden-am-tisch-4K.mp4: none of 1920 frames broken
+4k: fertig in 2218 s (4 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=32.000000|size=11001168 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=32.000000|size=35546747 
+== 062-130-stunden-am-tisch | fertig 2026-12-19T02:40:46Z
