@@ -142,6 +142,13 @@
    "tipp": "Am Aufbau diese Woche nichts ändern: beim nächsten neuen Skript den Szene-Hook beibehalten (Alltagsmoment oder Uhrzeit im ersten Satz) und neue Zahlen abwarten, bevor etwas geändert wird.",
    "begruendung": "Heute konnten keine neuen Zahlen abgerufen werden (Apify-Monatslimit erreicht); mit den Werten vom 17.12. führt szene weiter mit Ø 572 (16 Videos) vor frage 417 (7), mythos 360 (5) und zahl 326 (16), 056 liegt nach 48 h bei 216 und damit nicht unter der Hälfte des Medians.",
    "status": "beobachten"
+  },
+  {
+   "datum": "2026-12-19",
+   "art": "beobachten",
+   "tipp": "Am Aufbau nichts ändern: beim nächsten neuen Skript den Szene-Hook beibehalten (Alltagsmoment oder Uhrzeit im ersten Satz) und erst mit neuen Zahlen bewerten.",
+   "begruendung": "Heute wieder keine neuen Zahlen (Apify-Monatslimit); mit den Werten vom 17.12. führt szene mit Ø 572 (16 Videos) vor frage 417 (7), mythos 360 (5) und zahl 326 (16).",
+   "status": "beobachten"
   }
  ]
 }
