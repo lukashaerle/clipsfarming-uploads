@@ -1,0 +1,239 @@
+{
+ "id": "069-40-stunden-ampel",
+ "title": "40 Stunden Ampel",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 10 Ampeln à 40 s",
+ "serie": {
+  "name": "Hochgerechnet",
+  "folge": 16
+ },
+ "hooks": [
+  "Du stehst 40 Stunden im Jahr an Rot.",
+  "Rechne: 10 Ampeln am Tag kosten 40 Stunden.",
+  "Um 8:05 Uhr springt die Ampel auf Rot."
+ ],
+ "hookText": [
+  "*40 Stunden*",
+  "im Jahr an Rot"
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Rechne: 10 Ampeln am Tag kosten 40 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 0,
+    "to": 40,
+    "unit": "Stunden im Jahr",
+    "top": "ROT"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   },
+   "key": "40"
+  },
+  {
+   "vo": "Zehnmal am Tag springt die Ampel auf Rot.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 10,
+    "unit": "rote Ampeln am Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "key": "Zehnmal"
+  },
+  {
+   "vo": "Jedes Mal wartest du etwa 40 Sekunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 40,
+    "unit": "Sekunden pro Ampel"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "10 mal 40 sind 400 Sekunden am Tag.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 400,
+    "unit": "Sekunden am Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das sind knapp 7 Minuten jeden Tag.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "Sekunden am Tag",
+      "value": "400"
+     },
+     {
+      "label": "Minuten am Tag",
+      "value": "7",
+      "hi": true
+     }
+    ]
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Mal 365 Tage im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 365,
+    "unit": "Tage",
+    "top": "TAG"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das sind über 40 Stunden im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 40,
+    "unit": "Stunden im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   },
+   "stamp": "WEG"
+  },
+  {
+   "vo": "Das sind 1,7 volle Tage an Rot.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "*1,7 volle Tage*",
+     "an Rot."
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "In 10 Jahren sind es fast 17 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "1,7",
+     "label": "Tage in 1 Jahr"
+    },
+    "right": {
+     "value": "17",
+     "label": "Tage in 10 Jahren"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   },
+   "key": "17"
+  },
+  {
+   "vo": "Atme an der nächsten Ampel dreimal tief durch.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Atme an der",
+     "nächsten Ampel",
+     "*dreimal tief*",
+     "*durch.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Dann gehören dir die 40 Sekunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 40,
+    "unit": "Sekunden nur für dich"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wer steht bei dir am meisten an Rot?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wer steht",
+     "bei dir am",
+     "meisten an *Rot?*"
+    ],
+    "chip": "Schick's der Person"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

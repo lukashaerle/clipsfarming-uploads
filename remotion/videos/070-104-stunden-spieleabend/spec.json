@@ -1,0 +1,230 @@
+{
+ "id": "070-104-stunden-spieleabend",
+ "title": "104 Stunden Spieleabend",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 2 Stunden pro Woche",
+ "serie": {
+  "name": "Schätz mal",
+  "folge": 13
+ },
+ "hooks": [
+  "Mittwoch, 20 Uhr: Schon 2 Stunden gehören dir.",
+  "Schon 2 Stunden Spielen werden 4 Tage.",
+  "Schätz mal: Wie viel Spielzeit hast du?"
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Mittwoch, 20 Uhr: Schon 2 Stunden gehören dir.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Mittwoch, 20 Uhr:",
+     "Schon *2 Stunden*",
+     "gehören dir."
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Schätz mal, wie viele Tage im Jahr. Drei, zwei, eins.",
+   "head": "",
+   "graphic": {
+    "kind": "countdown"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Du spielst jede Woche 2 Stunden mit anderen.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 2,
+    "unit": "Stunden pro Woche"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Mal 52 Wochen im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 52,
+    "unit": "Wochen",
+    "top": "WOCHE"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 104 Stunden im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 104,
+    "unit": "Stunden im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "stamp": "GEMEINSAM"
+  },
+  {
+   "vo": "Das sind über 4 Tage gemeinsam spielen.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "über *4 Tage*",
+     "gemeinsam spielen."
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Ein Abend im Monat wären nur 24 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "24",
+     "label": "Stunden, 1 Abend/Monat"
+    },
+    "right": {
+     "value": "104",
+     "label": "Stunden, 1 Abend/Woche"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   },
+   "key": "24"
+  },
+  {
+   "vo": "Jede Woche ist 4,3-mal so viel.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 4.3,
+    "decimals": 1,
+    "unit": "mal so viel Zeit"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "In 10 Jahren sind es 43 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 43,
+    "hi": 43,
+    "cols": 9,
+    "label": "Tage in 10 Jahren"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   },
+   "key": "43"
+  },
+  {
+   "vo": "Zusammen lachen, verlieren, gewinnen.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Zusammen lachen,",
+     "verlieren,",
+     "*gewinnen.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Frag heute, ob ihr diese Woche spielt.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Frag heute,",
+     "ob ihr diese",
+     "Woche *spielt.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wie viele Tage hattest du geschätzt?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wie viele Tage",
+     "hattest du",
+     "*geschätzt?*"
+    ],
+    "chip": "Schreib deine Zahl"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
