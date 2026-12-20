@@ -15,7 +15,9 @@
     "preisinstunden",
     "lebensrechnung"
   ],
-  "status": "freigabe-angefragt",
+  "status": "eingeplant",
+  "postId": "e089f497-22ba-4a82-80ab-30de8ce92cce",
+  "youtube": "https://www.youtube.com/watch?v=QjQK2PpEyQc",
   "style": "punch",
   "notiz": "Nachgeholt am 2026-12-26 (Lukas, 20.12.: verpasste Videos zwischen den Jahren nachholen)."
 }
