@@ -15,7 +15,9 @@
     "hochgerechnet",
     "lebensrechnung"
   ],
-  "status": "freigabe-angefragt",
+  "status": "eingeplant",
+  "postId": "e2c4de80-41bb-4a65-96b3-1727513c4457",
+  "youtube": "https://www.youtube.com/watch?v=9mhP8ydclYI",
   "style": "punch",
   "notiz": "Nachgeholt am 2026-12-25 (Lukas, 20.12.: verpasste Videos zwischen den Jahren nachholen)."
 }
