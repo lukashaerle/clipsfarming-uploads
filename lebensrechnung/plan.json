@@ -142,5 +142,13 @@
   "2026-12-24": {
     "12:30": "069-40-stunden-ampel",
     "19:00": "070-104-stunden-spieleabend"
+  },
+  "2026-12-25": {
+    "12:30": "055-sechs-tage-fruehstueck",
+    "19:00": "045-38-stunden-wochenende"
+  },
+  "2026-12-26": {
+    "12:30": "059-kaffee-15-minuten",
+    "19:00": "061-78-stunden-supermarkt"
   }
 }
