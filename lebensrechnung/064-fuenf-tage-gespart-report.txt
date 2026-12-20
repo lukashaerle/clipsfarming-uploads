@@ -1,0 +1,37 @@
+== 064-fuenf-tage-gespart | start 2026-12-20T02:14:01Z | Linux x86_64, 4 cpus
+  s10 25.06-26.86  Ob dein Ohr mitkommt, entscheidest du.
+  s11 27.06-29.39  Probier heute 1,25-faches Tempo.
+  s12 29.56-31.05  Wie viele Tage hattest du geschätzt?
+  s13 31.31-31.93  Und denk dran:
+ton: fertig in 25 s
+CUTS   13 sentences | loudest sound right outside a cut: -29 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -79 dB
+WORDS  skipped, no recognition model here (LocalEntryNotFoundError)
+LEVEL  sentences between -16.3 and -14.4 dBFS (middle -15.0)
+FLOW   pauses between sentences 0.14 to 0.56 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s02 after 'Tage.' 0.26 s, s02 after 'Drei,' 0.22 s, s02 after 'zwei,' 0.34 s
+hoerpruefung: ok
+laenge: 34.0 s (2040 Bilder)
+HOOK-ENDE 2.8 s
+SAFE ZONE  26 stills | all clear
+GLITCH 064-fuenf-tage-gespart-1080p.mp4: 6 of 2040 frames broken (s: 0.17, 30.72, 30.73, 30.83, 31.02, 31.12)
+full hd: kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH 064-fuenf-tage-gespart-1080p.mp4: none of 2040 frames broken
+full hd: fertig in 807 s
+GLITCH c000.mov: 212 of 600 frames broken (s: 0.08, 0.10, 0.12, 0.13, 0.37, 0.38, 0.40, 0.42, 0.43, 0.45, 0.47, 0.48 ...)
+4k: abschnitt 0 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: 292 of 600 frames broken (s: 0.08, 0.10, 0.12, 0.18, 0.20, 0.30, 0.32, 0.33, 0.45, 0.47, 0.48, 0.50 ...)
+4k: abschnitt 1 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: 169 of 600 frames broken (s: 0.03, 0.12, 0.13, 0.15, 0.17, 0.53, 0.55, 0.83, 0.85, 1.27, 1.28, 1.30 ...)
+4k: abschnitt 2 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c002.mov: none of 600 frames broken
+GLITCH c003.mov: 64 of 240 frames broken (s: 0.17, 0.18, 0.20, 0.28, 0.30, 0.32, 0.33, 0.45, 0.47, 0.48, 0.50, 0.70 ...)
+4k: abschnitt 3 kaputte Bilder, Versuch 2 mit einem Tab
+GLITCH c003.mov: none of 240 frames broken
+GLITCH 064-fuenf-tage-gespart-4K.mp4: none of 2040 frames broken
+4k: fertig in 3066 s (4 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=34.005000|size=11253522 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=34.000000|size=36344879 
+== 064-fuenf-tage-gespart | fertig 2026-12-20T03:19:18Z
