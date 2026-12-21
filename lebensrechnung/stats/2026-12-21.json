@@ -1,0 +1,1535 @@
+{
+ "datum": "2026-12-21",
+ "unklar": [],
+ "quellen": {
+  "youtube": "keine neuen Daten (Apify-Monatslimit erreicht); Werte vom 19.12.2026 übernommen",
+  "tiktok": "keine neuen Daten (Apify-Monatslimit erreicht); Werte vom 19.12.2026 übernommen",
+  "instagram": "keine neuen Daten (Apify-Monatslimit erreicht); Werte vom 19.12.2026 übernommen"
+ },
+ "videos": {
+  "001-5-stunden-am-handy": {
+   "title": "5 Stunden am Handy",
+   "hook": "zahl",
+   "postedAt": "2026-11-19T01:56",
+   "youtube": null,
+   "tiktok": {
+    "views": 12,
+    "likes": 4,
+    "comments": 3,
+    "shares": 0,
+    "saves": 1,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7709679977351908641"
+   },
+   "instagram": {
+    "plays": 126,
+    "likes": 4,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/Df5190OOZLu/"
+   },
+   "total": 138
+  },
+  "002-schlummertaste": {
+   "title": "Die Schlummertaste",
+   "hook": "zahl",
+   "postedAt": "2026-11-19T12:30",
+   "youtube": null,
+   "tiktok": {
+    "views": 4,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7709843398471044385"
+   },
+   "instagram": {
+    "plays": 554,
+    "likes": 7,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/Df6-gf0vzBJ/"
+   },
+   "total": 558
+  },
+  "003-eltern": {
+   "title": "360 Tage mit deinen Eltern",
+   "hook": "frage",
+   "postedAt": "2026-11-20T12:30",
+   "youtube": null,
+   "tiktok": {
+    "views": 5,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7710214487466446112"
+   },
+   "instagram": {
+    "plays": 138,
+    "likes": 2,
+    "comments": 2,
+    "url": "https://www.instagram.com/p/Df9jTg2B_yL/"
+   },
+   "total": 143
+  },
+  "004-ein-prozent": {
+   "title": "1 Prozent",
+   "hook": "frage",
+   "postedAt": "2026-11-21T12:30",
+   "youtube": null,
+   "tiktok": {
+    "views": 23500,
+    "likes": 48,
+    "comments": 1,
+    "shares": 5,
+    "saves": 6,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7710585578961587488"
+   },
+   "instagram": {
+    "plays": 130,
+    "likes": 2,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/DgAIGnDBLl7/"
+   },
+   "total": 23630,
+   "beworben": [
+    "tiktok"
+   ]
+  },
+  "005-47-sekunden": {
+   "title": "47 Sekunden",
+   "hook": "frage",
+   "postedAt": "2026-11-21T19:00",
+   "youtube": null,
+   "tiktok": {
+    "views": 167,
+    "likes": 16,
+    "comments": 0,
+    "shares": 0,
+    "saves": 2,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7710686333156494625"
+   },
+   "instagram": {
+    "plays": 140,
+    "likes": 1,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/DgA015uJlq5/"
+   },
+   "total": 307
+  },
+  "006-mit-19": {
+   "title": "Mit 19 schon zu spät?",
+   "hook": "mythos",
+   "postedAt": "2026-11-22T12:30",
+   "youtube": null,
+   "tiktok": {
+    "views": 100,
+    "likes": 11,
+    "comments": 1,
+    "shares": 1,
+    "saves": 2,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7710956655625768225"
+   },
+   "instagram": {
+    "plays": 165,
+    "likes": 3,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/DgCs5U3BSUG/"
+   },
+   "total": 265
+  },
+  "007-aufschieben": {
+   "title": "Was Aufschieben kostet",
+   "hook": "zahl",
+   "postedAt": "2026-11-22T19:00",
+   "youtube": null,
+   "tiktok": {
+    "views": 73,
+    "likes": 7,
+    "comments": 0,
+    "shares": 0,
+    "saves": 2,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7711057525461814560"
+   },
+   "instagram": {
+    "plays": 134,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/DgDZscUhpt8/"
+   },
+   "total": 207
+  },
+  "008-17-stunden-wach": {
+   "title": "17 Stunden wach",
+   "hook": "szene",
+   "postedAt": "2026-11-23T12:30",
+   "youtube": null,
+   "tiktok": {
+    "views": 261,
+    "likes": 14,
+    "comments": 2,
+    "shares": 2,
+    "saves": 5,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7711327740376386848"
+   },
+   "instagram": {
+    "plays": 131,
+    "likes": 2,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/DgFRsoiKPGv/"
+   },
+   "total": 392
+  },
+  "009-freundschaft": {
+   "title": "200 Stunden bis zur Freundschaft",
+   "hook": "szene",
+   "postedAt": "2026-11-23T19:00",
+   "youtube": null,
+   "tiktok": {
+    "views": 235,
+    "likes": 9,
+    "comments": 1,
+    "shares": 1,
+    "saves": 2,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7711428546043956512"
+   },
+   "instagram": {
+    "plays": 131,
+    "likes": 1,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/DgF-fxMIlxJ/"
+   },
+   "total": 366
+  },
+  "011-66-tage": {
+   "title": "66 Tage, nicht 21",
+   "hook": "mythos",
+   "postedAt": "2026-11-24T19:00",
+   "youtube": null,
+   "tiktok": {
+    "views": 76,
+    "likes": 5,
+    "comments": 0,
+    "shares": 0,
+    "saves": 1,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7711799963646233889"
+   },
+   "instagram": {
+    "plays": 133,
+    "likes": 1,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/DgIjmHBhOzH/"
+   },
+   "total": 209
+  },
+  "012-720-buecher": {
+   "title": "720 Bücher",
+   "hook": "zahl",
+   "postedAt": "2026-11-25T12:30",
+   "youtube": null,
+   "tiktok": {
+    "views": 262,
+    "likes": 9,
+    "comments": 0,
+    "shares": 1,
+    "saves": 1,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7712069927540149543"
+   },
+   "instagram": {
+    "plays": 159,
+    "likes": 1,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/DgKbZYbBfkF/"
+   },
+   "total": 421
+  },
+  "013-zeit-schlaegt-betrag": {
+   "title": "Zeit schlägt Betrag",
+   "hook": "szene",
+   "postedAt": "2026-11-25T19:00",
+   "youtube": null,
+   "tiktok": {
+    "views": 231,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7712171041002491169"
+   },
+   "instagram": {
+    "plays": 131,
+    "likes": 1,
+    "comments": 1,
+    "url": "https://www.instagram.com/p/DgLISAFSRKZ/"
+   },
+   "total": 362
+  },
+  "015-20-minuten": {
+   "title": "20 Minuten",
+   "hook": "szene",
+   "postedAt": "2026-11-26T19:00",
+   "youtube": null,
+   "tiktok": {
+    "views": 84,
+    "likes": 12,
+    "comments": 0,
+    "shares": 0,
+    "saves": 1,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7712542283341499681"
+   },
+   "instagram": {
+    "plays": 129,
+    "likes": 1,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/DgNtChqPyVP/"
+   },
+   "total": 213
+  },
+  "016-39-tage": {
+   "title": "Noch 39 Tage",
+   "hook": "zahl",
+   "postedAt": "2026-11-22T21:00",
+   "youtube": null,
+   "tiktok": {
+    "views": 116,
+    "likes": 14,
+    "comments": 0,
+    "shares": 0,
+    "saves": 1,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7711088362089762081"
+   },
+   "instagram": {
+    "plays": 149,
+    "likes": 1,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/DgDnY6lhmeJ/"
+   },
+   "total": 265
+  },
+  "019-laenger-als-gedacht": {
+   "title": "Du brauchst länger, als du denkst",
+   "hook": "szene",
+   "postedAt": "2026-11-28T12:30",
+   "youtube": null,
+   "tiktok": {
+    "views": 88,
+    "likes": 6,
+    "comments": 1,
+    "shares": 1,
+    "saves": 1,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7713183179556883745"
+   },
+   "instagram": {
+    "plays": 157,
+    "likes": 1,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/DgSJqwahF57/"
+   },
+   "total": 245
+  },
+  "020-vorsaetze": {
+   "title": "Vorsätze halten besser als ihr Ruf",
+   "hook": "mythos",
+   "postedAt": "2026-11-28T19:00",
+   "youtube": null,
+   "tiktok": {
+    "views": 72,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7713284332433001761"
+   },
+   "instagram": {
+    "plays": 124,
+    "likes": 1,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/DgS2grzB5fW/"
+   },
+   "total": 196
+  },
+  "023-24-tuerchen": {
+   "title": "24 Türchen Zeit",
+   "hook": "frage",
+   "postedAt": "2026-11-30T12:30",
+   "youtube": null,
+   "tiktok": {
+    "views": 82,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7713925650762960167"
+   },
+   "instagram": {
+    "plays": 1272,
+    "likes": 20,
+    "comments": 1,
+    "url": "https://www.instagram.com/p/DgXTW0iBMlR/"
+   },
+   "total": 1354
+  },
+  "024-100000-schlaege": {
+   "title": "100.000 Schläge am Tag",
+   "hook": "zahl",
+   "postedAt": "2026-11-30T19:00",
+   "youtube": null,
+   "tiktok": {
+    "views": 62,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7714026471706135841"
+   },
+   "instagram": {
+    "plays": 112,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/DgYAKftBWdl/"
+   },
+   "total": 174
+  },
+  "025-licht-arbeit": {
+   "title": "Licht nur während der Arbeit",
+   "hook": "mythos",
+   "postedAt": "2026-12-01T12:30",
+   "youtube": null,
+   "tiktok": {
+    "views": 227,
+    "likes": 19,
+    "comments": 1,
+    "shares": 0,
+    "saves": 2,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7714358920642301206"
+   },
+   "instagram": {
+    "plays": 142,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/DgaUYYxSV03/"
+   },
+   "total": 369
+  },
+  "026-dankesbrief": {
+   "title": "Der Dankesbrief",
+   "hook": "szene",
+   "postedAt": "2026-12-01T19:00",
+   "youtube": null,
+   "tiktok": {
+    "views": 194,
+    "likes": 8,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7714397803723623713"
+   },
+   "instagram": {
+    "plays": 148,
+    "likes": 2,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/DgalHWbA1Q1/"
+   },
+   "total": 342
+  },
+  "027-arbeitsweg": {
+   "title": "183 Stunden Arbeitsweg",
+   "hook": "frage",
+   "postedAt": "2026-12-02T12:30",
+   "youtube": null,
+   "tiktok": {
+    "views": 82,
+    "likes": 5,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7714667743135403303"
+   },
+   "instagram": {
+    "plays": 126,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/Dgcc8iVhcqG/"
+   },
+   "total": 208
+  },
+  "028-730-stunden-vorlesen": {
+   "title": "730 Stunden Vorlesen",
+   "hook": "zahl",
+   "postedAt": "2026-12-02T19:00",
+   "youtube": null,
+   "tiktok": {
+    "views": 85,
+    "likes": 13,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7714768820061113633"
+   },
+   "instagram": {
+    "plays": 116,
+    "likes": 2,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/DgdJ1NmpU5K/"
+   },
+   "total": 201
+  },
+  "029-eine-stunde": {
+   "title": "Eine Stunde pro Woche",
+   "hook": "szene",
+   "postedAt": "2026-12-03T12:30",
+   "youtube": {
+    "views": 925,
+    "likes": 21,
+    "comments": 0,
+    "url": "https://www.youtube.com/shorts/QsB_tlHsOiY"
+   },
+   "tiktok": {
+    "views": 680,
+    "likes": 25,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7715038729970240801"
+   },
+   "instagram": {
+    "plays": 131,
+    "likes": 1,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/DgfBtpRQxzw/"
+   },
+   "total": 1736
+  },
+  "030-7000-schritte": {
+   "title": "7.000 statt 10.000",
+   "hook": "mythos",
+   "postedAt": "2026-12-03T19:00",
+   "youtube": {
+    "views": 95,
+    "likes": 1,
+    "comments": 0,
+    "url": "https://www.youtube.com/shorts/Y18IgEx6hVM"
+   },
+   "tiktok": {
+    "views": 643,
+    "likes": 8,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7715139933937126689"
+   },
+   "instagram": {
+    "plays": 118,
+    "likes": 1,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/DgfuoqHhDAB/"
+   },
+   "total": 856
+  },
+  "031-zweieinhalb-tage-warten": {
+   "title": "Zweieinhalb Tage Warten",
+   "hook": "frage",
+   "postedAt": "2026-12-04T12:30",
+   "youtube": {
+    "views": 171,
+    "likes": 3,
+    "comments": 0,
+    "url": "https://www.youtube.com/shorts/nKOFlbmlKxg"
+   },
+   "tiktok": {
+    "views": 221,
+    "likes": 5,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7715409967536262439"
+   },
+   "instagram": {
+    "plays": 141,
+    "likes": 1,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/Dghmf-Dy5CC/"
+   },
+   "total": 533
+  },
+  "032-81-tage-zaehneputzen": {
+   "title": "81 Tage Zähneputzen",
+   "hook": "zahl",
+   "postedAt": "2026-12-04T19:00",
+   "youtube": {
+    "views": 1644,
+    "likes": 22,
+    "comments": 2,
+    "url": "https://www.youtube.com/shorts/NpA5mdlfKCw"
+   },
+   "tiktok": {
+    "views": 233,
+    "likes": 4,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7715511304777207073"
+   },
+   "instagram": {
+    "plays": 138,
+    "likes": 2,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/DgiTd4Ehd1W/"
+   },
+   "total": 2015
+  },
+  "037-ab-dem-21-heller": {
+   "title": "Ab dem 21. wird es heller",
+   "hook": "zahl",
+   "postedAt": "2026-12-07T12:30",
+   "youtube": {
+    "views": 671,
+    "likes": 18,
+    "comments": 0,
+    "url": "https://www.youtube.com/shorts/h8f5vr80z34"
+   },
+   "tiktok": {
+    "views": 700,
+    "likes": 32,
+    "comments": 0,
+    "shares": 0,
+    "saves": 1,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7716523123406818599"
+   },
+   "instagram": {
+    "plays": 150,
+    "likes": 2,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/DgpU5uaS-FW/"
+   },
+   "total": 1521
+  },
+  "038-zehn-jahre-drei-wochen": {
+   "title": "Zehn Jahre für drei Wochen",
+   "hook": "szene",
+   "postedAt": "2026-12-07T19:00",
+   "youtube": {
+    "views": 69,
+    "likes": 2,
+    "comments": 0,
+    "url": "https://www.youtube.com/shorts/uxeHCpOGgfo"
+   },
+   "tiktok": {
+    "views": 593,
+    "likes": 6,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7716624627216256289"
+   },
+   "instagram": {
+    "plays": 156,
+    "likes": 1,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/DgqB7RMT2Px/"
+   },
+   "total": 818
+  },
+  "039-eine-million-sekunden": {
+   "title": "Eine Million Sekunden",
+   "hook": "zahl",
+   "postedAt": "2026-12-08T12:30",
+   "youtube": {
+    "views": 721,
+    "likes": 10,
+    "comments": 0,
+    "url": "https://www.youtube.com/shorts/6ZsOrihN1mU"
+   },
+   "tiktok": {
+    "views": 224,
+    "likes": 10,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7716894194165435681"
+   },
+   "instagram": {
+    "plays": 146,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/Dgr5vQ6TRH8/"
+   },
+   "total": 1091
+  },
+  "040-zwei-tage-unter-der-dusche": {
+   "title": "Zwei Tage unter der Dusche",
+   "hook": "frage",
+   "postedAt": "2026-12-08T19:00",
+   "youtube": {
+    "views": 808,
+    "likes": 8,
+    "comments": 0,
+    "url": "https://www.youtube.com/shorts/MiwVaf7B9eQ"
+   },
+   "tiktok": {
+    "views": 216,
+    "likes": 13,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7716995644732230945"
+   },
+   "instagram": {
+    "plays": 196,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/Dgsm5TlxINi/"
+   },
+   "total": 1220
+  },
+  "041-15-tage-am-herd": {
+   "title": "15 Tage am Herd",
+   "hook": "szene",
+   "postedAt": "2026-12-09T12:30",
+   "youtube": {
+    "views": 1048,
+    "likes": 12,
+    "comments": 0,
+    "url": "https://www.youtube.com/shorts/JKKzYEaaDj0"
+   },
+   "tiktok": {
+    "views": 719,
+    "likes": 8,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7717265366447181089"
+   },
+   "instagram": {
+    "plays": 284,
+    "likes": 2,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/DgueiajCHc2/"
+   },
+   "total": 2051
+  },
+  "042-52-premieren": {
+   "title": "52 Premieren",
+   "hook": "szene",
+   "postedAt": "2026-12-09T19:00",
+   "youtube": {
+    "views": 161,
+    "likes": 1,
+    "comments": 0,
+    "url": "https://www.youtube.com/shorts/xMkFU2F4RxM"
+   },
+   "tiktok": {
+    "views": 624,
+    "likes": 9,
+    "comments": 0,
+    "shares": 0,
+    "saves": 1,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7717366910815440161"
+   },
+   "instagram": {
+    "plays": 117,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/DgvLmjuvgLI/"
+   },
+   "total": 902
+  },
+  "043-nur-noch-eine-folge": {
+   "title": "Nur noch eine Folge",
+   "hook": "szene",
+   "postedAt": "2026-12-10T12:30",
+   "youtube": {
+    "views": 724,
+    "likes": 12,
+    "comments": 0,
+    "url": "https://www.youtube.com/shorts/M9NoRhqE250"
+   },
+   "tiktok": {
+    "views": 218,
+    "likes": 9,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7717636399247232289"
+   },
+   "instagram": {
+    "plays": 129,
+    "likes": 1,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/DgxDUk1BUMD/"
+   },
+   "total": 1071
+  },
+  "044-61-stunden-ordnung": {
+   "title": "61 Stunden Ordnung",
+   "hook": "szene",
+   "postedAt": "2026-12-10T19:00",
+   "youtube": {
+    "views": 49,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://www.youtube.com/shorts/9xtpwR6Vyfg"
+   },
+   "tiktok": {
+    "views": 180,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7717738056500940065"
+   },
+   "instagram": {
+    "plays": 143,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/DgxwbHCB9b6/"
+   },
+   "total": 372
+  },
+  "046-30-stunden-suchen": {
+   "title": "30 Stunden Suchen",
+   "hook": "szene",
+   "postedAt": "2026-12-11T19:00",
+   "youtube": {
+    "views": 34,
+    "likes": 2,
+    "comments": 0,
+    "url": "https://www.youtube.com/shorts/3D4aPhyi5Xw"
+   },
+   "tiktok": {
+    "views": 628,
+    "likes": 15,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7718109116631158055"
+   },
+   "instagram": {
+    "plays": 125,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://www.instagram.com/p/Dg0VQRdzdTv/"
+   },
+   "total": 787
+  },
+  "047-53-freitage": {
+   "title": "53 Freitage",
+   "hook": "szene",
+   "postedAt": "2026-12-12T12:30",
+   "youtube": {
+    "views": 257,
+    "likes": 5,
+    "comments": 0,
+    "url": "https://www.youtube.com/shorts/asM1lmhh57M"
+   },
+   "tiktok": {
+    "views": 200,
+    "likes": 9,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7718378613774486823"
+   },
+   "instagram": {
+    "plays": 119,
+    "likes": 2,
+    "comments": 0,
+    "url": "https://www.instagram.com/reel/Dg2M6N0BVHg/"
+   },
+   "total": 576
+  },
+  "048-10000-stunden": {
+   "title": "10.000 Stunden",
+   "hook": "szene",
+   "postedAt": "2026-12-12T19:00",
+   "youtube": {
+    "views": 225,
+    "likes": 4,
+    "comments": 0,
+    "url": "https://www.youtube.com/shorts/0wAzg7HYisw"
+   },
+   "tiktok": {
+    "views": 211,
+    "likes": 6,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7718480130703723809"
+   },
+   "instagram": {
+    "plays": 188,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://www.instagram.com/reel/Dg26AMhKuPS/"
+   },
+   "total": 624
+  },
+  "050-erste-15-minuten": {
+   "title": "Die ersten 15 Minuten zu Hause",
+   "hook": "szene",
+   "postedAt": "2026-12-13T19:00",
+   "youtube": {
+    "views": 109,
+    "likes": 2,
+    "comments": 0,
+    "url": "https://www.youtube.com/shorts/kRFrOs39YVI"
+   },
+   "tiktok": {
+    "views": 648,
+    "likes": 9,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7718851136349834529"
+   },
+   "instagram": {
+    "plays": 1100,
+    "likes": 8,
+    "comments": 0,
+    "url": "https://www.instagram.com/reel/Dg5ewl0RE6m/"
+   },
+   "total": 1857
+  },
+  "049-drei-stunden-pro-woche": {
+   "title": "Drei Stunden pro Woche",
+   "hook": "zahl",
+   "postedAt": "2026-12-14T19:00",
+   "youtube": {
+    "views": 240,
+    "likes": 4,
+    "comments": 0,
+    "url": "https://www.youtube.com/shorts/9e0vONpVKkU"
+   },
+   "tiktok": {
+    "views": 227,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7719222554379947303"
+   },
+   "instagram": {
+    "plays": 5,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://www.instagram.com/reel/Dg8Dws0Ias2/"
+   },
+   "total": 472
+  },
+  "053-vier-tage-abwasch": {
+   "title": "Vier Tage Abwasch",
+   "hook": "zahl",
+   "postedAt": "2026-12-15T12:30",
+   "youtube": {
+    "views": 293,
+    "likes": 5,
+    "comments": 0,
+    "url": "https://www.youtube.com/shorts/j0pBs1fHAmo"
+   },
+   "tiktok": {
+    "views": 237,
+    "likes": 20,
+    "comments": 0,
+    "shares": 0,
+    "saves": 1,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7719491735566519591"
+   },
+   "instagram": {
+    "plays": 131,
+    "likes": 2,
+    "comments": 0,
+    "url": "https://www.instagram.com/reel/Dg97PYZsoeZ/"
+   },
+   "total": 661
+  },
+  "054-520-sonnenuntergaenge": {
+   "title": "520 Sonnenuntergänge",
+   "hook": "zahl",
+   "postedAt": "2026-12-15T19:00",
+   "youtube": {
+    "views": 27,
+    "likes": 2,
+    "comments": 0,
+    "url": "https://www.youtube.com/shorts/3WitCupAU_8"
+   },
+   "tiktok": {
+    "views": 218,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7719593627558694183"
+   },
+   "instagram": {
+    "plays": 142,
+    "likes": 1,
+    "comments": 0,
+    "url": "https://www.instagram.com/reel/Dg-ogSfAO95/"
+   },
+   "total": 387
+  },
+  "056-16000-woerter": {
+   "title": "16.000 Wörter am Tag",
+   "hook": "zahl",
+   "postedAt": "2026-12-16T19:00",
+   "youtube": {
+    "views": 542,
+    "likes": 9,
+    "comments": 0,
+    "url": "https://www.youtube.com/shorts/QuEswVvaQyw"
+   },
+   "tiktok": {
+    "views": 66,
+    "likes": 1,
+    "comments": 4,
+    "shares": 0,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7719965133551750439"
+   },
+   "instagram": {
+    "plays": 155,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://www.instagram.com/reel/DhBNpu5RGy5/"
+   },
+   "total": 763
+  },
+  "057-sieben-wochen-meetings": {
+   "title": "Sieben Wochen Meetings",
+   "hook": "zahl",
+   "postedAt": "2026-12-17T12:30",
+   "youtube": {
+    "views": 100,
+    "likes": 1,
+    "comments": 0,
+    "url": "https://www.youtube.com/shorts/jDP37uGJe44"
+   },
+   "tiktok": {
+    "views": 243,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7720269448569048342"
+   },
+   "instagram": {
+    "plays": 122,
+    "likes": 1,
+    "comments": 0,
+    "url": "https://www.instagram.com/reel/DhDFEV9TaVj/"
+   },
+   "total": 465
+  },
+  "058-274-tage-gassi": {
+   "title": "274 Tage Gassi",
+   "hook": "zahl",
+   "postedAt": "2026-12-17T19:00",
+   "youtube": {
+    "views": 219,
+    "likes": 4,
+    "comments": 0,
+    "url": "https://www.youtube.com/shorts/3_P0-Y-DvSg"
+   },
+   "tiktok": null,
+   "instagram": {
+    "plays": 133,
+    "likes": 2,
+    "comments": 0,
+    "url": "https://www.instagram.com/reel/DhDzWLjK8Lj/"
+   },
+   "total": 352
+  },
+  "052-zwoelf-termine-mit-dir": {
+   "title": "Zwölf Termine mit dir",
+   "hook": null,
+   "postedAt": "2026-12-19T19:00",
+   "youtube": {
+    "views": 789,
+    "likes": 13,
+    "comments": 0,
+    "url": "https://www.youtube.com/shorts/8VC0hzbDk3E"
+   },
+   "tiktok": {
+    "views": 283,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7721078540879301921"
+   },
+   "instagram": {
+    "plays": 156,
+    "likes": 1,
+    "url": "https://www.instagram.com/reel/DhI7zG0JmBb/"
+   },
+   "total": 1228
+  },
+  "051-440-mal-derselbe-weg": {
+   "title": "440 Mal derselbe Weg",
+   "hook": null,
+   "postedAt": "2026-12-19T12:30",
+   "youtube": {
+    "views": 62,
+    "likes": 1,
+    "comments": 0,
+    "url": "https://www.youtube.com/shorts/jx7IhjeK9Ow"
+   },
+   "tiktok": {
+    "views": 761,
+    "likes": 8,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7720976174435863847"
+   },
+   "instagram": {
+    "plays": 147,
+    "likes": 0,
+    "url": "https://www.instagram.com/reel/DhIOc0_gUmn/"
+   },
+   "total": 970
+  },
+  "060-fuenf-minuten-zuhoeren": {
+   "title": "Fünf Minuten Zuhören",
+   "hook": null,
+   "postedAt": "2026-12-18T19:00",
+   "youtube": {
+    "views": 499,
+    "likes": 5,
+    "comments": 0,
+    "url": "https://www.youtube.com/shorts/bnYjIwbsxSQ"
+   },
+   "tiktok": {
+    "views": 228,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7720707413476756775"
+   },
+   "instagram": {
+    "plays": 114,
+    "likes": 0,
+    "url": "https://www.instagram.com/reel/DhGXHM8INOk/"
+   },
+   "total": 841
+  }
+ },
+ "raw": {
+  "youtube": [
+   {
+    "id": "8VC0hzbDk3E",
+    "title": "Zwölf Termine mit dir | Schätz mal, Folge 5 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-19T18:00:24Z",
+    "views": 789,
+    "likes": 13,
+    "comments": 0
+   },
+   {
+    "id": "jx7IhjeK9Ow",
+    "title": "440 Mal derselbe Weg | Hochgerechnet, Folge 7 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-19T11:30:29Z",
+    "views": 62,
+    "likes": 1,
+    "comments": 0
+   },
+   {
+    "id": "bnYjIwbsxSQ",
+    "title": "Fünf Minuten Zuhören | Schätz mal, Folge 9 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-18T18:00:12Z",
+    "views": 499,
+    "likes": 5,
+    "comments": 0
+   },
+   {
+    "id": "3_P0-Y-DvSg",
+    "title": "274 Tage Gassi | Schätz mal, Folge 8 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-17T18:00:17Z",
+    "views": 219,
+    "likes": 4,
+    "comments": 0
+   },
+   {
+    "id": "jDP37uGJe44",
+    "title": "Sieben Wochen Meetings | Hochgerechnet, Folge 10 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-17T11:30:16Z",
+    "views": 100,
+    "likes": 1,
+    "comments": 0
+   },
+   {
+    "id": "QuEswVvaQyw",
+    "title": "16.000 Wörter am Tag | Schätz mal, Folge 7 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-16T18:00:24Z",
+    "views": 542,
+    "likes": 9,
+    "comments": 0
+   },
+   {
+    "id": "3WitCupAU_8",
+    "title": "520 Sonnenuntergänge | Schätz mal, Folge 6 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-15T18:00:04Z",
+    "views": 27,
+    "likes": 2,
+    "comments": 0
+   },
+   {
+    "id": "j0pBs1fHAmo",
+    "title": "Vier Tage Abwasch | Hochgerechnet, Folge 8 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-15T11:30:09Z",
+    "views": 293,
+    "likes": 5,
+    "comments": 0
+   },
+   {
+    "id": "9e0vONpVKkU",
+    "title": "Drei Stunden pro Woche | Hochgerechnet, Folge 6 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-14T18:00:28Z",
+    "views": 240,
+    "likes": 4,
+    "comments": 0
+   },
+   {
+    "id": "kRFrOs39YVI",
+    "title": "Die ersten 15 Minuten zu Hause | Schätz mal, Folge 4 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-13T18:00:24Z",
+    "views": 109,
+    "likes": 2,
+    "comments": 0
+   },
+   {
+    "id": "0wAzg7HYisw",
+    "title": "10.000 Stunden | Hochgerechnet, Folge 5 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-12T18:00:17Z",
+    "views": 225,
+    "likes": 4,
+    "comments": 0
+   },
+   {
+    "id": "asM1lmhh57M",
+    "title": "53 Freitage | Schätz mal, Folge 3 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-12T11:30:16Z",
+    "views": 257,
+    "likes": 5,
+    "comments": 0
+   },
+   {
+    "id": "3D4aPhyi5Xw",
+    "title": "30 Stunden Suchen | Hochgerechnet, Folge 4 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-11T18:00:14Z",
+    "views": 34,
+    "likes": 2,
+    "comments": 0
+   },
+   {
+    "id": "9xtpwR6Vyfg",
+    "title": "61 Stunden Ordnung | Hochgerechnet, Folge 3 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-10T18:00:07Z",
+    "views": 49,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "id": "M9NoRhqE250",
+    "title": "Nur noch eine Folge | Hochgerechnet, Folge 2 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-10T11:30:31Z",
+    "views": 724,
+    "likes": 12,
+    "comments": 0
+   },
+   {
+    "id": "xMkFU2F4RxM",
+    "title": "52 Premieren | Hochgerechnet, Folge 1 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-09T18:00:33Z",
+    "views": 161,
+    "likes": 1,
+    "comments": 0
+   },
+   {
+    "id": "JKKzYEaaDj0",
+    "title": "15 Tage am Herd | Schätz mal, Folge 1 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-09T11:30:04Z",
+    "views": 1048,
+    "likes": 12,
+    "comments": 0
+   },
+   {
+    "id": "MiwVaf7B9eQ",
+    "title": "Zwei Tage im Jahr unter der Dusche #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-08T18:00:14Z",
+    "views": 808,
+    "likes": 8,
+    "comments": 0
+   },
+   {
+    "id": "6ZsOrihN1mU",
+    "title": "Vor einer Million Sekunden war Donnerstag #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-08T11:30:17Z",
+    "views": 721,
+    "likes": 10,
+    "comments": 0
+   },
+   {
+    "id": "uxeHCpOGgfo",
+    "title": "Zehn Jahre gewachsen, drei Wochen im Wohnzimmer #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-07T18:00:22Z",
+    "views": 69,
+    "likes": 2,
+    "comments": 0
+   },
+   {
+    "id": "h8f5vr80z34",
+    "title": "Ab dem 21. Dezember wird es 81 Minuten heller #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-07T11:30:25Z",
+    "views": 671,
+    "likes": 18,
+    "comments": 0
+   },
+   {
+    "id": "NpA5mdlfKCw",
+    "title": "81 Tage Zähneputzen: Was das über Gewohnheiten sagt #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-04T18:00:33Z",
+    "views": 1644,
+    "likes": 22,
+    "comments": 2
+   },
+   {
+    "id": "nKOFlbmlKxg",
+    "title": "Zweieinhalb Tage Warten pro Jahr #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-04T11:30:11Z",
+    "views": 171,
+    "likes": 3,
+    "comments": 0
+   },
+   {
+    "id": "Y18IgEx6hVM",
+    "title": "7.000 statt 10.000 Schritte: Was die Forschung sagt #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-03T18:00:16Z",
+    "views": 95,
+    "likes": 1,
+    "comments": 0
+   },
+   {
+    "id": "QsB_tlHsOiY",
+    "title": "Eine Stunde pro Woche: 520 Stunden in 10 Jahren #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-03T11:30:06Z",
+    "views": 925,
+    "likes": 21,
+    "comments": 0
+   }
+  ],
+  "tiktok": [
+   {
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7710585578961587488",
+    "caption": "1 % besser pro Tag ist nach einem Jahr rechnerisch das 37-Fache. 📈\nAm Anfang mer",
+    "postedAt": "2026-11-21",
+    "views": 23500,
+    "likes": 48,
+    "comments": 1,
+    "shares": 5,
+    "saves": 6
+   },
+   {
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7721078540879301921",
+    "caption": "Wie viele Stunden hattest du geschätzt? Schreib deine Zahl. 📅\nSchätz mal #5\nDu s",
+    "postedAt": "2026-12-19",
+    "views": 283,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7720976174435863847",
+    "caption": "Wem schickst du das für den Heimweg? 🚶\nHochgerechnet #7\nDu gehst 440-mal im Jahr",
+    "postedAt": "2026-12-19",
+    "views": 761,
+    "likes": 8,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7720707413476756775",
+    "caption": "Wie viele Stunden hattest du geschätzt? Schreib deine Zahl. 👂\nSchätz mal #9\nDu s",
+    "postedAt": "2026-12-18",
+    "views": 228,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7720269448569048342",
+    "caption": "Wer sitzt bei dir in den meisten Meetings? Schick's der Person. 🗓️\nHochgerechnet",
+    "postedAt": "2026-12-17",
+    "views": 243,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7719965133551750439",
+    "caption": "Wie viele Bücher hattest du geschätzt? Schreib deine Zahl. 💬\nSchätz mal #7\nIm Sc",
+    "postedAt": "2026-12-16",
+    "views": 66,
+    "likes": 1,
+    "comments": 4,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7719593627558694183",
+    "caption": "Wie viele Stunden hattest du geschätzt? Schreib deine Zahl. 🌇\nSchätz mal #6\nDu s",
+    "postedAt": "2026-12-15",
+    "views": 218,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7719491735566519591",
+    "caption": "Schick das der Person, die heute spült. 🧽\nHochgerechnet #8\nSpülen kostet dich fa",
+    "postedAt": "2026-12-15",
+    "views": 237,
+    "likes": 20,
+    "comments": 0,
+    "shares": 0,
+    "saves": 1
+   },
+   {
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7719222554379947303",
+    "caption": "Wem schickst du das heute? Schick's der Person. 📅\nHochgerechnet #6\nDu brauchst n",
+    "postedAt": "2026-12-14",
+    "views": 227,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7718851136349834529",
+    "caption": "Wie viele Stunden hattest du geschätzt? Schreib deine Zahl. 🚪\nSchätz mal #4\nScho",
+    "postedAt": "2026-12-13",
+    "views": 648,
+    "likes": 9,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   }
+  ],
+  "instagram": [
+   {
+    "url": "https://www.instagram.com/reel/DhI7zG0JmBb/",
+    "caption": "Wie viele Stunden hattest du geschätzt? Schreib deine Zahl. 📅\nSchätz mal #5\n\nDu",
+    "postedAt": "2026-12-19",
+    "plays": 156,
+    "likes": 1
+   },
+   {
+    "url": "https://www.instagram.com/reel/DhIOc0_gUmn/",
+    "caption": "Wem schickst du das für den Heimweg? 🚶\nHochgerechnet #7\n\nDu gehst 440-mal im Jah",
+    "postedAt": "2026-12-19",
+    "plays": 147,
+    "likes": 0
+   },
+   {
+    "url": "https://www.instagram.com/reel/DhGXHM8INOk/",
+    "caption": "Wie viele Stunden hattest du geschätzt? Schreib deine Zahl. 👂\nSchätz mal #9\n\nDu",
+    "postedAt": "2026-12-18",
+    "plays": 114,
+    "likes": 0
+   },
+   {
+    "url": "https://www.instagram.com/reel/DhDzWLjK8Lj/",
+    "caption": "Wie viele Tage hattest du geschätzt? Schreib deine Zahl. 🐕\nSchätz mal #8\n\nDreima",
+    "postedAt": "2026-12-17",
+    "plays": 133,
+    "likes": 2
+   },
+   {
+    "url": "https://www.instagram.com/reel/DhDFEV9TaVj/",
+    "caption": "Wer sitzt bei dir in den meisten Meetings? Schick's der Person. 🗓️\n\nHochgerechne",
+    "postedAt": "2026-12-17",
+    "plays": 122,
+    "likes": 1
+   },
+   {
+    "url": "https://www.instagram.com/reel/DhBNpu5RGy5/",
+    "caption": "Wie viele Bücher hattest du geschätzt? Schreib deine Zahl. 💬\nSchätz mal #7\n\nIm S",
+    "postedAt": "2026-12-16",
+    "plays": 155,
+    "likes": 0
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dg-ogSfAO95/",
+    "caption": "Wie viele Stunden hattest du geschätzt? Schreib deine Zahl. 🌇\nSchätz mal #6\n\nDu",
+    "postedAt": "2026-12-15",
+    "plays": 142,
+    "likes": 1
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dg97PYZsoeZ/",
+    "caption": "Schick das der Person, die heute spült. 🧽\nHochgerechnet #8\n\nSpülen kostet dich f",
+    "postedAt": "2026-12-15",
+    "plays": 131,
+    "likes": 2
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dg8Dws0Ias2/",
+    "caption": "Wem schickst du das heute? Schick's der Person. 📅\nHochgerechnet #6\n\nDu brauchst",
+    "postedAt": "2026-12-14",
+    "plays": 5,
+    "likes": 0
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dg5ewl0RE6m/",
+    "caption": "Wie viele Stunden hattest du geschätzt? Schreib deine Zahl. 🚪\nSchätz mal #4\n\nSch",
+    "postedAt": "2026-12-13",
+    "plays": 1100,
+    "likes": 8
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dg26AMhKuPS/",
+    "caption": "Wer übt bei dir jeden Abend? Schick's der Person. 🎯\nHochgerechnet #5\n\nJeden Abe",
+    "postedAt": "2026-12-12",
+    "plays": 188,
+    "likes": 0
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dg2M6N0BVHg/",
+    "caption": "Wie viele Pläne schaffst du im Jahr? Schreib deine Zahl. 🗓️\nSchätz mal #3\n\n2027 s",
+    "postedAt": "2026-12-12",
+    "plays": 119,
+    "likes": 2
+   }
+  ]
+ },
+ "frisch": {},
+ "hinweis": "Am 21.12.2026 konnten keine neuen Zahlen abgerufen werden (Apify: Monthly usage hard limit exceeded). Alle Werte sind unverändert vom 19.12.2026."
+}

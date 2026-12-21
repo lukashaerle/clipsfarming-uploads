@@ -156,6 +156,13 @@
    "tipp": "Am Aufbau nichts ändern: beim nächsten neuen Skript den Szene-Hook beibehalten (Alltagsmoment oder Uhrzeit im ersten Satz) und 051 und 052 erst mit neuen Zahlen nach 48 h (ab 21.12.) bewerten.",
    "begruendung": "Heute wieder keine neuen Zahlen (Apify-Monatslimit); mit den Werten vom 19.12. liegt szene bei Ø 559 (8 Videos) vor zahl 659 (10), frage 556 (7) und mythos 379 (5), ohne Treffer ab 3× Median.",
    "status": "beobachten"
+  },
+  {
+   "datum": "2026-12-21",
+   "art": "beobachten",
+   "tipp": "Am Aufbau nichts ändern: beim nächsten neuen Skript den Szene-Hook beibehalten (Alltagsmoment oder Uhrzeit im ersten Satz) und 062, 063 und 064 erst mit neuen Zahlen nach 48 h bewerten.",
+   "begruendung": "Heute wieder keine neuen Zahlen (Apify-Monatslimit); mit den Werten vom 19.12. liegt szene bei Ø 795 (16 Videos) vor zahl 606 (16), frage 556 (7) und mythos 379 (5); die letzten drei Videos (051, 052, 060: 970, 1228, 841) liegen über dem Median 712, aber unter 3× Median, also kein Treffer.",
+   "status": "beobachten"
   }
  ]
 }
