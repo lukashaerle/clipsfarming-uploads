@@ -15,6 +15,9 @@
   "schaetzmal",
   "lebensrechnung"
  ],
- "status": "freigabe-angefragt",
- "style": "punch"
+ "status": "eingeplant",
+ "style": "punch",
+ "postId": "c91f3b89-9bb2-48c2-9cac-419fdfe0d6f7",
+ "youtube": null,
+ "youtubeHinweis": "YouTube-Upload lief beim Einplanen noch (14 %), URL über vidiq_social_post_status mit postId nachtragen"
 }
