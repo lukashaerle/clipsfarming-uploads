@@ -1,0 +1,27 @@
+== 067-die-fahrt-nach-hause | start 2026-12-22T08:55:55Z | Linux x86_64, 4 cpus
+  s10 20.31-21.79  Die Fahrt ist schon das Wiedersehen.
+  s11 22.06-23.89  Handy die erste halbe Stunde in die Tasche.
+  s12 24.06-25.31  Wer wartet auf dich zu Hause?
+  s13 25.56-26.15  Und denk dran:
+ton: fertig in 29 s
+CUTS   13 sentences | loudest sound right outside a cut: -25 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -60 dB
+WORDS  81 of 82 script words heard, each sentence listened to on its own | words the recognition was unsure about: s05 'mal' (0.33), s13 'Und' (0.47)
+LEVEL  sentences between -18.4 and -12.6 dBFS (middle -15.5)
+FLOW   pauses between sentences 0.11 to 0.35 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s03 after 'hin,' 0.14 s
+hoerpruefung: bitte anhoeren
+  - s13: script 'Und denk dran:' | heard 'Und denkt dran!'
+laenge: 28.0 s (1680 Bilder)
+HOOK-ENDE 2.6 s
+SAFE ZONE  26 stills | all clear
+GLITCH 067-die-fahrt-nach-hause-1080p.mp4: none of 1680 frames broken
+full hd: fertig in 342 s
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: none of 480 frames broken
+GLITCH 067-die-fahrt-nach-hause-4K.mp4: none of 1680 frames broken
+4k: fertig in 1291 s (3 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=28.011000|size=9587991 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=28.000000|size=31165825 
+== 067-die-fahrt-nach-hause | fertig 2026-12-22T09:24:30Z
