@@ -1,0 +1,316 @@
+{
+ "id": "071-80-stunden-zwischen-den-jahren",
+ "title": "80 Stunden bis Silvester",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 16 Stunden wach",
+ "serie": {
+  "name": "Hochgerechnet",
+  "folge": 17
+ },
+ "hooks": [
+  "Bis Silvester hast du nur 80 wache Stunden.",
+  "Rechne: Dir bleiben bis Silvester 80 Stunden.",
+  "Schon 80 Stunden gehören dir bis Silvester."
+ ],
+ "hookText": [
+  "nur *80 Stunden*",
+  "bis Silvester"
+ ],
+ "bewertung": {
+  "hook": 5,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Bis Silvester hast du nur 80 wache Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 80,
+    "unit": "wache Stunden"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   },
+   "key": "80"
+  },
+  {
+   "vo": "Das sind 5 Tage mal 16 Stunden wach.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 5,
+    "unit": "Tage",
+    "top": "TAG"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   },
+   "key": "5",
+   "hold": 0.25
+  },
+  {
+   "vo": "An jedem Tag bist du 16 Stunden wach.",
+   "head": "",
+   "graphic": {
+    "kind": "blocks",
+    "n": 16,
+    "hi": 16,
+    "label": "Stunden",
+    "caption": "wach, jeden Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Am Sonntag sind es erst 16 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "So",
+      "value": 16
+     },
+     {
+      "label": "Mo",
+      "value": 32
+     },
+     {
+      "label": "Di",
+      "value": 48
+     },
+     {
+      "label": "Mi",
+      "value": 64
+     },
+     {
+      "label": "Do",
+      "value": 80
+     }
+    ],
+    "show": 1,
+    "unit": "h",
+    "title": "Wache Stunden",
+    "limit": {
+     "value": 72,
+     "label": "3 Tage"
+    }
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Bis Dienstag schon 48 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "So",
+      "value": 16
+     },
+     {
+      "label": "Mo",
+      "value": 32
+     },
+     {
+      "label": "Di",
+      "value": 48
+     },
+     {
+      "label": "Mi",
+      "value": 64
+     },
+     {
+      "label": "Do",
+      "value": 80
+     }
+    ],
+    "show": 3,
+    "unit": "h",
+    "title": "Wache Stunden",
+    "limit": {
+     "value": 72,
+     "label": "3 Tage"
+    }
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Bis Donnerstag sind es 80 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "So",
+      "value": 16
+     },
+     {
+      "label": "Mo",
+      "value": 32
+     },
+     {
+      "label": "Di",
+      "value": 48
+     },
+     {
+      "label": "Mi",
+      "value": 64
+     },
+     {
+      "label": "Do",
+      "value": 80
+     }
+    ],
+    "show": 5,
+    "unit": "h",
+    "title": "Wache Stunden",
+    "limit": {
+     "value": 72,
+     "label": "3 Tage"
+    }
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   },
+   "stamp": "80 STUNDEN"
+  },
+  {
+   "vo": "Das sind 3,3 Tage rund um die Uhr.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "*3,3 Tage*",
+     "rund um die Uhr."
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Nimm dir davon nur 1 Stunde am Tag.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 16,
+    "hi": 1,
+    "cols": 8,
+    "label": "Stunden am Tag",
+    "hiLabel": "für dich"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Bis Silvester sind das 5 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "80",
+     "label": "Stunden"
+    },
+    "right": {
+     "value": "5",
+     "label": "für dich"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Mehr als ein halber Arbeitstag.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Mehr als ein",
+     "*halber*",
+     "*Arbeitstag.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Such dir heute eine Stunde nur für dich.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Such dir heute",
+     "eine *Stunde*",
+     "nur für *dich.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wer braucht auch eine Stunde?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wer braucht",
+     "auch eine",
+     "*Stunde?*"
+    ],
+    "chip": "Schick's der Person"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

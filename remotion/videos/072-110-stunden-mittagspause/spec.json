@@ -1,0 +1,243 @@
+{
+ "id": "072-110-stunden-mittagspause",
+ "title": "110 Stunden Mittagspause",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 30 Min., 220 Tage",
+ "serie": {
+  "name": "Hochgerechnet",
+  "folge": 18
+ },
+ "hooks": [
+  "Schon deine Pause hat im Jahr 110 Stunden.",
+  "Deine Mittagspause hat im Jahr 110 Stunden.",
+  "Rechne: Deine Pause hat 110 Stunden im Jahr."
+ ],
+ "hookText": [
+  "*110 Stunden*",
+  "Mittagspause"
+ ],
+ "bewertung": {
+  "hook": 5,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Schon deine Pause hat im Jahr 110 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 110,
+    "unit": "Stunden im Jahr"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   },
+   "key": "110"
+  },
+  {
+   "vo": "Jeden Arbeitstag machst du 30 Minuten Pause.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 30,
+    "unit": "Minuten Pause"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Mal 220 Arbeitstage, die du im Jahr arbeitest.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 220,
+    "unit": "Tage",
+    "top": "TAG"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das sind erst mal 6600 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 6600,
+    "unit": "Minuten"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Also 110 Stunden im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "6600",
+     "label": "Minuten"
+    },
+    "right": {
+     "value": "110",
+     "label": "Stunden"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "stamp": "110 STUNDEN"
+  },
+  {
+   "vo": "Das sind fast 5 volle Tage am Stück.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind fast",
+     "*5 volle Tage*",
+     "am Stück."
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "In 10 Jahren sind es 1100 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "bars",
+    "bars": [
+     {
+      "label": "1 Jahr",
+      "value": 110
+     },
+     {
+      "label": "10 Jahre",
+      "value": 1100,
+      "hi": true
+     }
+    ],
+    "unit": "h"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Davon nur 10 Minuten draußen an der Luft.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 30,
+    "hi": 10,
+    "cols": 10,
+    "label": "Minuten Pause",
+    "hiLabel": "draußen"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 36,7 Stunden im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 36.7,
+    "decimals": 1,
+    "unit": "Stunden im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Mehr als anderthalb Tage im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Mehr als",
+     "*anderthalb Tage*",
+     "im Jahr."
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Geh heute 10 Minuten vor die Tür.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Geh heute",
+     "10 Minuten",
+     "*vor die Tür.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wer geht heute mit dir raus?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wer geht",
+     "heute mit",
+     "*dir raus?*"
+    ],
+    "chip": "Schick's der Person"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
