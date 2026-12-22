@@ -1,0 +1,9 @@
+== r02-520-minuten | fertig 2026-12-22 | auf dem Mac gerendert (Vorlage „Die Rechnung, bitte.“), nicht neu produzieren
+titel: Du brauchst 2027 nur 520 Minuten
+hoerpruefung: ok (Erkennung ohne Kenntnis des Skripts: 99,6 % (nur Schreibweisen))
+laenge: 42,5 s (2550 Bilder)
+HOOK-ENDE 4.1 s
+SAFE ZONE  2550 frames | all clear
+GLITCH r02-520-minuten-1080p.mp4: none of 2550 frames broken
+GLITCH r02-520-minuten-4K.mp4: none of 2550 frames broken (Bild fuer Bild mit Full HD verglichen)
+tonspitze: 0,92

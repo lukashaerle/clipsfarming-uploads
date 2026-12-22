@@ -1,0 +1,9 @@
+== r05-jana-training | fertig 2026-12-22 | auf dem Mac gerendert (Vorlage „Die Rechnung, bitte.“), nicht neu produzieren
+titel: Jana zahlt 163 Euro für nur ein Training
+hoerpruefung: ok (Erkennung ohne Kenntnis des Skripts: 100 %)
+laenge: 54,4 s (3265 Bilder)
+HOOK-ENDE 4.0 s
+SAFE ZONE  3265 frames | all clear
+GLITCH r05-jana-training-1080p.mp4: none of 3265 frames broken
+GLITCH r05-jana-training-4K.mp4: none of 3265 frames broken (Bild fuer Bild mit Full HD verglichen)
+tonspitze: 0,92

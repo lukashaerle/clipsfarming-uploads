@@ -1,0 +1,9 @@
+== r04-33-urlaubstage | fertig 2026-12-22 | auf dem Mac gerendert (Vorlage „Die Rechnung, bitte.“), nicht neu produzieren
+titel: Dir fehlen 33 Urlaubstage im Jahr
+hoerpruefung: ok (Erkennung ohne Kenntnis des Skripts: 99,9 %)
+laenge: 43,4 s (2603 Bilder)
+HOOK-ENDE 2.7 s
+SAFE ZONE  2603 frames | all clear
+GLITCH r04-33-urlaubstage-1080p.mp4: none of 2603 frames broken
+GLITCH r04-33-urlaubstage-4K.mp4: none of 2603 frames broken (Bild fuer Bild mit Full HD verglichen)
+tonspitze: 0,89
