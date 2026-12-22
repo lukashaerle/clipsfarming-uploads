@@ -1,0 +1,32 @@
+== 068-220-stunden-postfach | start 2026-12-22T09:26:01Z | Linux x86_64, 4 cpus
+  s10 25.81-28.39  Das sind 2,75 Arbeitswochen mehr für dich.
+  s11 28.56-30.60  Lies Mails nur zu zwei festen Zeiten.
+  s12 30.81-32.55  Wer hat gerade 40 Mails offen?
+  s13 32.81-33.44  Und denk dran:
+ton: fertig in 32 s
+CUTS   13 sentences | loudest sound right outside a cut: -75 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -73 dB
+WORDS  78 of 83 script words heard, each sentence listened to on its own | words the recognition was unsure about: none
+LEVEL  sentences between -16.6 and -13.6 dBFS (middle -14.9)
+FLOW   pauses between sentences 0.17 to 0.34 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s09 after 'Zeit.' 0.14 s
+hoerpruefung: bitte anhoeren
+  - s02: script 'Jede Mail braucht 1,5 Minuten.' | heard 'Jede Mail braucht 1 ,5 Minuten.'
+  - s03: script '40 Mails mal 1,5 Minuten sind 60 Minuten.' | heard '40 Mails mal 1 ,5 Minuten sind 60 Minuten.'
+  - s07: script 'Geteilt durch 24 sind das 9,2 Tage.' | heard 'Geteilt durch 24 sind das 9 ,2 Tage.'
+  - s10: script 'Das sind 2,75 Arbeitswochen mehr für dich.' | heard 'Das sind 2 ,75 Arbeitswochen mehr für dich.'
+  - s13: script 'Und denk dran:' | heard 'und denkt dran!'
+laenge: 34.0 s (2040 Bilder)
+HOOK-ENDE 3.6 s
+SAFE ZONE  26 stills | all clear
+GLITCH 068-220-stunden-postfach-1080p.mp4: none of 2040 frames broken
+full hd: fertig in 397 s
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: none of 600 frames broken
+GLITCH c003.mov: none of 240 frames broken
+GLITCH 068-220-stunden-postfach-4K.mp4: none of 2040 frames broken
+4k: fertig in 1797 s (4 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=34.005000|size=11394823 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=34.000000|size=37079257 
+== 068-220-stunden-postfach | fertig 2026-12-22T10:03:44Z
