@@ -1,0 +1,29 @@
+== 069-40-stunden-ampel | start 2026-12-23T01:12:25Z | Linux x86_64, 4 cpus
+  s10 21.81-24.25  Atme an der nächsten Ampel dreimal tief durch.
+  s11 24.56-26.19  Dann gehören dir die 40 Sekunden.
+  s12 26.31-27.98  Wer steht bei dir am meisten an Rot?
+  s13 28.31-28.92  Und denk dran:
+ton: fertig in 33 s
+CUTS   13 sentences | loudest sound right outside a cut: -32 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -65 dB
+WORDS  87 of 90 script words heard, each sentence listened to on its own | words the recognition was unsure about: s04 'x' (0.47)
+LEVEL  sentences between -15.8 and -13.9 dBFS (middle -15.2)
+FLOW   pauses between sentences 0.10 to 0.33 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: none
+hoerpruefung: bitte anhoeren
+  - s04: script '10 mal 40 sind 400 Sekunden am Tag.' | heard '10 x 40 sind 400 Sekunden am Tag.'
+  - s08: script 'Das sind 1,7 volle Tage an Rot.' | heard 'Das sind 1 ,7 volle Tage an Rot.'
+  - s13: script 'Und denk dran:' | heard 'und denkt dran!'
+laenge: 30.0 s (1800 Bilder)
+HOOK-ENDE 3.1 s
+SAFE ZONE  26 stills | all clear
+GLITCH 069-40-stunden-ampel-1080p.mp4: none of 1800 frames broken
+full hd: fertig in 360 s
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: none of 600 frames broken
+GLITCH 069-40-stunden-ampel-4K.mp4: none of 1800 frames broken
+4k: fertig in 1442 s (3 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=30.016000|size=10236635 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=30.000000|size=33446347 
+== 069-40-stunden-ampel | fertig 2026-12-23T01:43:55Z
