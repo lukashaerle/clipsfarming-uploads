@@ -1,0 +1,241 @@
+{
+ "id": "073-23-stunden-parkplatzsuche",
+ "title": "23 Stunden Parkplatzsuche",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 6 Min., 230 Tage",
+ "serie": {
+  "name": "Hochgerechnet",
+  "folge": 19
+ },
+ "hooks": [
+  "Du kreist zum dritten Mal um den Block.",
+  "Du kreist 23 Stunden im Jahr um den Block.",
+  "Parkplatzsuche kostet dich 23 Stunden im Jahr."
+ ],
+ "hookText": [
+  "*23 Stunden*",
+  "im Kreis"
+ ],
+ "bewertung": {
+  "hook": 5,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Parkplatzsuche kostet dich 23 Stunden im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 23,
+    "unit": "Stunden im Jahr"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   },
+   "key": "23"
+  },
+  {
+   "vo": "Du kreist zum dritten Mal um den Block.",
+   "head": "",
+   "graphic": {
+    "kind": "blocks",
+    "n": 3,
+    "hi": 3,
+    "label": "",
+    "caption": "3 Runden um den Block"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "left"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Sagen wir, du suchst täglich 6 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 6,
+    "unit": "Minuten pro Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Mal 230 Tage, an denen du fährst.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 230,
+    "unit": "Fahrtage",
+    "top": "TAG"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 1380 Minuten im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 1380,
+    "unit": "Minuten im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Also 23 Stunden im Kreis.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "1380",
+     "label": "Minuten"
+    },
+    "right": {
+     "value": "23",
+     "label": "Stunden"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "stamp": "23 STUNDEN"
+  },
+  {
+   "vo": "Fast ein ganzer Tag im Kreis.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Fast *ein ganzer*",
+     "*Tag* im Kreis."
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "In 10 Jahren sind es 230 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 230,
+    "unit": "Stunden in 10 Jahren"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das sind fast 10 Tage am Stück.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind fast",
+     "*10 Tage* am",
+     "Stück."
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Suchst du nur 3 Minuten, sind es 11,5 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "bars",
+    "bars": [
+     {
+      "label": "6 Min.",
+      "value": 23
+     },
+     {
+      "label": "3 Min.",
+      "value": 11.5,
+      "hi": true
+     }
+    ],
+    "unit": "h",
+    "decimals": 1
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Parke morgen zwei Straßen weiter und stopp die Zeit.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Parke morgen zwei",
+     "Straßen weiter und",
+     "*stopp die Zeit.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wer kreist bei dir am längsten?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wer kreist",
+     "bei dir am",
+     "*längsten?*"
+    ],
+    "chip": "Schick's der Person"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
