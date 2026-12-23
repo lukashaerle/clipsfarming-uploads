@@ -1,0 +1,30 @@
+== 070-104-stunden-spieleabend | start 2026-12-23T01:44:51Z | Linux x86_64, 4 cpus
+  s10 25.31-27.49  Zusammen lachen, verlieren, gewinnen.
+  s11 27.81-29.55  Frag heute, ob ihr diese Woche spielt.
+  s12 29.81-31.26  Wie viele Tage hattest du geschätzt?
+  s13 31.56-32.16  Und denk dran:
+ton: fertig in 37 s
+CUTS   13 sentences | loudest sound right outside a cut: -70 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -78 dB
+WORDS  82 of 85 script words heard, each sentence listened to on its own | words the recognition was unsure about: s13 'Und' (0.47)
+LEVEL  sentences between -16.5 and -13.7 dBFS (middle -14.8)
+FLOW   pauses between sentences 0.13 to 0.59 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s02 after 'Jahr?' 0.33 s, s02 after 'Drei,' 0.33 s, s02 after 'zwei,' 0.39 s
+hoerpruefung: bitte anhoeren
+  - s02: script 'Schätz mal, wie viele Tage im Jahr. Drei, zwei, eins.' | heard 'Schätzt mal, wie viele Tage im Jahr. 3, 2, 1.'
+  - s08: script 'Jede Woche ist 4,3-mal so viel.' | heard 'Jede Woche ist 4 ,3 -mal so viel.'
+  - s13: script 'Und denk dran:' | heard 'Und denkt dran!'
+laenge: 34.0 s (2040 Bilder)
+HOOK-ENDE 3.3 s
+SAFE ZONE  26 stills | all clear
+GLITCH 070-104-stunden-spieleabend-1080p.mp4: none of 2040 frames broken
+full hd: fertig in 442 s
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: none of 600 frames broken
+GLITCH c003.mov: none of 240 frames broken
+GLITCH 070-104-stunden-spieleabend-4K.mp4: none of 2040 frames broken
+4k: fertig in 1594 s (4 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=34.005000|size=11623461 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=34.000000|size=37623632 
+== 070-104-stunden-spieleabend | fertig 2026-12-23T02:20:01Z
