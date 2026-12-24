@@ -15,6 +15,7 @@
   "schaetzmal",
   "lebensrechnung"
  ],
- "status": "freigabe-angefragt",
- "style": "punch"
+ "status": "freigegeben-warten",
+ "style": "punch",
+ "retryAfter": "2026-12-24T08:05:00Z"
 }
