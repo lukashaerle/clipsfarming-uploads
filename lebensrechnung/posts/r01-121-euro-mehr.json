@@ -13,10 +13,11 @@
     "2027",
     "lebensrechnung"
   ],
-  "status": "freigegeben-warten",
-  "nur_youtube": true,
+  "status": "eingeplant",
   "retryAfter": "2026-12-24T16:00:00Z",
   "postIdTikTokInstagram": "1ddfb8bf-1a1d-4234-9611-e1771d518ad7",
   "style": "rechnung",
-  "notiz": "Freigegeben von Lukas am 22.12.2026 in der App. TikTok und Instagram sind schon eingeplant (postIdTikTokInstagram). Es fehlt nur YouTube: ab retryAfter mit dem 4K-Video einplanen, eins pro Tag und erst abends, damit die zwei Tagesvideos beim YouTube-Tageslimit Vorrang haben. Keine Freigabe-Nachricht in Slack vorhanden, also dort nichts antworten. Im vidIQ-Post steht noch ein ungenutztes YouTube-Ziel als Entwurf: nicht abschicken."
+  "notiz": "Freigegeben von Lukas am 22.12.2026 in der App. TikTok und Instagram sind schon eingeplant (postIdTikTokInstagram). Es fehlt nur YouTube: ab retryAfter mit dem 4K-Video einplanen, eins pro Tag und erst abends, damit die zwei Tagesvideos beim YouTube-Tageslimit Vorrang haben. Keine Freigabe-Nachricht in Slack vorhanden, also dort nichts antworten. Im vidIQ-Post steht noch ein ungenutztes YouTube-Ziel als Entwurf: nicht abschicken.",
+  "youtubePostId": "ddf7cc9c-53fd-4c2c-b6ee-b621b9e90621",
+  "youtube": "https://www.youtube.com/watch?v=PS3dg3OplcY"
 }
