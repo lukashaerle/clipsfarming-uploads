@@ -1,0 +1,232 @@
+{
+ "id": "075-vier-tage-abos",
+ "title": "Vier Arbeitstage Abos",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 15 € netto/Stunde",
+ "serie": {
+  "name": "Preis in Stunden",
+  "folge": 2
+ },
+ "hooks": [
+  "40 Euro im Monat kosten dich 4 Arbeitstage.",
+  "Du arbeitest 4 Tage im Jahr nur für Abos.",
+  "Deine Abos kosten dich 4 Arbeitstage im Jahr."
+ ],
+ "hookText": [
+  "40 € im Monat",
+  "*4 Arbeitstage*"
+ ],
+ "bewertung": {
+  "hook": 5,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "40 Euro im Monat kosten dich 4 Arbeitstage.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 4,
+    "unit": "Tage Arbeit"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   },
+   "key": "4"
+  },
+  {
+   "vo": "Wenn du netto 15 Euro pro Stunde bekommst.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 15,
+    "unit": "Euro netto pro Stunde"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "right"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Deine Abos kosten zusammen 40 Euro im Monat.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 40,
+    "unit": "Euro im Monat"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Mal 12 Monate im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 12,
+    "unit": "Monate",
+    "top": "MONAT"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das sind 480 Euro im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 480,
+    "unit": "Euro im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Geteilt durch 15 Euro sind das 32 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "480 €",
+     "label": "im Jahr"
+    },
+    "right": {
+     "value": "32 h",
+     "label": "Arbeit"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   },
+   "stamp": "32 STUNDEN",
+   "key": "32"
+  },
+  {
+   "vo": "Vier Tage mit je 8 Stunden Arbeit.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 32,
+    "hi": 32,
+    "cols": 8,
+    "label": "Stunden = 4 Tage"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "key": "8"
+  },
+  {
+   "vo": "Das sind 4 volle Arbeitstage.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "*4 volle*",
+     "Arbeitstage."
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Ein Abo für 10 Euro sind 8 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 8,
+    "unit": "Stunden bei 10 € im Monat"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Ob sie das wert sind, entscheidest du.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Ob sie das",
+     "wert sind,",
+     "*entscheidest du.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Schau heute nach, welches Abo du wirklich nutzt.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Schau heute nach,",
+     "welches Abo du",
+     "wirklich *nutzt.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wär's dir das wert?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wär's dir",
+     "das *wert?*"
+    ],
+    "chip": "Ja oder Nein?"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

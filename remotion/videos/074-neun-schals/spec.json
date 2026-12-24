@@ -1,0 +1,245 @@
+{
+ "id": "074-neun-schals",
+ "title": "Neun Schals im Jahr",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 20 Std. pro Schal",
+ "serie": {
+  "name": "Hochgerechnet",
+  "folge": 20
+ },
+ "hooks": [
+  "30 Minuten am Abend schenken dir 9 Schals.",
+  "Du strickst nebenbei 9 Schals im Jahr.",
+  "Jeden Abend um 20 Uhr liegt die Wolle auf dem Sofa."
+ ],
+ "hookText": [
+  "*9 Schals*",
+  "im Jahr"
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "30 Minuten am Abend schenken dir 9 Schals.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 9,
+    "unit": "Schals"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   },
+   "key": "9"
+  },
+  {
+   "vo": "Jeden Abend um 20 Uhr liegt die Wolle bereit.",
+   "head": "",
+   "graphic": {
+    "kind": "clock",
+    "times": [
+     "20:00",
+     "20:30"
+    ],
+    "total": "30 Min"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "left"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Mal 365 Abende im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 365,
+    "unit": "Abende",
+    "top": "TAG"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das sind 182,5 Stunden im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 182.5,
+    "decimals": 1,
+    "unit": "Stunden im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Ein Schal braucht etwa 20 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 20,
+    "unit": "Stunden pro Schal"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Geteilt durch 20 sind das 9 Schals.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "182,5",
+     "label": "Stunden"
+    },
+    "right": {
+     "value": "9",
+     "label": "Schals"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "stamp": "9 SCHALS"
+  },
+  {
+   "vo": "Neun Schals, einfach nebenbei.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "*Neun Schals,*",
+     "einfach",
+     "nebenbei."
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Schon 10 Minuten am Abend sind 3 Schals.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 3,
+    "unit": "Schals bei 10 Minuten"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Oder malen, basteln, schreiben.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "malen",
+      "value": "30 Min"
+     },
+     {
+      "label": "basteln",
+      "value": "30 Min"
+     },
+     {
+      "label": "schreiben",
+      "value": "30 Min",
+      "hi": true
+     }
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Kleine feste Zeit, großes Ergebnis.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Kleine feste Zeit,",
+     "*großes Ergebnis.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Fang heute an: 30 Minuten nur für deine Hände.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Fang heute an:",
+     "30 Minuten nur",
+     "für *deine Hände.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wer strickt bei dir am meisten?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wer strickt",
+     "bei dir am",
+     "*meisten?*"
+    ],
+    "chip": "Schick's der Person"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
