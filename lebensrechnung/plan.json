@@ -163,6 +163,10 @@
     "12:30": "074-neun-schals",
     "19:00": "075-vier-tage-abos"
   },
+  "2026-12-30": {
+    "12:30": "077-tag-zehntausend",
+    "19:00": "076-fuenf-stunden-guten-morgen"
+  },
   "2027-01-01": {
     "19:00": "r02-520-minuten"
   },

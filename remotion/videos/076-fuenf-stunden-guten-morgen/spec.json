@@ -1,0 +1,224 @@
+{
+ "id": "076-fuenf-stunden-guten-morgen",
+ "title": "Fünf Stunden Guten Morgen",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 10 Grüße, je 5 s",
+ "serie": {
+  "name": "Schätz mal",
+  "folge": 14
+ },
+ "hooks": [
+  "Schon 10 Grüße am Tag kosten dich Zeit.",
+  "Du grüßt jeden Tag 10 Menschen.",
+  "Freundlich sein kostet dich nur Minuten."
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Schon 10 Grüße am Tag kosten dich Zeit.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Schon *10 Grüße*",
+     "am Tag kosten",
+     "dich Zeit."
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Schätz mal, wie viele Stunden. Drei, zwei, eins.",
+   "head": "",
+   "graphic": {
+    "kind": "countdown"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Du grüßt jeden Tag 10 Menschen, ganz nebenbei.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 10,
+    "unit": "Grüße am Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Jeder Gruß dauert nur 5 Sekunden.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "10",
+     "label": "Grüße am Tag"
+    },
+    "right": {
+     "value": "5",
+     "label": "Sekunden pro Gruß"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das sind 50 Sekunden am Tag.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 50,
+    "unit": "Sekunden am Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Mal 365 Tage im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 365,
+    "unit": "Tage",
+    "top": "TAG"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das sind 304 Minuten im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 304,
+    "unit": "Minuten im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind gut 5 Stunden im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "gut *5 Stunden*",
+     "im Jahr."
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Und du sagst 3650 Mal Hallo im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 3650,
+    "unit": "Mal Hallo im Jahr"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "right"
+   },
+   "stamp": "3650 MAL"
+  },
+  {
+   "vo": "Es ist keine Frage der Zeit.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Es ist keine",
+     "Frage der *Zeit.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Sag heute zur ersten Person laut Guten Morgen.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Sag heute zur",
+     "ersten Person laut",
+     "*Guten Morgen.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wie viele Stunden hattest du geschätzt?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wie viele Stunden",
+     "hattest du",
+     "*geschätzt?*"
+    ],
+    "chip": "Schreib deine Zahl"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
