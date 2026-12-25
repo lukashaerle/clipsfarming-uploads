@@ -15,7 +15,9 @@
     "schaetzmal",
     "lebensrechnung"
   ],
-  "status": "freigabe-angefragt",
+  "status": "eingeplant",
   "style": "punch",
-  "notiz": "Nachgeholt am 2026-12-25 (Lukas, 20.12.: verpasste Videos zwischen den Jahren nachholen)."
+  "notiz": "Nachgeholt am 2026-12-25 (Lukas, 20.12.: verpasste Videos zwischen den Jahren nachholen).",
+  "postId": "e9062e6e-adc3-405b-a70e-873655d84f63",
+  "youtube": "https://www.youtube.com/watch?v=as5L2OOahGE"
 }
