@@ -167,6 +167,10 @@
     "12:30": "077-tag-zehntausend",
     "19:00": "076-fuenf-stunden-guten-morgen"
   },
+  "2026-12-31": {
+    "12:30": "078-26-stunden-silvester",
+    "19:00": "079-dein-jahr-in-sechs-minuten"
+  },
   "2027-01-01": {
     "19:00": "r02-520-minuten"
   },

@@ -1,0 +1,234 @@
+{
+ "id": "079-dein-jahr-in-sechs-minuten",
+ "title": "Dein Jahr in sechs Minuten",
+ "style": "punch",
+ "regeln": 2,
+ "serie": {
+  "name": "Hochgerechnet",
+  "folge": 21
+ },
+ "note": "angenommen: 1 Sekunde pro Foto",
+ "hooks": [
+  "Dein ganzes Jahr dauert nur sechs Minuten.",
+  "Dein Jahr ist in nur 6 Minuten erzählt.",
+  "Dein Jahr passt in nur sechs Minuten."
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 4,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 4,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Dein ganzes Jahr dauert nur sechs Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Dein ganzes Jahr",
+     "dauert nur",
+     "*sechs Minuten.*"
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Das geht so: Du machst jeden Tag ein Foto.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "from": 1,
+    "to": 7,
+    "unit": "Fotos"
+   },
+   "figure": {
+    "pose": "phone",
+    "place": "left"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Und das ein ganzes Jahr lang, 365 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 365,
+    "unit": "Fotos",
+    "top": "FOTO"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Jedes Foto zeigst du eine Sekunde lang.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "1 Foto",
+     "label": "im Film"
+    },
+    "right": {
+     "value": "1 Sekunde",
+     "label": "zu sehen"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   },
+   "key": "Sekunde"
+  },
+  {
+   "vo": "Das sind 365 Sekunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 365,
+    "unit": "Sekunden"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das sind sechs Minuten und fünf Sekunden.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "*sechs Minuten*",
+     "und fünf Sekunden."
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Zeigst du jedes Bild 2 Sekunden, sind es gut 12 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "bars",
+    "bars": [
+     {
+      "label": "1 Sekunde",
+      "value": 6,
+      "hi": false
+     },
+     {
+      "label": "2 Sekunden",
+      "value": 12,
+      "hi": true
+     }
+    ],
+    "unit": "min"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   },
+   "key": "12"
+  },
+  {
+   "vo": "Mach das zehn Jahre lang.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 10,
+    "unit": "Jahre",
+    "top": "JAHR"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Dann sind es über 60 Minuten Film.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "6 min",
+     "label": "1 Jahr"
+    },
+    "right": {
+     "value": "61 min",
+     "label": "10 Jahre"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   },
+   "key": "60"
+  },
+  {
+   "vo": "Kleine Bilder halten dein ganzes Jahr fest.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Kleine Bilder",
+     "halten dein",
+     "*ganzes Jahr* fest."
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Mach heute das erste Foto, wer macht mit?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Mach heute das",
+     "erste *Foto,*",
+     "wer macht mit?"
+    ],
+    "chip": "Schick es wem, der mitmacht"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

@@ -1,0 +1,251 @@
+{
+ "id": "078-26-stunden-silvester",
+ "title": "26 Stunden Silvester",
+ "style": "punch",
+ "regeln": 2,
+ "serie": {
+  "name": "Schätz mal",
+  "folge": 16
+ },
+ "hooks": [
+  "Du feierst Silvester nur einen Abend lang.",
+  "Dein Silvester ist nur ein Teil von 26 Stunden.",
+  "Du feierst nur einen Abend, Silvester dauert 26 Stunden."
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 4,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 4,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Du feierst Silvester nur einen Abend lang.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Du feierst",
+     "Silvester nur",
+     "*einen Abend* lang."
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Schätz mal, wie lang es weltweit dauert. Drei, zwei, eins.",
+   "head": "",
+   "graphic": {
+    "kind": "countdown"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Zuerst Kiritimati, zuletzt die Baker-Insel.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "Kiritimati",
+     "label": "feiert zuerst"
+    },
+    "right": {
+     "value": "Baker-Insel",
+     "label": "feiert zuletzt"
+    },
+    "hi": "left"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   },
+   "key": "Baker-Insel"
+  },
+  {
+   "vo": "Dazwischen wandert die Mitternacht um die Erde.",
+   "head": "",
+   "graphic": {
+    "kind": "timeline",
+    "from": 0,
+    "to": 26,
+    "unit": "Stunden",
+    "marks": [
+     {
+      "at": 0,
+      "label": "Kiritimati"
+     },
+     {
+      "at": 26,
+      "label": "Baker"
+     }
+    ],
+    "hiFrom": 0,
+    "hiTo": 26
+   },
+   "figure": {
+    "pose": "look",
+    "place": "right"
+   },
+   "key": "Erde"
+  },
+  {
+   "vo": "Das dauert 26 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das dauert",
+     "*26 Stunden.*"
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Stunde für Stunde wandert das neue Jahr weiter.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 26,
+    "unit": "Stunden",
+    "top": "JAHR"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   },
+   "key": "weiter"
+  },
+  {
+   "vo": "Das sind zwei Stunden mehr als ein Tag.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "24 h",
+     "label": "ein Tag"
+    },
+    "right": {
+     "value": "26 h",
+     "label": "Silvester weltweit"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "key": "zwei",
+   "stamp": "+2 STUNDEN"
+  },
+  {
+   "vo": "Die Baker-Insel ist unbewohnt, dort feiert niemand.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "Baker-Insel",
+      "value": "unbewohnt"
+     },
+     {
+      "label": "Zeitzone",
+      "value": "die letzte",
+      "hi": true
+     }
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "left"
+   },
+   "key": "unbewohnt"
+  },
+  {
+   "vo": "Das neue Jahr kommt nicht auf einmal.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das neue Jahr",
+     "kommt *nicht*",
+     "auf *einmal.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Stell dir um Mitternacht vor, wer schon im neuen Jahr lebt.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "Bei dir",
+      "value": "Mitternacht"
+     },
+     {
+      "label": "Kiritimati",
+      "value": "schon im neuen Jahr",
+      "hi": true
+     }
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "left"
+   },
+   "key": "neuen"
+  },
+  {
+   "vo": "Wie viele Stunden hattest du geschätzt?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wie viele Stunden",
+     "hattest du",
+     "*geschätzt?*"
+    ],
+    "chip": "Schreib deine Zahl"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
