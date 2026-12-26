@@ -1,0 +1,28 @@
+== 071-80-stunden-zwischen-den-jahren | start 2026-12-26T01:15:41Z | Linux x86_64, 4 cpus
+  s10 20.81-22.34  Mehr als ein halber Arbeitstag.
+  s11 22.56-24.54  Such dir heute eine Stunde nur für dich.
+  s12 24.81-26.07  Wer braucht auch eine Stunde?
+  s13 26.31-26.91  Und denk dran:
+ton: fertig in 14 s
+CUTS   13 sentences | loudest sound right outside a cut: -72 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -75 dB
+WORDS  83 of 85 script words heard, each sentence listened to on its own | words the recognition was unsure about: s13 'Und' (0.47)
+LEVEL  sentences between -16.6 and -13.4 dBFS (middle -15.4)
+FLOW   pauses between sentences 0.11 to 0.55 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: none
+hoerpruefung: bitte anhoeren
+  - s07: script 'Das sind 3,3 Tage rund um die Uhr.' | heard 'Das sind 3 ,3 Tage rund um die Uhr.'
+  - s13: script 'Und denk dran:' | heard 'Und denkt dran!'
+laenge: 28.0 s (1680 Bilder)
+HOOK-ENDE 2.5 s
+SAFE ZONE  26 stills | all clear
+GLITCH 071-80-stunden-zwischen-den-jahren-1080p.mp4: none of 1680 frames broken
+full hd: fertig in 256 s
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: none of 480 frames broken
+GLITCH 071-80-stunden-zwischen-den-jahren-4K.mp4: none of 1680 frames broken
+4k: fertig in 994 s (3 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=28.011000|size=9910424 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=28.000000|size=32122055 
+== 071-80-stunden-zwischen-den-jahren | fertig 2026-12-26T01:37:27Z

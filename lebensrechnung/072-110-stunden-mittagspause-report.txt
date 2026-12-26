@@ -1,0 +1,30 @@
+== 072-110-stunden-mittagspause | start 2026-12-26T01:37:27Z | Linux x86_64, 4 cpus
+  s10 23.81-25.55  Mehr als anderthalb Tage im Jahr.
+  s11 25.81-27.43  Geh heute 10 Minuten vor die Tür.
+  s12 27.56-28.68  Wer geht heute mit dir raus?
+  s13 28.81-29.45  Und denk dran:
+ton: fertig in 14 s
+CUTS   13 sentences | loudest sound right outside a cut: -56 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -78 dB
+WORDS  81 of 85 script words heard, each sentence listened to on its own | words the recognition was unsure about: s04 'erst' (0.44), s08 'zehn' (0.50)
+LEVEL  sentences between -16.7 and -13.7 dBFS (middle -15.3)
+FLOW   pauses between sentences 0.12 to 0.40 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: none
+hoerpruefung: bitte anhoeren
+  - s04: script 'Das sind erst mal 6600 Minuten.' | heard 'Das sind erst mal 6 .600 Minuten.'
+  - s09: script 'Das sind 36,7 Stunden im Jahr.' | heard 'Das sind 36 ,7 Stunden im Jahr.'
+  - s11: script 'Geh heute 10 Minuten vor die Tür.' | heard 'Gehe heute zehn Minuten vor die Tür.'
+  - s13: script 'Und denk dran:' | heard 'und denkt dran!'
+laenge: 30.0 s (1800 Bilder)
+HOOK-ENDE 2.8 s
+SAFE ZONE  26 stills | all clear
+GLITCH 072-110-stunden-mittagspause-1080p.mp4: none of 1800 frames broken
+full hd: fertig in 265 s
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: none of 600 frames broken
+GLITCH 072-110-stunden-mittagspause-4K.mp4: none of 1800 frames broken
+4k: fertig in 1021 s (3 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=30.016000|size=10353343 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=30.000000|size=33428292 
+== 072-110-stunden-mittagspause | fertig 2026-12-26T01:59:35Z
