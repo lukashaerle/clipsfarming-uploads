@@ -13,10 +13,12 @@
     "ostern",
     "lebensrechnung"
   ],
-  "status": "freigegeben-warten",
-  "nur_youtube": true,
+  "status": "eingeplant",
   "retryAfter": "2026-12-26T16:00:00Z",
   "postIdTikTokInstagram": "6dda0976-92e6-41dc-a0c9-ca7b912febe8",
   "style": "rechnung",
-  "notiz": "Freigegeben von Lukas am 22.12.2026 in der App. TikTok und Instagram sind schon eingeplant (postIdTikTokInstagram). Es fehlt nur YouTube: ab retryAfter mit dem 4K-Video einplanen, eins pro Tag und erst abends, damit die zwei Tagesvideos beim YouTube-Tageslimit Vorrang haben. Keine Freigabe-Nachricht in Slack vorhanden, also dort nichts antworten."
+  "notiz": "Freigegeben von Lukas am 22.12.2026 in der App. TikTok und Instagram sind schon eingeplant (postIdTikTokInstagram). Es fehlt nur YouTube: ab retryAfter mit dem 4K-Video einplanen, eins pro Tag und erst abends, damit die zwei Tagesvideos beim YouTube-Tageslimit Vorrang haben. Keine Freigabe-Nachricht in Slack vorhanden, also dort nichts antworten.",
+  "postId": "df890a11-abbd-4e69-b7df-edfeb5c172da",
+  "youtubePostId": "df890a11-abbd-4e69-b7df-edfeb5c172da",
+  "youtube": "https://www.youtube.com/watch?v=ldWZ-ivdjds"
 }
